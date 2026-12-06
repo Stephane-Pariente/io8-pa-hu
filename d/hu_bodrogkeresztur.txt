@@ -1,0 +1,4 @@
+@hu_bodrogkeresztur|48.0|21.2|hu|Bodrogkeresztúr
+Puklus pincészet|mh||7|Tarcali utca 13|3916||17j|181|o
+Anna Vendégház|mh||||||19i|19i|o
+Keresztúri vendégház|mh||||||199|19n|o

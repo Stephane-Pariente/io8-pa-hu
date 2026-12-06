@@ -1,0 +1,9 @@
+@hu_tatabanya|47.4|18.2|hu|Tatabánya
+Gréta pihenőház|mh||||||141|1vx|o
+Hotel Árpád|h|||Fő tér 20|2800||1f5|1j8|o
+Panoráma panzió és étterem|mh||||||1dh|1nd|o
+Romantik Étterem & Panzió|mo||||||1bh|1r1|o
+Start szálló|mo|||Cementgyári út 1|2800||18i|1w5|o
+Vadmacska Vadászház|mh||||2800||v5|21r|o
+Vadászház|mh||||||1fe|1yg|o
+Hôtel (nom non renseigné)|h||||||1bs|1ol|mo

@@ -1,0 +1,10 @@
+@hu_sarrod|47.5|16.7|hu|Sarród
+Fülöp vendégház|mh|||Béke utca 46|9438||19e|1ih|o
+Park Panzió|mh|||Petőfi tér 2|9435||114|18f|o
+Rozália vendégház|mh|||Fő utca 21|9435||11k|196|o
+Újvári vendégház|mh|||Kossuth Lajos utca 57/A|9435||y3|1a0|o
+Appartement touristique (nom non renseigné)|ap|||Petőfi tér 2/A|9435||113|18e|mo
+Appartement touristique (nom non renseigné)|ap|||Rákóczi utca 35|9438||193|1iw|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||yb|1aa|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fő utca 22|9435||11l|197|mo
+Sára-Lux|ap||||||192|1ix|mo

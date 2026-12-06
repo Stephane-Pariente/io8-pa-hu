@@ -1,0 +1,3 @@
+@hu_bakonyszentkiraly|47.2|17.7|hu|Bakonyszentkirály
+Erdőjárók vendégház|mh||3|Kossuth utca 43|8430||195|1g1|o
+Bakony-Gyöngye vendégház|mh|||Vár út 12|8430||17u|1gt|o

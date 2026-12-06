@@ -1,0 +1,9 @@
+@hu_patca|46.1|17.6|hu|Patca
+Katica turistaház|mh||||||1dv|xb|o
+Ambrus Ház|ch|||Fő utca 8|7477||1fe|yf|mo
+Boros Ház|ch|||Fő utca 6|7477||1fe|yl|mo
+Első Ház|ch|||Fő utca 1|7477||1fh|yy|mo
+Katica Porta turistaház|ch|||Fő utca 27|7477||1ev|xs|mo
+Patkó Ház|ch|||Fő utca 26|7477||1et|xr|mo
+Szélső Ház|ch|||Fő utca 19|7477||1ed|x4|mo
+Öreg Ház|ch|||Fő utca 28|7477||1ex|xw|mo

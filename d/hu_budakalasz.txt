@@ -1,0 +1,4 @@
+@hu_budakalasz|47.5|18.9|hu|Budakalász
+Vidra Cserkész tanya|ah|1|1|Vasút sor|2011||xm|15d|o
+Müller Fogadó|mh|||Pomázi út 42|2011||104|13i|o
+Cuki Zimmer|ap||10|Budai út 39|2011||wr|15f|mo

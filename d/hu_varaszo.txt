@@ -1,0 +1,7 @@
+@hu_varaszo|47.9|19.9|hu|Váraszó
+Arany Kakas fogadó|mh||||||wo|1ki|o
+Keserű-völgyi Vendégház|mh||||||1ss|28w|o
+Szikla vendégház|mh||||||1fj|15m|o
+Turistaszálló|mh||||||268|1kv|o
+Tuza vendégház|mh||||||267|1lg|o
+Őrhegyi Vendégház|mh|||Szabadság utca 24|3254||17s|1oh|o

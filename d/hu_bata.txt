@@ -1,0 +1,3 @@
+@hu_bata|46.0|18.6|hu|Báta
+Ispánkerti Vendégház|mh|||Fő utca 335|7149||yf|1hp|o
+Kápolnás Vendégház|mh|||Fő utca|7149||yq|19r|o

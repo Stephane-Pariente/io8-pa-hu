@@ -1,0 +1,13 @@
+@hu_mako|46.0|20.3|hu|Makó
+Grand Hotel Glorius|h||37|Csanád vezér tér 2|6900||1nz|1ce|o
+Hotel Bástya|h|3|15|Szegedi út 2|6900||1nh|1ca|o
+Familia Panzio|h||||||1ni|1ga|o
+Flórián Vendégház|mh|||Strand körút|6900||1iz|1ba|o
+Lila Akác Panzió|mh||||||1gd|132|o
+Oázis Panzió|mh||||||1nk|1dx|o
+Virág Vendégház|mh||||||1oo|19f|o
+Ștefan|mh||||||1b5|2e0|o
+Hunyadi Panzió és Apartman|ap||7|Hunyadi utca 6/A|6900||1nd|1da|mo
+Ella Sun Apartman|ap||5|Teleki László utca 12|6900||1o9|1bz|mo
+Natura Apartman|ap||1|Strand körút 30|6900||1jb|1bd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1el|w9|mo

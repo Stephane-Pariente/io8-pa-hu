@@ -1,0 +1,12 @@
+@hu_felsotarkany|47.8|20.3|hu|Felsőtárkány
+Két Diófa Vendégház, Cafe & Bar|mh||6|Fő út 243|3324||1dh|zl|o
+Bambara Hotel|h|4||Bükkerdő sétány 2-4|3324||1d5|117|o
+Imókő Üdülő|mh||||||1d8|12m|o
+Nyitott Kapu vendégház|mh||||||1et|119|o
+Park Hotel** Táltos|h|2|||||1d4|12o|o
+Pitypang Vendégház|mh|||Tiszafa utca 3|3324||1ca|v3|o
+Sike vendégház|mh||||||1f1|10o|o
+Szabó Vendégház|mh||||||1ex|10p|o
+Szikla Fogadó|mh||||||1ex|11q|o
+Tűzmadár Vendégház|mh|||Dózsa György utca 61|3324||1a1|uk|o
+Virág Apartman|mh|||Virág utca 15|3324||191|ux|o

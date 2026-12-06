@@ -1,0 +1,9 @@
+@hu_kapuvar|47.4|16.8|hu|Kapuvár
+Axter vendégház|mh||||||1gx|1nr|o
+Hanság Szálloda|h||||||1hv|1q0|o
+Kantár fogadó|mo||||||1g7|1gk|o
+Kis Kócsag|mh||||||22b|2rv|o
+Szent Kristóf|h||||||1h2|1uf|o
+Appartement touristique (nom non renseigné)|ap||||||1g2|1xi|mo
+Appartement touristique (nom non renseigné)|ap|||Fürdő utca 46/G|9330||1iv|1tc|mo
+Hôtel (nom non renseigné)|h||||||1iw|1tw|mo

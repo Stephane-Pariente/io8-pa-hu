@@ -1,0 +1,4 @@
+@hu_algyo|46.2|20.1|hu|Algyő
+Levendula Hotel|h|3|18|Téglás utca 151|6750||y9|w0|o
+Appartement touristique (nom non renseigné)|ap||||||1em|1d9|mo
+Appartement touristique (nom non renseigné)|ap||||||1fg|1c2|mo

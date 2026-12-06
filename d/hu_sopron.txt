@@ -1,0 +1,75 @@
+@hu_sopron|47.5|16.4|hu|Sopron
+Fényes Panzió|mh||9|Kurucdomb sor 2|9400||1ei|1iz|o
+Ottó Pince Borozó és Panzió|mh||6|Répcefői sor 22|9400||1bb|1id|o
+Alpesi Trimmel|mh|||Felsőlövér út 25|9400||1dj|1ap|o
+Alpokalja|mh|||Bezerédj utca 4|9400||1d2|1ls|o
+Anna|mh|||Ady Endre út 51|9400||1eo|1as|o
+Bogi|mh|||Kertesi utca 24|9400||1i1|1ev|o
+Bschaden|mh|||Gazda utca 28|9400||1g4|1j3|o
+Bástya|mh|||Patak utca 40|9400||1gy|1h4|o
+Citadella|mh|||Citadella utca 33|9400||1ay|1gk|o
+Civitas|h|||II. Rákóczi Ferenc utca 33|9400||1ez|1fc|o
+Club Vital|mh|||Kertvárosi utca 38|9400||1fw|162|o
+Csőszkunyhó|mh|||Szent Mihály utca 35|9400||1gl|1iv|o
+Dali|mh|||Sport utca 48|9400||1bk|1h8|o
+Diána|mh|||Lővér körút 64|9400||1bi|1dv|o
+Dolmány|mh|||Virág utca 8|9400||1fs|1j9|o
+Elma|mh|||Bajcsy-Zsilinszky Endre utca 19|9400||1dr|1de|o
+Erhardt|mh|||Balfi út 10|9400||1fw|1i6|o
+Fagus Hotel|h|||Ojtozi fasor 3|9400||1ae|1dp|o
+Farkas|mh|||Brennbergi út 4|9400||1do|14s|o
+Fehér Rózsa|mh|||Pócsi utca 21|9400||1ek|1ij|o
+Fenyves|mh|||Jánostelep 80|9407||1oc|1lf|o
+Ferenczi Panzió|mh||||||1et|17n|o
+Florand Rooms&Wine|mh|||Szent Mihály utca 1|9400||1g8|1i1|o
+Füzi Panzió Étterem|mh|||Deákkúti út 10|9400||1e6|1bm|o
+Gibraltár|mh|||Bercsényi Miklós utca 35|9400||1dp|1ks|o
+Gold Apartmanház|h|||Faller Jenő utca 2|9400||1gq|1lk|o
+Gólyafészek|mh|||Fő utca 54|9494||164|21t|o
+Hotel Lövér|h|||Várisi út 4|9400||1ae|1d1|o
+Hotel Sopron|h|||Fövényverem utca 7|9400||1gq|1i0|o
+Hotel Szieszta|h|3||Lővér körút 37|9400||1bg|1cp|o
+Hét Pecsét|mh|||Zrínyi Miklós utca 14|9400||1dd|1ep|o
+Jägermeister|mh|||Bécsi út 81|9400||1i1|1fe|o
+Kazamata Panzió|mh||||||1di|1ie|o
+Krokodil|mh|||Fő utca 14|9494||15i|21u|o
+Lagler|mh|||Lővér körút 40/A|9400||1au|1fi|o
+Lukács|mh|||Akácfa sor|9494||13j|215|o
+Magyar Telekom üdülő|mh||||||1dk|19t|o
+Mandarin|h|||Baross út 1|9400||1ff|1ch|o
+Muck Turistaház|ah||||||15x|y3|o
+Márta|mh|||Alsóőrház köz 7|9400||1cp|1di|o
+Oázis|mh|||Orgona utca 4|9400||1ej|1az|o
+Palatinus|h|||Új utca 23|9400||1f7|1gy|o
+Pannonia|h|4||Várkerület 75|9400||1f1|1hg|o
+Panoráma|h|||Panoráma út 38|9400||1cg|1db|o
+Park Hostel|ah|||Ady Endre út 31|9400||1ej|1bt|o
+Patkó Panzió|mh|||Somfalvi út 24|9400||1hy|192|o
+Pihenőkereszt Panzió|mh|||Töpler Kálmán utca 8|9400||1de|1pl|o
+Pálma|mh|||Kölcsey Ferenc utca 2|9400||1fv|1e2|o
+Pólus|mh|||Rákosi út 1|9400||1g7|1jz|o
+Rejtekadó|ah||||||1if|1rm|o
+Ringhofer|mh|||Balfi út 52|9400||1f7|1is|o
+Rosengarten|h|||Lackner Kristóf utca 64|9400||1it|1ed|o
+Sas|mh|||Lővér körút 69|9400||1d5|1aj|o
+Selmeci vendégház|mh||||||1gt|1fe|o
+Solar Apartman Club Hotel|h|||Honvéd út 12|9400||1d2|1cb|o
+Sopronbánfalvi Pálos-Karmelita Kolostor|h|||Kolostorhegy utca 11|9400||1db|16a|o
+Soproni Gyermek és Ifjúsági Tábor|ah|||Brennbergi út|9400||1dg|xk|o
+Takács|mh|||Pócsi utca 18|9400||1ef|1i5|o
+Tercia Hubertus|mh|||Hubertusz út 1|9400||1i2|1g2|o
+Vadászkürt Panzió és Étterem|mh|||Udvarnoki utca 6|9400||1db|1eu|o
+Villa Mimi|mh|||Honvéd út 5|9400||1da|1cq|o
+Villa Sakura|mh|||Mikoviny utca 46|9400||1cj|1e5|o
+Wieden|mh|||Sas tér 13|9400||1gb|1hq|o
+Wollner|h|||Templom utca 20|9400||1f8|1gk|o
+Átrium|mh|||Kőszegi út 3|9400||1d9|1i7|o
+Alsólővér|ap|||Sport utca 46|9400||1bl|1h6|mo
+Andi|ap|||Ruszti utca 22|9400||1f5|1k1|mo
+Anita|ap|||Csóka köz 1|9400||1dt|1n2|mo
+Belváros|ap|||Várkerület 35|9400||1fz|1hn|mo
+Central|ap|||Major köz 1|9400||1g4|1gq|mo
+Ciklámen faházak|ch|||Brennbergi út|9400||1d7|ww|mo
+Hella|ap|||Deák tér 50|9400||1dr|1g5|mo
+Hello|ap|||Halász utca 22|9400||1fy|1ij|mo
+Vinosseum|ap||||||1gl|1hp|mo

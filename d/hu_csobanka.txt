@@ -1,0 +1,5 @@
+@hu_csobanka|47.5|18.8|hu|Csobánka
+Élet Háza|ah|||Margitliget 2|2014||16v|1ca|o
+Appartement touristique (nom non renseigné)|ap||6||||19e|1a3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fő út 22|2014||15s|1ap|mo
+Tiszolczy-ház|ch||||||1bt|1hr|mo

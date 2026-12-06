@@ -1,0 +1,13 @@
+@hu_josvafo|48.3|20.4|hu|Jósvafő
+Angyalház Vendégház|mh|||Petőfi Sándor utca 7|3758||1eq|17c|o
+Dapsy vendégház|mh||||||1e5|177|o
+Fecskefészek Vendégház|mh||||||1f9|167|o
+Forrásvölgy Vendégház|mh||||||1f8|164|o
+Garan vendégház|mh|||Petőfi Sándor utca 41|3758||1er|16e|o
+Jósva Vendégház|mh|||Ady Endre utca 2|3758||1ev|15v|o
+Kiscsermely Vendégház|mh|||Petőfi Sándor utca 27|3758||1es|16u|o
+Papp Ferenc Kutatóállomás|ah|||1|3758||1ic|121|o
+Kikötő Vendégház|ch|||Ady Endre utca 10|3758||1f4|15y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ef|171|mo
+Zuzmó Vendégház|ch|||Petőfi Sándor utca 51|3758||1en|15n|mo
+Ófalui vendégház|ch|||Dózsa György utca 5|3758||1f0|15j|mo

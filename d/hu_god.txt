@@ -1,0 +1,9 @@
+@hu_god|47.5|19.0|hu|Göd
+Gizella vendégház|mh|||Kereszt utca 20|2131||1gg|103|o
+Hotel Aphrodité|h||||||1du|143|o
+Hotel Golden Palace|h|4||Kádár utca 49|2132||1ic|15e|o
+Ilka csárda panzió|mh|||Pesti út 93/A|2131||1jp|11j|o
+Kék Duna Klub Hotel|h|||Kék Duna utca 34|2132||1n9|10g|o
+Duna-part Nyaralóházak|ch|||Jósika utca 14|2132||1m3|104|mo
+Hôtel (nom non renseigné)|h||||||1ni|10d|mo
+Nyitramenti|ap|||Margit utca 4|2132||1k8|149|mo

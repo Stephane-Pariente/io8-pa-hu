@@ -1,0 +1,6 @@
+@hu_biatorbagy|47.3|18.7|hu|Biatorbágy
+Iharosi-völgyi tábor|mh||5||||1ad|14g|o
+Hotel Pontis|h|||Viadukt utca 10|2051||1bu|zd|o
+Margaréta-Bia Kemping|mh|||Bethlen Gábor utca 25|2051||1b6|wm|o
+Rozmaring Panzió és Munkásszállás|mh|||Rozmaring utca 3/a|2051||19l|vy|o
+Maison d'hôtes (nom non renseigné)|mh|||Szabadság út 18|2051||1ai|w8|mo

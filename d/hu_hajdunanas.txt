@@ -1,0 +1,13 @@
+@hu_hajdunanas|47.7|21.2|hu|Hajdúnánás
+Hotel Medián|h||28|Hunyadi utca 13|4080||146|1qn|o
+Amazon panzió|h||||||1zb|17v|o
+Bányász Üdülő|mh||||||10m|1p6|o
+Diófa Motel-Csárda|mo|||Tar Kálmán utca 1|4080||173|1re|o
+Kati Vendégház|mh|||Baross utca 1/a|4080||11g|1qu|o
+Panzió|mo||||||yx|2br|o
+Tókert Vendéglő és Panzió|h||||||20j|155|o
+Chalet (nom non renseigné)|ch||||||1xe|15g|mo
+Chalet (nom non renseigné)|ch||||||1xs|152|mo
+Chalet (nom non renseigné)|ch||||||1y0|15i|mo
+Rózsika Apartman|ap|||Bocskai út 92|4080||11i|1qv|mo
+Éva Apartman|ap|||Nyíregyházi utca 3|4080||154|1sb|mo

@@ -1,0 +1,3 @@
+@hu_fot|47.5|19.0|hu|Fót
+Bíró Háza panzió|h||16|Károlyi István utca 22|2151||sx|1ij|o
+Pálma Panzió|ap|||Kemény Gusztáv utca 14|2151||ux|1gx|mo

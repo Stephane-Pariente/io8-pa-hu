@@ -1,0 +1,31 @@
+@hu_csopak|46.8|17.8|hu|Csopak
+Artemisia Vendégház|mh||||||1b9|11d|o
+Beachfront Haven|mh|||Tüskésalja utca 17|8229||18m|wd|o
+Buborék|mh|||Fürdő utca 37|8229||1bs|116|o
+F-24 Vendégház|mh|||Füredi út 24|8229||1dc|wj|o
+Fogadlak|mh|||Füredi út 24|8229||1dc|wk|o
+Hanna Apartman|mh|||Füredi út 26|8229||1db|wg|o
+Hanna Nyaralóház|mh|||Patak utca 22/a|8229||1ck|zk|o
+Holiday Hotel Csopak|h|||Szépkilátó utca 38|8229||1ax|10f|o
+Hotel Csopak Resort & Lake|h|4||Örkény István sétány 1-2|8229||1b2|11f|o
+Kagyló Hotel|h|||Sport utca 1|8229||1cw|11t|o
+Kisház a hegyen|mh|||Csákányhegyi utca 28|8229||1gh|z4|o
+Krisztina Vendégház|mh|||Bodonkuti utca 9|8229||1d1|wb|o
+Mangolia Room & Spa|mh|||Fecske utca 2|8229||1da|z4|o
+Monte Balaton|mh||||||1hh|12d|o
+Nádaskúti Ház|mh|||Nádaskuti utca 7|8229||1c2|tv|o
+Pacsirta Vendégház|mh|||Pacsirta utca 16|8229||1bf|un|o
+Panoráma Vendégház|mh|||Csákányhegyi utca 56|8229||1gw|zn|o
+Park Panzió|mh||||||1lb|w3|o
+Perla Balaton|mh|||Arany János út 11|8229||1ep|104|o
+Vöröskút Panzió|mh|||Simoga köz 9|8229||1ec|xb|o
+Éva nyaralóház|mh|||Mandulavirág utca 48|8229||1bx|11s|o
+Hôtel (nom non renseigné)|h||16||||1d3|12f|mo
+Appartement touristique (nom non renseigné)|ap|||Patakvölgyi utca 7|8229||1cl|zx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Füredi út 25|8229||1dp|wl|mo
+Orchidea Apartman|ap|||Berekháti utca 25|8229||1d9|ya|mo
+Rozmaring Apartman|ap|||Gyöngyvirág utca 9|8229||1ba|117|mo
+Sétány Apartman|ap|||Fürdő utca 77|8229||1b2|11t|mo
+Ti-Ni Apartman|ap||||||1c7|yf|mo
+Vár-Lak Apartman|ap|||Balaton utca 23|8229||1c6|119|mo
+Éva Apartmanház|ap|||Füredi út 16|8229||1df|x2|mo

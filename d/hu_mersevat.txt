@@ -1,0 +1,6 @@
+@hu_mersevat|47.1|17.0|hu|Mersevát
+Marcal-parti vendégház|mh||3|Ady Endre tér 2|9531||1g8|1n9|o
+Joó-tó Rönk-Vendégház|mh||||||1nu|241|o
+Jufa|h|4|||||13r|149|o
+Vasvirág Hotel|h|3|||||15m|16b|o
+Uf酒店|ap||||||125|14k|mo

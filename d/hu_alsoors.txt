@@ -1,0 +1,19 @@
+@hu_alsoors|46.8|17.8|hu|Alsóörs
+Alsóörs Marina Hotel|h|||Vasút utca 7|8226||1f9|1d9|o
+Barátság ház|mh||||||1g8|1b3|o
+Club Panoráma Prémium|h|||Füredi utca 24|8226||1g3|1f0|o
+Csillag Vendégház|mh|||Május 1. utca 2|8226||1gy|1bx|o
+Gáspi Vendégház|mh|||Endrődi Sándor utca 7/A|8226||1hw|1ck|o
+Hotel Aranysas|h|3||Szegfű utca 13/A|8226||1g9|1ex|o
+Hotel Mayer|h|||Suhatag utca 4-6|8226||1hh|1b3|o
+Margaréta Vendégház|mh|||Alkotmány utca 7|8226||1gw|1bm|o
+NEB Garden|mh||||||1hf|1eq|o
+Vento Balaton|mh|||Szent István utca 6|8226||1ft|1cp|o
+Wellness Hotel Laroba|h|||Füredi utca 42|8226||1fn|1d7|o
+Yorki Vendégház|mh|||Szent István utca 23|8226||1ge|1ch|o
+Maison d'hôtes (nom non renseigné)|mh||8|Révész utca 3|8226||1h8|1f2|mo
+Appartement touristique (nom non renseigné)|ap|||Római út|8226||1i5|1es|mo
+Blaha Lujza Apartman|ap|||Blaha Lujza utca 14|8226||1e8|1a9|mo
+Iluska apartman|ap|||Madách Imre utca 1|8226||1gg|1c5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rizling köz 7|8226||1h4|1dg|mo
+Mandula Apartman|ap|||Mandula út 11|8226||1ig|1da|mo

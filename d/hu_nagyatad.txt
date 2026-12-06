@@ -1,0 +1,7 @@
+@hu_nagyatad|46.0|17.2|hu|Nagyatád
+Wellness Hotel Viktória|h|3|19|Mártírok útja 20|7500||1qn|19z|o
+Park Hotel|h|3|18|Széchenyi tér 1/A|7500||1rq|19v|o
+Mooi Panzió & Caffee|mh|||Széchenyi tér 36|7500||1rs|19f|o
+Nagysalléri Vadászház|h||||||1hr|2cl|o
+Solar Hotel|h|3||Széchenyi tér 28|7500||1rk|195|o
+Sziágyi Erdei iskola|ah||||||141|2bk|o

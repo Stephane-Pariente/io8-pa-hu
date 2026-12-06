@@ -1,0 +1,4 @@
+@hu_szabadszallas|46.7|19.1|hu|Szabadszállás
+Ádám Tanya Fogadó|h|3|18|Balázspuszta tanya 146|6080||1hr|241|o
+Hármaspuszta vendégház|mh||||||124|1gn|o
+Reitergasthof|mo||||||1j7|23f|o

@@ -1,0 +1,51 @@
+@hu_oriszentpeter|46.7|16.2|hu|Őriszentpéter
+Meseszer ifjúsági szállás|ah||6|Városszer 95|9941||12z|1or|o
+Szelíd Vadlak|mh||3|Baksaszer 90|9941||121|1o6|o
+Vackor vendégház|mh||2|Kovácsszer 62/B|9941||14s|1o6|o
+Őri Art Inn|mh||2|Galambosszer 15|9941||12r|1jk|o
+Kemencés Kuckó|mh||1|Alszer 16/2|9941||12w|1sj|o
+Akácméz Apartman|mh|||Baksaszer 61A|9941||11b|1om|o
+Alszeri Rönk Vendégház|mh||||||12r|1rg|o
+Angyal porta vendégház|mh|||Keserűszer 6A|9941||14y|1i7|o
+Apkó Vendégház|mh|||Baksaszer 62|9941||11g|1or|o
+Bogár Vendégház|mh||||||12d|1s3|o
+Bárányos vendégház|mh|||Templomszer 22|9941||15y|1kr|o
+Centrum Panzió|mh||||||12g|1pf|o
+Csillag Vendégház|mh|||Városszer 58|9941||13f|1o6|o
+Domino Vendégházak és Turistaszálló|mh|||Siskaszer 5/A|9941||14z|1n9|o
+Egyszervolt Vendégház|mh||||||12r|1jv|o
+Erdőalja Vendégház|mh|||Égésszer 44|9941||12r|1nh|o
+Ezerjó Ökofogadó|mh|||Égésszer 53|9941||13e|1n6|o
+Faluszéli Vendégház|mh|||Égésszer 15|9941||12n|1ja|o
+Farkasdombi Vendégház|mh||||||136|1r5|o
+Fazekas Vendégház és Kemping|mh||||||14n|1p4|o
+Fecskefészek Vendégház|mh||||||13p|1ll|o
+Galagonya Porta|mh||||||12s|1so|o
+Galambdúc Vendégház|mh|||Keserűszer 1|9941||14t|1ja|o
+Gergócs Miklós vendégháza|mh||||||14h|1p6|o
+Gergócs Vendégház|mh|||Kovácsszer 42|9941||14g|1p5|o
+Golomán vendégház|mh||||||18a|1um|o
+Gólyahír Vendégház|mh|||Galambosszer 16D|9941||12n|1k1|o
+Harmatfű Természetvédelmi Oktatóközpont|mh||||||15u|1mb|o
+Határcsárda|mh||||||vq|1b2|o
+Hársfa Fogadó|mh|||Siskaszer 13/B|9941||15k|1mj|o
+Kati Vendégház|mh|||Galambosszer 18|9941||13f|1mp|o
+Kerek-perec Vendégház|mh|||Galambosszer 16C|9941||12n|1jr|o
+Kerekeskút vendégház|mh||||||15x|1kv|o
+Keserűszeri Vendégház|mh|||Keserűszer 17|9941||141|1gr|o
+Kiadó szoba|mh||||||125|1pp|o
+Madár vendégház|mh||||||t2|1fc|o
+Margaréta Vendégház|mh|||Városszer 44|9941||12s|1os|o
+Molnár Vendégház|mh|||Templomszer 32|9941||15q|1lt|o
+Nika Vendégház|mh|||Kovácsszer 55|9941||14q|1nv|o
+Pagony Vendégház|mh|||Keserűszer 13|9941||154|1h8|o
+Patika vendégház|mh||||||12o|1p6|o
+Pfeiffer Méhészet|mh|||Keserűszer 14|9941||14y|1gv|o
+Sziklakert Vendégház|mh|||Alszer 21/A|9941||12y|1sd|o
+Taligakerék vendégház|mh|||Kovácsszer 70|9941||14n|1ow|o
+Tókert Vendégház|mh|||Baksaszer 13|9941||110|1qi|o
+Városszeri Porta|mh|||Városszer 40|9941||12o|1ol|o
+reBORONA|mh|||Gombászó utca 3|9941||10a|1jy|o
+Áfonya Vendégház|mh||||||12s|1rw|o
+Őri Art Inn|mh|||Kovácsszer 67|9941||15r|1p0|o
+Szentpéteri Rigó Vendégház|ch|||Templomszer 11|9941||15m|1km|mo

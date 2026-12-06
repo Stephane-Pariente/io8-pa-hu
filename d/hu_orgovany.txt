@@ -1,0 +1,5 @@
+@hu_orgovany|46.5|19.3|hu|Orgovány
+Venyige Tanya|mh||4|225|6077||1xw|z3|o
+Végh Birtok és Vendégház|mh||2|63|6077||1yx|vc|o
+Nádas Tanya|mh||1|85|6077||1rh|1tx|o
+Vince lovarda|mh||||||19c|1iv|o

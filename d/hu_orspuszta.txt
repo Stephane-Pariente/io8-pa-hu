@@ -1,0 +1,5 @@
+@hu_orspuszta|46.7|18.4|hu|Örs puszta
+Hotel Kovács|h||||||1j2|1ne|o
+Kis Vendégház (Örspuszta)|mh||||7014||15f|1du|o
+Nagy Vendégház (Örspuszta)|mh||||7014||15y|1dc|o
+Panzió és Pizzéria|mh||||||1g7|1ot|o

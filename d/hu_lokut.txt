@@ -1,0 +1,4 @@
+@hu_lokut|47.1|17.7|hu|Lókút
+Deres Apartmanház|mh|||Bem József utca 58|8425||td|1al|o
+Hilwa Vendégház|mh||||||tp|18e|o
+Paradicsom Ház|ah|||Bem József utca|8425||t5|1bz|o

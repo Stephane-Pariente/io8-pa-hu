@@ -1,0 +1,5 @@
+@hu_szarvasko|47.8|20.2|hu|Szarvaskő
+Szarvaskő Vendégház|mh||3||||1g8|104|o
+Szarvaskői turistaház|mh||||||1fa|132|o
+Öko-Park Panzió-Kemping és Kalandpark|mh|||Borsod utca 9|3323||1gl|zw|o
+Szarvaskői kulcsosház II|ch||||||1gc|10t|mo

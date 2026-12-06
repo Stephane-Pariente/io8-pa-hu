@@ -1,0 +1,5 @@
+@hu_gagyapati|48.3|20.8|hu|Gagyapáti
+Csűr Vendégház|mh|||Kossuth utca 15|3837||u7|1j3|o
+Rejtekadó vendégház|mh||||||ta|1bu|o
+Számadó vendégház|mh||||||tf|1cb|o
+Völgy vendégház|mh||||||t3|1bg|o

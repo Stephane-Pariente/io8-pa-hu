@@ -1,0 +1,5 @@
+@hu_vaszoly|46.8|17.6|hu|Vászoly
+Boros-vendégház|mh|||Kossuth utca 14|8245||13e|17z|o
+Gádor tábor|ah||||||13a|17r|o
+Kőhíd Vendégház|mh|||Petőfi utca 5|8245||13m|181|o
+Szent Jakab Villa|h||||||13b|188|o

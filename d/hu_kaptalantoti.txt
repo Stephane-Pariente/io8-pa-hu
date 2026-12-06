@@ -1,0 +1,4 @@
+@hu_kaptalantoti|46.7|17.4|hu|Káptalantóti
+Alpaka Apartman|mh|||Petőfi Sándor utca 113|8283||15n|ue|o
+Hiláriusz vendégház|mh|||Badacsony útja 37|8283||14k|vq|o
+Liliom vendégház|mh||||||169|we|o

@@ -1,0 +1,4 @@
+@hu_rajka|47.8|17.0|hu|Rajka
+Hotel Rajka|h|2||Bem apó utca 2|9224||1hq|1hu|o
+Kiserdő Vendégház|mh|||Ady Endre utca 14|9224||1kv|1hr|o
+Maison d'hôtes (nom non renseigné)|mh|||Kossuth Lajos utca 75|9224||1jj|1ir|mo

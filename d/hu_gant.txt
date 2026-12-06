@@ -1,0 +1,4 @@
+@hu_gant|47.2|18.2|hu|Gánt
+Németh Gyula turistaház|mh||2|Fő utca 7|8082||1xw|1uw|o
+Gránás Turistaház|mh|||Béke tér 17|8082||1ha|1gh|o
+Boldogkert|ap|||Fő utca 23|8082||1yo|1u0|mo

@@ -1,0 +1,8 @@
+@hu_mad|48.0|21.1|hu|Mád
+Mádi Kúria Hotel|h|3|24|Rákóczi utca 48|3909||1i0|1dr|o
+Furmint ház|mo||||||1hg|1df|o
+Hotel Botrytis|h|||Batthyány utca 10|3909||1hz|1e9|o
+Royal Bor Vendéglátás|mo|||Rákóczi utca 35|3909||1hl|1dd|o
+Vendégház|mh||||||1j0|1ed|o
+Zsirai Vendégház|mh|||Batthyány utca 28|3909||1hl|1e6|o
+Motel (nom non renseigné)|mo||||||1dq|1k5|mo

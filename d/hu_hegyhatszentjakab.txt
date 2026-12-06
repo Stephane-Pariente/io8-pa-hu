@@ -1,0 +1,7 @@
+@hu_hegyhatszentjakab|46.7|16.4|hu|Hegyhátszentjakab
+Tuplica Vendégház|mh||2|Jókai utca 3|9934||19w|13y|o
+György Nyaraló|mh||||||1d0|16c|o
+Nádkunyhó Vendégház|mh||||||1ap|148|o
+Vadása Ház|h||||||1ae|158|o
+Vadása Motel és Étterem|mh||||||1db|15j|o
+Ninszianna Apartman|ap||1|Dózsa György utca 14|9934||1ap|13v|mo

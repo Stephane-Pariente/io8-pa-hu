@@ -1,0 +1,83 @@
+@hu_berekfurdo|47.2|20.7|hu|Berekfürdő
+Megbékélés Háza Református Konferenciaközpont|h||30|Berek tér 19|5309||1f8|13e|o
+Vacsacsi Vendégház|mh||2|Harmat utca 5|5309||1h1|149|o
+1. sz. Áros Vendégház|mh|||Fodor József utca 29|5309||1fu|127|o
+2. sz. Áros vendégház|mh|||Fodor József utca 46|5309||1fz|11w|o
+Abacus Vendégház|mh|||Muskátli utca 14|5309||1e2|12a|o
+Abád-Apartman Berek-Berény|mh|||Hortobágyi út 3|5309||1fv|146|o
+Apartman "Hortobágy"|mh|||Fürdő utca 24|5309||1fs|12n|o
+Apartman Merops Berekfürdő|mh|||Fodor József utca 16|5309||1fh|12j|o
+Aranyhaj-lak (magánszálláshely)|mh|||Fürdő utca 16|5309||1fn|12s|o
+Barbara Apartmanház|mh|||Csepp utca 6|5309||1fl|10b|o
+Berek Thermal|mh|||Fátyol utca 6|5309||1f2|13w|o
+Berek Vendégház|mh|||Határ utca 17|5309||1g2|100|o
+Bódi Apartman|ah||||||1fv|12k|o
+Búzavirág Apartman|mh|||Búzavirág utca 27|5309||1ee|11y|o
+CO-OP STAR Zrt. Üdülő|mh|||Pávai Vajna Ferenc utca 9|5309||1gh|14p|o
+Cseresznyés Apartman|mh|||Fodor József utca 58|5309||1ga|11i|o
+Dániel-farm Vendégház|mh|||Fodor József utca 26|5309||1fo|12b|o
+Erzsébet Vendégház|mh|||Vadvirág utca 20|5309||1gy|138|o
+Eszter Vendégház|mh|||Haraszt utca 22|5309||1e7|13f|o
+Fecske Apartmanház|mh|||Búzavirág utca 2|5309||1et|12t|o
+Fenyő Vendégház|mh|||Berek tér 8|5309||1f7|12t|o
+Feri Apartman|mh|||Bagoly utca 8|5309||1em|13v|o
+Florianus Apartman|mh|||Harmat utca 26|5309||1hd|13o|o
+Flóra Apartman|mh|||Bagoly utca 6|5309||1en|13u|o
+Gerle Apartman|mh|||Gerle utca 16|5309||1el|154|o
+Gyöngy Apartman|mh|||Gyöngyvirág utca 11|5309||1h2|13j|o
+Haraszt Nyaraló|mh|||Haraszt utca 6|5309||1ed|136|o
+Holiday House|mh|||Fürdő utca 19|5309||1fr|12f|o
+Horgásztó Motel|mh|||Fürdő utca 48|5309||1g9|11z|o
+Hétvégi ház|mh|||Vadvirág utca 17-19|5309||1h1|139|o
+Ifjúsági szálló és kápolna|ah|||Berek tér 19|5309||1f7|13p|o
+Illaberek Apartman|mh||||||1gt|156|o
+Kaiser Panzió és étterem|mh||||||wz|1qq|o
+Kata Apartmanház|mh|||Bagoly utca 5|5309||1el|13q|o
+Kisfenyő üdülőház|mh|||Fenyő utca 35|5309||1fu|11t|o
+Kiss-apartman|mh|||Szeder utca 5|5309||1f5|13y|o
+Kovács Vendégház|mh|||Határ utca 11|5309||1fz|zt|o
+MINARDI Vendégházak|mh|||Radnóti Miklós utca 24/a|5309||1fj|11o|o
+Madarak Éneke Vendégház|mh|||Fodor József utca 36|5309||1fu|121|o
+Maxilux Apartman|mh|||Bagoly utca 13|5309||1eh|13w|o
+Motel California|mo|||IV. Béla király út 9|5309||1er|120|o
+Mária Zsófia Lak|mh|||Fürdő utca 21|5309||1ft|12f|o
+Napsugár Vendégház|mh|||Fenyő utca 15|5309||1fi|129|o
+Nimród Hotel|h||||||wj|1ql|o
+Nyaraló (magánszállás)|mh|||Fátyol utca 4|5309||1f3|13u|o
+Nóra Vendégház|mh|||Fodor József utca 4/a|5309||1fb|12s|o
+OPUS TITÁSZ Áramhálózati Zrt. Berekfürdő üdülő|mh|||Fürdő utca 34|5309||1g0|12c|o
+Olajos Apartman|mh|||Fürdő utca 33|5309||1fz|123|o
+OÉÁ Gyöngyösoroszi Nyugdíjas Alapszevezet Pihenőháza|mh|||Vadvirág utca 8|5309||1gq|13h|o
+Puszta Apartman|mh|||Szeder utca 2|5309||1f8|13y|o
+Puszta Hotel|h|||Vadgalamb utca 4-6|5309||1ef|13v|o
+Relax Vendégház|mh|||Seregély utca 6/2|5309||1fa|13r|o
+Riverside Vendégház|mh|||Fenyő utca 19|5309||1fk|125|o
+Rózsa Apartman|ah||||||1ev|11t|o
+Silver Apartman|mh|||Eper utca 27|5309||1hc|13i|o
+Szent László Lelkigyakorlatos Ház és Gyógyüdülő|h||||||1fw|13x|o
+Szilvi & Panna Vendégház|mh|||Fodor József utca 34|5309||1ft|124|o
+Széll Apartman|mh|||Cserháti utca 2/a|5309||1ej|13b|o
+Termál Hotel Pávai|h|||Pávai Vajna Ferenc utca 4|5309||1ge|146|o
+Thermal Hotel Szivek|h|3||Hortobágyi út 1|5309||1fs|145|o
+Touring Hotel|h|2||Berek tér 13|5309||1fu|13p|o
+Tópart Apartman|mh|||Nap utca 1|5309||1h4|14l|o
+Vadgalamb Üdülőház|mh|||Vadgalamb utca 2|5309||1eb|13n|o
+Viki Vendégház|mh|||Csalán utca|5309||1eo|14a|o
+Viki Vendégház|mh|||Fátyol utca 1|5309||1f2|13p|o
+Viktória Üdülőház|mh||||||1fv|14f|o
+Virág Liget Apartman|mh|||Pávai Vajna Ferenc utca 8|5309||1gr|14t|o
+Virág Vendégház|mh|||Veres Péter utca 63|5309||1fn|zb|o
+Vivien Vendégház|mh|||Nap utca 13|5309||1ha|14b|o
+Vivien Vendégház 2.|mh|||Nap utca 15|5309||1hb|14a|o
+Várlak vendégház|mh|||Búzavirág utca 34|5309||1eb|11z|o
+Zsuzsavendégház|mh|||Móricz Zsigmond utca 29|5309||1fi|111|o
+Árvácska Apartman|mh|||Árvácska utca 2|5309||1el|13k|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fc|131|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g8|145|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g3|127|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nád utca 2|5309||1fl|14l|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fürdő utca 17|5309||1fp|12k|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fodor József utca 62|5309||1g9|11e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gárdonyi Géza utca 24|5309||1g2|10a|mo
+Maison d'hôtes (nom non renseigné)|mh||||5309||1f3|14q|mo
+Retró szállás|ch|||Berek tér 14|5309||1fi|140|mo

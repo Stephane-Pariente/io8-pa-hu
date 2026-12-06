@@ -1,0 +1,124 @@
+@hu_hajduszoboszlo|47.2|21.1|hu|Hajdúszoboszló
+Barátság Gyógy- és Wellness Szálloda|h|3|135||||1y4|2cs|o
+AURA Apartman|mh|||Jázmin utca 5|4200||1wz|2de|o
+Ada Apartman|mh|||Tulipán utca 30|4200||1ws|2dr|o
+Aida Apartman|mh|||Bánomkerti út 35|4200||1zc|2dx|o
+Airport Panzio|mh|||Böszörményi utca 46|4200||1yr|293|o
+Alfa Apartman|mh|||Tulipán utca 18|4200||1x0|2dp|o
+Alom Apartman|mh|||Bessenyei György utca 4|4200||1wu|2bl|o
+Alom Apartman|mh|||Wesselényi utca 40|4200||1wg|2ce|o
+Angyal Apartman|mh|||Jókai sor 17|4200||1x1|2bu|o
+Angyal Apartmanok|mh|||Hőforrás utca 47|4200||1wg|2dm|o
+Aqua Apartman|mh|||Mikes utca 3|4200||1yb|292|o
+Aqua Azur Guesthouse|mh|||Tompa utca 28|4200||1w8|2bv|o
+Aqua Centrum|mh|||Hőforrás utca 19|4200||1wu|2cy|o
+Aranyoroszlán Panzió|mh|||Bessenyei György utca 14|4200||1wn|2bw|o
+Attila Stúdió Apartments|mh|||Damjanich utca 29|4200||1zc|2d7|o
+Babarózsa vendégház|mh|||Bartók Béla utca 63|4200||1vy|2fh|o
+Bagolyvár Apartman|mh|||Sós dűlő 2|4200||1w5|2g3|o
+Bartók-Csató György|mh|||Attila utca 44|4200||1w6|2cc|o
+Bella Stúdió Apartments|mh|||Damjanich utca 31|4200||1zd|2d8|o
+Báró Palace|h|||Damjanich utca 50|4200||1yt|2c7|o
+Cozy Apartment|mh|||Bródy Sándor utca 50|4200||1zn|2bx|o
+Csillám Vendégház|mh|||Vörösmarty utca 22|4200||1wc|2be|o
+Csontos Vendégház Hajdúszoboszló|mh|||Vörösmarty utca 24|4200||1wd|2bg|o
+Demeter Apartman|mh|||Damjanich utca 30|4200||1ye|2bx|o
+Diána Apartmanház|mh|||Ibolya utca 4|4200||1xd|2d3|o
+Dorina Vendégház|mh|||Hajnal utca 19|4200||1x9|26r|o
+Délibáb Hotel|h|||József Attila utca 5-7|4200||1xn|2an|o
+Erdőszéli Apartman|mh||||||1z6|2e8|o
+Erica Apartman I|mh|||Tulipán utca 24|4200||1ww|2dl|o
+Falusi szállás|mh||||||1hm|2x5|o
+Fenyves Üdülőház|h|||Pávai Vajna utca 2-4|4200||1ys|2cu|o
+Forrás Panzió|mh|||Szabó László zug 14|4200||1x2|2a8|o
+Frank Vendégház|mh|||Tóth Árpád utca 8|4200||1z1|2ct|o
+Gabi Lux Apartman|mh|||Bánomkerti út 26|4200||1z3|2df|o
+Garden Apartmanház|mh|||Vörösmarty utca 77|4200||1wf|2bp|o
+Gázláng Apartmanház|mh|||Gázláng utca 7|4200||1wq|2e0|o
+Hajdu Apartman|mh|||Jázmin utca 3|4200||1wy|2dg|o
+Hajdú Kastély Hotel|h|3||Kölcsey utca 42|4200||1xf|29z|o
+Harmony Panzió|mh|||Damjanich utca 58|4200||1yx|2cj|o
+Harmónia Apartman|mh|||Margaréta utca 20|4200||1xj|2ea|o
+Harsányi Vendégház|mh|||Hajnal utca 17|4200||1x8|26q|o
+Holet M|h|||Gábor Áron utca 34|4200||1z6|2by|o
+Holiday Apartman|mh||||||1wn|2cq|o
+Hotel Aqua Blue|h|2|||||1x1|2ai|o
+Hotel Atlantis|h|||Damjanich utca 10|4200||1y5|2bi|o
+Hotel Aurum|h|4|||||1xv|2ce|o
+Hotel Aurum Family|h||||||1xm|2cd|o
+Hotel Bungalló|h||||||1ys|2cl|o
+Hotel Holidays|h|3||Böszörményi utca 11|4200||1xn|28l|o
+Hotel Hőforrás|h||||||1ya|2cy|o
+Hotel Járja|h|3|||||1xu|2bv|o
+Hotel Karádi|h|||Bányász utca 35|4200||1w9|2am|o
+Hotel Kristály|h|||Bányász utca|4200||1wc|2as|o
+Hotel Négy Évszak|h|3||Jókai sor 12|4200||1wx|2bk|o
+Hotel Nóra|h|||Arany János utca 43|4200||1wm|2b1|o
+Hotel Silver|h|4|||||1yk|2d1|o
+Hotel Zenubia|h|||József Attila utca 14|4200||1xh|2aj|o
+Hungarospa Thermal Hotel|h|||József Attila utca 25|4200||1yj|29o|o
+Hunguest Hotel Apollo|h|4|||||1yh|2cn|o
+Hunguest Hotel Aqua-Sol|h|4|||||1xs|2bm|o
+Hunguest Hotel Béke|h||||||1y9|2c5|o
+Ildi Apartman|mh|||Bánomkerti út 47|4200||1zi|2e4|o
+Ilona Apartman|mh|||Jókai sor 17/A|4200||1x0|2bs|o
+Ilona Apartman|mh|||Bánomkerti út 88|4200||1zs|2e8|o
+Ilona Vendégház|mh|||Bartók Béla utca 51|4200||1w0|2f6|o
+In Hotel|h|3|||||1xr|2ce|o
+Inga Hotel|h|||Gázláng utca 6|4200||1wo|2dq|o
+Izabella Panzió|mh|||Gábor Áron utca 41|4200||1yh|2bk|o
+Judit Apartmanház|mh|||Bánomkerti út 64|4200||1zd|2dq|o
+Júlia Panzió|mh|||Hőforrás utca 30/A|4200||1wg|2du|o
+Karikás Étterem|mh|||Hőforrás utca 27|4200||1wq|2d4|o
+Kastély Panzió|mh||||||1yj|2bx|o
+Katalin Apartman|mh|||Attila utca 56|4200||1wr|2cn|o
+Kemencés Panzió|h|||Daru zug 1/A|4200||1wx|2ap|o
+Klára Apartmanház|mh|||Wesselényi utca 66/B|4200||1w1|2dn|o
+Korona Hotel|h|||József Attila utca 12|4200||1xf|2an|o
+Leda|mh|||Bánomkerti út 33|4200||1za|2dx|o
+Linden House|mh|||Hársfa utca 27|4200||1zv|2bz|o
+Liza Apartmanház|mh|||Gábor Áron utca 55|4200||1yn|2bu|o
+Lorena Apartman|mh|||Bánomkerti út 86|4200||1zr|2e7|o
+Mariann Apartman|mh|||József Attila utca 16|4200||1xk|2af|o
+Marika Apartman|mh|||Bánomkerti út 67|4200||1zt|2ej|o
+Marinica Apartman|mh|||Böszörményi utca 2/A|4200||1xi|28c|o
+Márvány Panzió|h|||Szabó László zug 2|4200||1xd|2ak|o
+Mátyás Király Gyógyszálloda|h|3||Mátyás király sétány 17|4200||1xy|2cn|o
+Napfény Vendégház|mh|||Wesselényi utca 62|4200||1w3|2df|o
+Nati Vendégház|mh|||Kenézy utca 5|4200||1wj|280|o
+Natália Apartmanház|mh|||Ibolya utca 2|4200||1xd|2d4|o
+Nelson Hotel|h|4||Hősök tere 4|4200||1vq|28r|o
+Panoráma Wellness Apartman Hotel|h|4|||||1y0|2d5|o
+Park Hotel Ambrózia|h|3|||||1xw|2bz|o
+Plage Hotel|h|||Gólya zug 2-4|4200||1x2|2am|o
+Platán Garden|h||||||1yv|2bk|o
+Royal Apartman|mh|||Jázmin utca 4|4200||1ww|2dd|o
+Rudolf Hotel|h|3|||||1ye|2d4|o
+Siesta Üdülőszálló|h||||||1zh|2az|o
+Sámson Apartman|mh|||Hőforrás utca 6/A|4200||1wv|2d5|o
+Th-Lux Apartman|mh|||Thököly utca 53/A|4200||205|2dr|o
+The 4 lurko apartment|h||||||1ys|2e0|o
+Thermal Hotel Victoria|h|3|||||1xp|2cy|o
+Tisch Vendégház|mh|||Damjanich utca 60|4200||1z5|2cs|o
+Tuba Tanya|mh||||||2cq|282|o
+Villa Endante|mh|||Sport utca 2|4200||1yo|2d9|o
+Villa Rubin|mh|||Deák Ferenc utca 15|4200||1wq|2cf|o
+Villa Toscana|mh|||Thököly utca 55|4200||207|2du|o
+Ábel Apartman|mh|||Tulipán utca 28|4200||1wu|2dp|o
+Éva Apartmanház|mh|||Major utca 30|4200||1x4|29t|o
+Öreg Bence Háza|mh|||Damjanich utca 54|4200||1yt|2ce|o
+Apartman Pávai-Silye|ap|||Gábor Áron utca 36|4200||1z5|2c2|mo
+Apartman-Romance|ap|||Pávai Vajna utca 17|4200||1z7|2ca|mo
+Appartement touristique (nom non renseigné)|ap|||Nyárfa utca 6|4200||1zv|2bb|mo
+Barbi Apartman|ap||||||1xq|2e0|mo
+Bea Apartman|ap||||||1xk|2ef|mo
+Bocskai apartman|ap|||Bocskai utca 7/b|4200||1vb|28t|mo
+Gazdag Apartman|ap|||Pávai Vajna utca 44|4200||1zp|2b4|mo
+Hôtel (nom non renseigné)|h||||||1ur|ve|mo
+Hôtel (nom non renseigné)|h||||||1xo|2am|mo
+Imre Apartman|ap||||||1xj|2eb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Huba utca 5|4200||1ys|28q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jázmin utca 12|4200||1wz|2d6|mo
+Marika Apartmanház|ap|||Lovas utca 20|4200||1y7|29m|mo
+Mediterrán Vendégház|ap|||Böszörményi utca 27/A|4200||1yb|28j|mo
+NikoLux Apartman|ap|||Móricz Zsigmond utca 16|4200||1ws|27f|mo

@@ -1,0 +1,5 @@
+@hu_dunaharaszti|47.2|18.9|hu|Dunaharaszti
+Camino|mh|||Haraszthy Ferenc utca 7|2330||150|1ia|o
+Kisduna Panzió|mh|||Fő út 103|2330||15q|1dw|o
+Rengő panzió|mo||||||10x|19a|o
+Tóth Panzió|mh||||||16i|12l|o

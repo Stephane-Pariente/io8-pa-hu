@@ -1,0 +1,12 @@
+@hu_magyaregregy|46.1|18.2|hu|Magyaregregy
+Erdei iskola|mh||||||193|xv|o
+Kadarka kulcsosház|mh||||||zj|xj|o
+Kozmann vendégház|mh|||Rákóczi utca 61|7332||16i|v5|o
+Póra-vendégház|mh|||Rákóczi utca 97|7332||17q|un|o
+Rubinvölgyi Apartmanház|mh|||Kossuth utca 146|7332||175|ua|o
+Somfai-ház|mh|||Rákóczi utca 6/a|7332||15u|um|o
+Szebényi vendégház|mh|||Zrínyi utca 16|7332||14n|t4|o
+Vaddgesztenye Panzió|h|||Petőfi utca 13|7332||141|t2|o
+Vadjuhar házikó|mh|||Kossuth utca 133|7332||17d|uf|o
+Vida Ház|mh||||||19d|xv|o
+Víg Sajtmester Vendégháza|mh|||Kossuth utca 80|7332||15w|tu|o

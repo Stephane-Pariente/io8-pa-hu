@@ -1,0 +1,6 @@
+@hu_mariapocs|47.7|21.9|hu|Máriapócs
+Máriapócsi lelkigyakorlatos és zarándokház|mh||21||||1dj|xz|o
+Családvár|mh||6||||1de|y0|o
+Anna Vendégház|mh||||||1dl|xj|o
+Hungaricum Panzió|mh||||||1ae|yp|o
+Pócsi Mária vendégház|mh|||Petri út 8|4326||1cq|yi|o

@@ -1,0 +1,15 @@
+@hu_fertorakos|47.6|16.5|hu|Fertőrákos
+Brasch|mh|||Fő utca 189/b|9421||v8|17h|o
+Charlie|mh|||Fő utca 23|9421||yf|150|o
+Csöpi vendégház|mh||||||zg|14p|o
+Horváth-ház Panzió|mh|||Fő utca 194|9421||wo|16j|o
+Huber Borozó|mh|||Fertő utca 1|9421||w5|171|o
+Katalin|mh|||Fő utca 228|9421||w7|16z|o
+Németh vendégház|mh|||Fő utca 6b|9421||zc|142|o
+Puskás|mh|||Fő utca 175|9421||vu|175|o
+Szent Barbara|mh|||Fő utca 60|9421||y9|15b|o
+Szentesi|mh|||Fő utca 66|9421||y7|15d|o
+Szűts|mh|||Fő utca 106|9421||xs|15n|o
+Várfal|mh|||Fő utca 222|9421||wa|16w|o
+Appartement touristique (nom non renseigné)|ap||||||x9|za|mo
+Chalet (nom non renseigné)|ch||||||11t|15u|mo

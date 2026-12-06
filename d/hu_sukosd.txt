@@ -1,0 +1,5 @@
+@hu_sukosd|46.1|18.8|hu|Sükösd
+Gruber Sörház és Panzió|h||||||1d7|1fz|o
+Várkastély vendégház|mh|||Ady Endre utca 32|6346||1in|1kh|o
+Ósükösdi turistaház|mh||||||1jy|139|o
+Pihentetö|ch||||||1tx|1zp|mo

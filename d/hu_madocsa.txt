@@ -1,0 +1,8 @@
+@hu_madocsa|46.5|18.8|hu|Madocsa
+Eszter Panzió|mh||||||1ir|1pl|o
+Gólyafészek vendégház|mh||||||1hv|1t3|o
+LOGILO vendégház|mh||||||1ii|1sl|o
+Viza Bisztró és Vendégház|mh|||Dunaszél|7026||1bz|1dq|o
+Zarándokszállás|mh||||||1hq|1n8|o
+Hôtel (nom non renseigné)|h||||||xm|1to|mo
+TO8 apartman|ap||||||xt|1v3|mo

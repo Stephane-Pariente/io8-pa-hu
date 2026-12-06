@@ -1,0 +1,8 @@
+@hu_nagyhuta|48.3|21.3|hu|Nagyhuta
+Barát-bérc Vendégház|mh|||Petőfi Sándor utca|3994||zj|1hw|o
+Gilevár fogadó|mh||||||10e|1ha|o
+Hutai Ház|mh|||Petőfi Sándor utca 24|3994||zu|1hq|o
+Kőkapu Vadászkastély és Hotel|h|||Kőkapu utca 2|3994||za|135|o
+Rostalló kulcsosház|mh||||||ya|yt|o
+RÖNK - Rostallói Ökotudatos Nevelési Központ|mh||||||yc|ys|o
+apartmanok|mo||||||zf|12l|o

@@ -1,0 +1,9 @@
+@hu_harskut|47.0|17.6|hu|Hárskút
+Berek Vendégház|mh||2|Mosoly utca 1|8442||1ff|1ok|o
+Gallyas Vendégház|mh||2|Mosoly utca|8442||1fi|1of|o
+Faunus vendégház|mh||||||1fw|1nt|o
+Hárslevél Ifjúsági Vendégszobák|ah||||||1g9|1op|o
+Kerekerdő vendégház|mh||||||1eu|1ns|o
+Medvefül vendégház|mh||||||1e8|1ls|o
+Hajag turistaház|ch||||||1d0|1bv|mo
+Ráktanya kulcsosház (Gyalogcincér Természetjáró Központ)|ch||||8442||1lc|18f|mo

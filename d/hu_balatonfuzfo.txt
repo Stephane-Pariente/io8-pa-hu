@@ -1,0 +1,11 @@
+@hu_balatonfuzfo|46.9|17.9|hu|Balatonfűzfő
+Bambusz Apartman|mh|||Gyári utca 30|8175||1bq|13n|o
+Kék Öböl Panzió|mh|||József Attila utca 2|8175||19f|12v|o
+Levendula Porta|mh|||Balaton körút 49/B|8175||19v|12f|o
+Napraforgó Motel|mo||||||1a1|128|o
+Sportszálló|ah|||Nike körút 16|8184||1c5|zw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||19j|12x|mo
+Bodorka|ap||||||18b|yh|mo
+Sába Apartman|ap||||||18k|yv|mo
+Sári Apartman|ap||||||18y|zl|mo
+Vár Lak|ap|2||Zrínyi utca 13|8175||184|ys|mo

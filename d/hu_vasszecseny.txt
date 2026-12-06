@@ -1,0 +1,4 @@
+@hu_vasszecseny|47.0|16.6|hu|Vasszécseny
+Stőger Panzió & Étterem|mh||13|Petőfi Sándor utca 17|9763||1dv|16i|o
+Milek Vendégház|mh|||Petőfi Sándor utca 13|9763||1dp|16s|o
+Új-Ebergényi Kastélyszálló|h|||Kossuth Lajos utca 36|9763||1fn|1bg|o

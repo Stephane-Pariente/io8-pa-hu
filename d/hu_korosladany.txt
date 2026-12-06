@@ -1,0 +1,11 @@
+@hu_korosladany|46.8|20.8|hu|Körösladány
+SMART Hotel|h|4|7|Nagy Márton út 3|5516||19u|27v|o
+Károly Vendégház|mh||5|Arany János utca 8|5516||189|25u|o
+Arany vendégház|mh||3|Arany János utca 2/1|5516||184|267|o
+Hideg Róbert falusi vendéglátó|mh||||||1ej|2es|o
+Túrér vendégház|mh||||||1ql|158|o
+Vadászház|mh||||||1si|168|o
+Vadászház|mh||||||sw|2rm|o
+Vadászház|mh|||Arany János utca 13|5516||164|28r|o
+Vén Márkus Panzió és Vendéglő|mh|||Kossuth Lajos út 15|5516||19d|277|o
+Chalet (nom non renseigné)|ch||||||1sf|149|mo

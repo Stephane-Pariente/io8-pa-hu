@@ -1,0 +1,34 @@
+@hu_noszvaj|47.7|20.3|hu|Noszvaj
+Oxigén Hotel Superior Family & Spa|h|4|50||||1nt|1e5|o
+Magtár fogadó|mh||7|Szomolyai út 2/a|3325||1se|1d2|o
+Cseres Vendégház|mh||5||||1wy|1aj|o
+Bodnár vendégház|mh||3|II. Rákóczi Ferenc út 59|3325||1vu|1cb|o
+Domboldal Vendégház|mh||3|Bocskai István utca 13|3325||1t1|1dx|o
+Farkaskő Vendégház|mh||2|Honvéd utca 20|3325||1rl|1e2|o
+Hortenzia vendégház|mh||2|II. Rákóczi Ferenc út 29|3325||1v8|1co|o
+Tamás Bátya Kunyhója|mh||2|Szomolyai út 23|3325||1s0|1d9|o
+BÉ-LA vendégház|mh||||||1ha|1jr|o
+Bükk vendégház|mh|||Béke út 73|3325||1wg|1b8|o
+Czinke-fészek vendégház|mh|||Széchenyi út 46|3325||1ub|1c9|o
+Emese vendégház|mh|||József Attila utca 10|3325||1rv|1cn|o
+Eperfa vendégház|mh||||||1wl|1b4|o
+Erdős vendégház|mh|||II. Rákóczi Ferenc út 63|3325||1vw|1c7|o
+Herceg-dűlő Vendégház|mh|||II. Rákóczi Ferenc út 84|3325||1w7|1bw|o
+Hotel Síkfőkút|h||||||1ww|198|o
+Huset|mh||||||1x8|19o|o
+Hűs udvar vintage vendégház|mh||||||1v9|1cr|o
+Kemencés vendégház|mh|||Árpád utca 9|3325||1u5|1dq|o
+Kerekes Kút vendégház|mh|||Szomolyai út 22|3325||1rl|1da|o
+Kóborló panzió|mh||||||1z8|137|o
+Lazít-lak|mh||||||1wu|19g|o
+Nomád Hotel & Glamping|h|||Sikfőkút út 5-7|3325||1wt|1af|o
+Panoráma Hotel Noszvaj|h|||Dobó István utca 10/A|3325||1si|1bo|o
+Tóra Néző Erdei Faház|mh||||||1ww|19e|o
+Tündérkert Hotel és Rendezvényközpont|h|3|||||1sm|1c9|o
+Virágos vendégház|mh||||||1wv|1a2|o
+Várkúti turistaház|ah||||||1z9|138|o
+treehouses|h|4|||||1wk|19o|o
+Appartement touristique (nom non renseigné)|ap||||||1wv|1au|mo
+Erdős Lak|ap|||Szoboszlói utca 10|3325||1wc|1ab|mo
+Fakocka Apartman|ap|||Szoboszlói utca 7|3325||1wd|1a3|mo
+Nomád Molly|ch||||||1wi|19h|mo

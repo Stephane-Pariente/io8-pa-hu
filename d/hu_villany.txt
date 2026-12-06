@@ -1,0 +1,39 @@
+@hu_villany|45.7|18.2|hu|Villány
+Eckhardt Panzió|mo||7||||1az|1xm|o
+Borbarátok vendégház|mh||4|Oportó utca 9|7773||1ae|1wn|o
+Szeparé pinceház szállás Villány|mh||4|Zrínyi Miklós utca 17|7773||1au|1y3|o
+Aganesos Panzió|mo|||Táncsics Mihály utca 5|7773||19r|1xm|o
+Andora vendégház|mh||||||135|298|o
+Aralica vendégház|mh||||||159|1hf|o
+Blum Pince Borozó Vendégház Panzió|mo|||Baross Gábor utca 103|7773||1a5|1x3|o
+Bock Panzió Étterem|mo||||||1ag|1xv|o
+Borozó Panzió|mo|||Baross Gábor utca 41-43|7773||1aq|1yd|o
+Crocus Gere Bor Hotel|h|||Diófás tér 4-12|7773||1ad|1y0|o
+Diófa panzió|h||||||1a7|1xs|o
+Diófás Panzió és Borozó|mo|||Diófás utca 1|7773||1a4|1xn|o
+Fejerdi Vendégház|mh|||Damjanich utca 4/B|7773||1b8|1zd|o
+Gere Crocus|h||||||1a7|1xy|o
+Haraszti Vendégház|mh|||Petőfi Sándor utca 37|7773||1b1|1ww|o
+Hotel Cabernet|h||||||1e6|1qy|o
+Hotel Ermitage|h|||Batthyány utca 15|7773||1bj|1xv|o
+Kikerics Vendégház|mh|||Rákóczi Ferenc utca 33|7773||1c2|1x5|o
+Lator Vendégház|mh||||||1bk|1wk|o
+Mayer Pince Panzió|mo|||Batthyány utca 13|7773||1bm|1xv|o
+Nádasi Vendégház|mh||||||1bn|1xf|o
+Oportó Panzió Étterem|mo||||||1b2|1yu|o
+OtTó Panzió|mo|||Petőfi Sándor utca 5|7773||1bu|1xb|o
+Polgár Panzió|mo|||Hunyadi János utca 19|7773||1c1|1ws|o
+Péter Panzió|mo|||Oportó utca 23|7773||1av|1vt|o
+Reitz vendégház|h||||||1a9|1xw|o
+Rita vendégház|mh||||||1ak|1zd|o
+Solt Panzió|mo|||Batthyány utca 3/A|7773||1bu|1xy|o
+Szabó Vendégház|mh|||Rákóczi Ferenc utca 28/A|7773||1bz|1x6|o
+Szemes Panzió Pince|mh||||||1cc|1z7|o
+Takáts vendégház 20-433-4838|mh||||||1c8|1yp|o
+Tompos Pince és Vendégház|mh|||Petőfi Sándor utca 68|7773||1aa|1x0|o
+Török vendégház - Bormanufaktúra|mh||||||1iq|1t3|o
+Urszics Családi Panzió|mh|||Baross Gábor utca 84|7773||1a6|1xj|o
+Vendég Sarokház|mh|||Baross Gábor utca 69|7773||1ad|1xq|o
+Vitényi Pince-Panzió|mo|||Baross Gábor utca 76/2|7773||1ah|1y3|o
+Froszt Pince Apartman|ch|||Petőfi Sándor utca 1|7773||1bx|1xc|mo
+Hôtel (nom non renseigné)|h||||||1ag|1y0|mo

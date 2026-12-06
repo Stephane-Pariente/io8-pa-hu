@@ -1,0 +1,14 @@
+@hu_lenti|46.4|16.3|hu|Lenti
+Apartman|mh||||||1fs|1s4|o
+Bécs Panzió és Kávézó KFT|h|||Deák Ferenc utca 13|8960||1qo|1vs|o
+Castrum Termálpanzió|mh|||Táncsics Mihály utca 20|8960||1og|1s8|o
+Csicsergő turistaszálló|mh||||||1tn|13t|o
+Gosztola Gyöngya Spa & Élményhotel|h||||||1g4|1r8|o
+Hubertus|h||||||1l7|1uv|o
+Pál Apartman|mh||||||1p1|1s9|o
+Sasfészek Apartman|mh|||Deák Ferenc utca 14|8960||1qn|1vl|o
+Silvanus panzió|mh||||||1or|1sb|o
+Thermal Hotel Balance|h||||||1oz|1sg|o
+Vörösmarty Vendégház|mh|||Akácfa utca 3/A|8960||1qh|1te|o
+Zimmer Frei Apartman|mh|||Kossuth út 18|8960||1ps|1t6|o
+Maison d'hôtes (nom non renseigné)|mh||||||1on|1sv|mo

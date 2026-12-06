@@ -1,0 +1,12 @@
+@hu_hosszuheteny|46.0|18.2|hu|Hosszúhetény
+Csókakő vendégház|mh||||||1a2|175|o
+Klumpás Vendégház|mh|||9|7694||1mo|1ar|o
+Mackólak vendégház|mh||||||1g9|18j|o
+Natur Hotel Kövestető|h||||7694||1bb|yg|o
+Tamási Vendégház|mh||||||1gh|19i|o
+Zengő vendégház|mh||||||17y|16y|o
+Csengő-lak|ch||1||||1hh|13x|mo
+Bazsarózsa kulcsosház|ch||||||1gr|19w|mo
+Fullerné vendégháza|ch|||18|7694||1md|1b6|mo
+Gyopár kulcsosház|ch||||||1f9|ye|mo
+Pusztabányai Kulcsosház|ch||||||1k4|15a|mo

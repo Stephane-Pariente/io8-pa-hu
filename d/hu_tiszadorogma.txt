@@ -1,0 +1,12 @@
+@hu_tiszadorogma|47.4|20.7|hu|Tiszadorogma
+Balázs vendégház|mh||||||28j|vw|o
+Cathys Appartments|mh||||||2bu|24i|o
+Csege vendégház|mh||||||2bh|259|o
+Klára-Háza vendégház|mh|||Arany János utca 12|3466||267|19l|o
+Peca-lak|mh||||||2cx|1vp|o
+Rabó vendégház|mh||||||277|uw|o
+Tiszavirág vendégház|mh||||||2bj|24l|o
+Vadász Panzió|mh||||||1v7|1dw|o
+Vénusz Vendégház|mh||||||2bu|229|o
+Góréstanya|ch||||||1bp|1vb|mo
+Hédi Vendégház|ch||||||27u|v3|mo

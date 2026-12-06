@@ -1,0 +1,113 @@
+@hu_balatonfured|46.8|17.7|hu|Balatonfüred
+Balaton Panzó Füred|mh||7|Petőfi Sándor utca 43|8230||18s|1jn|o
+Katalin ház|mh||6|Mészöly Géza utca 14|8230||187|1lc|o
+Napfény Villa|mh||6||||18y|1kc|o
+Botond ház|mh||5|Mészöly Géza utca 23|8230||186|1lg|o
+Napsugár|mh||4|Kistói utca 38|8230||1af|1ii|o
+Mandula Nyaralóház|mh||2|Mészöly Géza utca 21/A|8230||185|1le|o
+Abbázia|mh||||||17s|1kp|o
+Akadémia Sporthotel|h|||Horváth Mihály utca 66|8230||15s|1d0|o
+Anita Apartman|mh|||Mikes Kelemen utca 6/A|8230||189|1j0|o
+Anna Grand Hotel|h|4|||||17d|1hz|o
+Annuska Boutique Hotel|h|||Jókai Mór utca 24|8230||17g|1gs|o
+Aqua Ház|mh|||Garay János utca 2|8230||16w|1g7|o
+Aranyhal vendégház|mh|||Babits Mihály utca 6|8230||18a|1ju|o
+BIRGÉS Hotel Lifestyle & View|h|||Zákonyi Ferenc utca 8|8230||161|1gl|o
+Babi Vendégház|mh|||Batsányi utca 9|8230||197|1g4|o
+Babérkák Vendégház|mh|||Endrődi Sándor utca 33|8230||163|1fw|o
+BalatonAir Vendégház|mh|||Petőfi Sándor utca 13|8230||189|1ha|o
+Berkenye Vendégház|mh|||Jókai Mór utca 26|8230||17b|1h0|o
+Billy Apartman|h|||Vázsonyi utca 42|8230||19a|17e|o
+Blaha Lujza Hotel és Étterem|h|||Blaha Lujza utca 4|8230||175|1ho|o
+Bliss Villa|h|||Vörösmarty Mihály utca 2|8230||17a|1g1|o
+Blue Mediterran|mh|||Mikes Kelemen utca 29/b|8230||18v|1kq|o
+Bocskay Apartman Balatonfüred|mh|||Pacsirta utca 10/C|8230||19e|1az|o
+Bruckner Villa apartman|mh|||Bél Mátyás utca 6|8230||1ch|1jf|o
+Club Hotel Füred|h|||Anna sétány 1-3|8230||14j|1e5|o
+Flamingó Wellness és Konferencia Hotel|h|4||Széchenyi utca 16|8230||15o|1fo|o
+Fürjes Villa Panzió|mh|||Babits Mihály utca 5|8230||182|1k3|o
+Füvesi Vendégház|mh|||Petőfi Sándor utca 41|8230||18u|1jl|o
+Georg Villa|mh|||Fáy András utca 4|8230||18t|1jx|o
+Gitti|mh||||||18n|1hs|o
+Gombás-kúria|h||||||1ae|1gc|o
+Hotel Annabella|h|3||Deák Ferenc utca 25|8230||17o|1jp|o
+Hotel Astoria Szálló|h|||Jókai Mór utca 28|8230||17a|1h6|o
+Hotel Füred|h|4||Széchenyi utca 20|8230||15d|1ez|o
+Hotel Golden Lake Resort|h|||Zákonyi Ferenc utca 4|8230||16d|1h0|o
+Hotel Lidó|h|||Aranyhíd sétány 12|8230||17r|1mh|o
+Hotel Manuela|h|||Deák Ferenc utca 21|8230||189|1jh|o
+Hotel Margaréta|h|3||Széchenyi utca 53|8230||15c|1dr|o
+Hotel Marina|h|3||Széchenyi utca 26|8230||151|1ec|o
+Hotel Marina Dolgozói Szálló|ah||||||15g|1cq|o
+Hotel Silver Resort|h||||||16d|1h3|o
+Hotel Tagore|h|||Deák Ferenc utca 56|8230||17l|1kd|o
+Hotel Vinifera Wine&Spa|h|5||Mikes Kelemen utca 21|8230||18i|1ka|o
+Judit|mh|||Kagyló köz 6|8230||17r|1l0|o
+Kaack Torsten-Lara Vendégház|mh|||Vajda János utca 23|8230||1bv|1jv|o
+Kastély Üdülőház|mh|||Endrődi Sándor utca 31|8230||164|1fu|o
+Kata Vendégház|mh||||||18x|1jj|o
+Keszler vendégház|mh|||Laborfalvy Róza köz 5|8230||16p|1ez|o
+Koczor vendégház|h||||||17f|16q|o
+Korona Panzió|h|||Vörösmarty Mihály utca 4|8230||178|1g3|o
+Kosztolányi Üdülő|mh||||||18t|1le|o
+Káldy Panzió|h|||Deák Ferenc utca 5|8230||18r|1j0|o
+LUA Resort|h|||Anna sétány 5|8230||149|1dr|o
+Levendula Panzió|mh||||||16u|1cr|o
+Lugas Vendégház|mh||||||18i|1ic|o
+Mikes Vendégház|mh|||Mikes Kelemen utca 10|8230||18b|1j4|o
+Montello Hotel|h|||Huray utca 122/8|8230||16x|1gq|o
+Pallone|h|||Fürdő utca 34|8230||159|1ct|o
+Pastel Vendégház|mh|||Eötvös Károly köz 2|8230||181|1fx|o
+Postel|h||||||176|1hx|o
+Royal Villa|mh|||Szabó Lőrinc utca 2|8230||19o|1gy|o
+Rózsa panzió|ah|||Déryné utca 11|8230||19i|1d5|o
+Szőlőlugas vendégház|mh||||||18n|1gm|o
+Tanay Vendégház|mh|||Klapka György utca 2|8230||18k|1ef|o
+Tekergő Vendégház|mh|||Petőfi Sándor utca 16/a|8230||185|1gw|o
+Veronika villa|mh|||Halász köz 3|8230||17r|1l3|o
+Villa Balaton|mh|||Deák Ferenc utca 38|8230||185|1ju|o
+Villa Krisztina|mh|||Deák Ferenc utca 12|8230||18r|1ja|o
+Villa Viktória|mh|||Kodály Zoltán utca 6|8230||193|1ko|o
+Villa Zsófia|mh|||Mikes Kelemen utca 16|8230||18e|1jb|o
+Vázsonyi Vendégház|mh||||||1b2|1h2|o
+Zafír|mh||||||17u|1ks|o
+Zöld vendégház I.-II.|mh||||||193|1hd|o
+Ágnes Villa|mh|||Szabadság utca 1|8230||184|1is|o
+Andrea Panzió|ap||16|Petőfi Sándor utca 44|8230||18w|1hr|mo
+Jacht Apartmanok|ap||4|zákonyi utca 6|8230||168|1gv|mo
+AntiPart Apartman|ap||1|Ferencsik János utca 5|8230||197|1dw|mo
+Alex Apartman|ap||||||180|1lg|mo
+Anna Villa Füred|ap||||||18p|1j6|mo
+Appartement touristique (nom non renseigné)|ap||||||182|1l8|mo
+Appartement touristique (nom non renseigné)|ap|||Mikes Kelemen utca 22|8230||18n|1js|mo
+Appartement touristique (nom non renseigné)|ap|||Lóczy Lajos utca 31|8230||1a1|1ig|mo
+Appartement touristique (nom non renseigné)|ap||||||15x|1gh|mo
+Barbi-ház|ap||||||16p|1eb|mo
+Baricska üdülőtelep|ch||||||167|1ew|mo
+Cédrus|ap||||||198|1hm|mo
+Delta Inn|ap||||||18y|1ij|mo
+Eva|ap||||||17z|1kz|mo
+Gatto Verde|ap|||Bajcsy-Zsilinszky utca 51|8230||17o|1al|mo
+Golden Relax|ap||||||19d|1j5|mo
+Győrszolg Üdülő|ap||||||198|1lg|mo
+Holdfény Szabadidőház|ap||||||17y|1kw|mo
+Hollik|ap||||||17w|1kj|mo
+Horvath House Apartment|ap|||Gyógy tér 3|8230||177|1i4|mo
+Hôtel (nom non renseigné)|h|3||Széchenyi utca 26|8230||151|1e9|mo
+Ilonka villa|ap|||Garay János utca 13|8230||16w|1fs|mo
+János Apartman|ap||||||185|1lm|mo
+Jókai Társasüdülő|ap||||||191|1l6|mo
+Kisfaludy Társasüdülő|ap|||Germering utca 13|8230||18j|1lt|mo
+Kőkövön Vendégház|ap|||Bajcsy-Zsilinszky utca 28|8230||18h|1bq|mo
+Lake Apartman|ap||||||1a9|1j0|mo
+Larum|ap|||Honvéd utca 9|8230||16t|1go|mo
+László Nyaralóház|ap|||Mészöly Géza utca 18|8230||189|1lg|mo
+Margret|ap||||||17v|1kf|mo
+Muskátli Vendégház|ch|||Kéthly Károly utca 1|8230||179|1fw|mo
+Napfény Apartmanház|ap||||||17x|1l3|mo
+Parta-Szállás Vendégház|ap||||||184|1kx|mo
+Siesta Apartmanház|ap|||Mészöly Géza utca 3|8230||17r|1ki|mo
+Villa 4 You|ap|||Mészöly Géza utca 16|8230||188|1le|mo
+Villa Múzsa|ap||||||17f|1hj|mo
+Virág Villa|ap||||||17d|1g1|mo
+Vár-Lak Apartmanház|ap|||Balaton utca 25|8230||1b2|1jh|mo

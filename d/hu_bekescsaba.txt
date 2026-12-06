@@ -1,0 +1,17 @@
+@hu_bekescsaba|46.5|20.9|hu|Békéscsaba
+Abigél panzió|mh|||Haán Lajos tér 23|5600||1ai|1mq|o
+Alíz vendégház|mh||||||1bt|1ht|o
+Apartman Hacienda|mh||||||1ei|1lb|o
+Fehérló Vendégház|mh||||||1e8|1we|o
+Fenyves Hotel|h|3|||||1af|1sz|o
+Hotel Brill|h|||Jókai utca 30|5600||1dy|1gc|o
+Hotel Fiume|h|||Szent István tér 2|5600||1e3|1iz|o
+Hotel Panoráma|h||||||1d3|1so|o
+Katica vendégház|mh|||Katica utca 7|5600||196|1p7|o
+Munkácsy hotel|h||||||1fd|1kn|o
+Park Restaurant Motel|mo||||||1bz|24p|o
+Sporthotel|h||||||1eo|1n9|o
+Szlovák Panzió|h||||||1ev|1j0|o
+Hôtel (nom non renseigné)|h||||||1dx|1fw|mo
+Hôtel (nom non renseigné)|h||||||1aj|1t3|mo
+Luxus Wellness Apartman|ap||||||1g9|1hj|mo

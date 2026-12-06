@@ -1,0 +1,20 @@
+@hu_fuzer|48.4|21.3|hu|Füzér
+Borbála vendégház|mh|||Petőfi Sándor út|3996||12j|17e|o
+Bubba vendégház|mh||||||14c|15i|o
+Emmi Vendégház|mh||||||13n|162|o
+Erdőgondnok Vendégház|mh|||Petőfi Sándor út 3|3996||12p|17g|o
+Farkas-lak Vendégház|mh||||||13c|16f|o
+Fűzéri vendégház|mh||||||123|17h|o
+Gréta vendégház|mh||||||135|16k|o
+Ilona vendégház|mh||||||14a|15j|o
+Judit vendégház|mh||||||13l|163|o
+Katolikus plébánia vendégszobák|mh||||||12s|17h|o
+Kék-Túra Vendégház|mh|||Árpád út 25|3996||13f|171|o
+Kónya vendégház|mh||||||13s|174|o
+Kőkuckó vendégház|mh||||||11l|17r|o
+Kőrózsa vendégház|mh||||||11k|17v|o
+Mariska vendégház|mh||||||116|183|o
+Várkert vendégház|mh||||||12r|18y|o
+Víg vándor vendégház|mh||||||137|173|o
+Édes Otthon vendégház|mh||||||11m|17u|o
+Éva vendégház|mh|||Kossuth Lajos út 40|3996||13n|162|o

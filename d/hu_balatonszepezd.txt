@@ -1,0 +1,8 @@
+@hu_balatonszepezd|46.7|17.5|hu|Balatonszepezd
+Tölgyfa Panzió|mh||5|Gesztenyesor utca 1|8252||17l|19w|o
+Ajka Város üdülője|mh||||||118|14b|o
+Harmónia üdülőház|h|||Petőfi utca 26-28|8252||175|1ac|o
+Kazincbarcika Város üdülője|mh||||||111|14a|o
+Sir David Balaton Castle Hotel|h|||Kastély utca 1|8252||12t|14i|o
+Szolnoki gyermek tábor|mh|||Csuki utca 12|8252||11p|140|o
+Pavill_ker üdülője|ch|||Dózsa György utca 36|8252||17l|1a0|mo

@@ -1,0 +1,5 @@
+@hu_mezobereny|46.7|20.9|hu|Mezőberény
+Tópart vendéglő|h||10|Gyomai út 45|5650||z4|wk|o
+Berény Étterem-Szálloda|h||9|Kossuth tér 11|5650||yj|zi|o
+Piknik Park|mh||||||zh|11i|o
+Maison d'hôtes (nom non renseigné)|mh||||||yo|103|mo

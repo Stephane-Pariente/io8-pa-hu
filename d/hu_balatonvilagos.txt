@@ -1,0 +1,8 @@
+@hu_balatonvilagos|46.8|18.0|hu|Balatonvilágos
+Dalma panzió|mh||||||174|15h|o
+MTA Üdülőközpont|h|||Rákóczi Ferenc utca 31|8171||17c|15m|o
+Nádfedeles vendégház|mh||||||1ev|19g|o
+Tópart Hotel Étterem|h|4||Zrínyi út 1|8171||190|171|o
+Világos Hotel|h|3||Zrínyi út 135|8171||1eo|19e|o
+Szatmár Apartmanház|ap||||||18c|16k|mo
+Turul Panzió és Apartmanház|ap||||||16g|1qw|mo

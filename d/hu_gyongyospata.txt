@@ -1,0 +1,6 @@
+@hu_gyongyospata|47.6|19.6|hu|Gyöngyöspata
+Gyermekláncfű apartman|mh||||||1dp|136|o
+Nandi Borászat és vendégház|mh|||Arany János út 10|3035||1nh|1hg|o
+Patavár Panzió|mo|||Fő út 47|3035||1n9|1hh|o
+Rózsa vendégház|mh||||||1fg|146|o
+Turistaszálló|mh||||||1fw|143|o

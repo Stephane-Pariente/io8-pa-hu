@@ -1,0 +1,7 @@
+@hu_vagashuta|48.3|21.4|hu|Vágáshuta
+Dolina Vendégház|mh|||Fő utca 4|3992||ye|11k|o
+Hutapatak vendégház|mh|||Fő utca 14|3992||y9|12d|o
+Koronás Vad Vendégház|mh||||||wj|14x|o
+Két Bagoly Vendégház|mh|||Fő utca 15|3992||y9|12v|o
+Turistaház|mh|||Fő utca 22-24|3992||y6|12z|o
+Vendégház|mh||||||y5|134|o

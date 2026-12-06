@@ -1,0 +1,5 @@
+@hu_szentistvanbaksa|48.1|20.9|hu|Szentistvánbaksa
+Cimbora Tanya|mh||3|Petőfi utca 17|3844||yw|zz|o
+Jurta Tanya|mh|||Petőfi út 39|3844||ym|106|o
+Kamilla vendégház|mh||||||13h|160|o
+Kemencés Vendégház|mh||||||xv|108|o

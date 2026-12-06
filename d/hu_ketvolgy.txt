@@ -1,0 +1,5 @@
+@hu_ketvolgy|46.7|16.0|hu|Kétvölgy
+Kétvölgy Vendégház|mh|||Fő utca 36|9982||1ga|1nn|o
+Szlovén Mintagazdaság - Kmetija|mh||||||1f1|1fs|o
+Tücsöktanya Vendégház|mh|||Fő utca 33|9982||1fu|1nv|o
+Vendvidéki vendégház|mh||||||1fd|1p7|o

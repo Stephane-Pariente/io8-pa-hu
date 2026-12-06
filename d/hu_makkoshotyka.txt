@@ -1,0 +1,4 @@
+@hu_makkoshotyka|48.2|21.4|hu|Makkoshotyka
+Bartus Vendégház|mh|||Rákóczi Ferenc utca 45/A|3959||17q|wt|o
+Református vendégház|mh||||||17v|wq|o
+Vilma néni szállása|mh||||||171|xk|o

@@ -1,0 +1,52 @@
+@hu_bakonybel|47.1|17.5|hu|Bakonybél
+Nárdusz Vendégház és Zarándokszállás|mh||4||||15r|1rj|o
+Bakonyi Kis-Lak|mh||3||||1rm|1fw|o
+Alíz Panzió|h|||Pápai út 108|8427||18h|1p0|o
+Anna Üdülőház|mh|||Pápai út 100|8427||188|1p8|o
+Apartman Bernát|mh|||Fürdő utca 22|8427||16u|1pv|o
+Artemisz Vendégház (Kiss-ház)|mh|||Pápai út 53/C|8427||188|1oz|o
+Bakony Hotel|h|||Fürdő utca 57|8427||17v|1nx|o
+Bakonybél Vendégház|mh|||Fürdő utca 16|8427||16p|1pz|o
+Bakonybéli Erdészet - Somhegyi Vadászház|mh|||Somhegy puszta 30|8427||161|20q|o
+Bakonybéli Hubertus Vendégház|mh|||Jókai Mór utca 47|8427||16v|1u4|o
+Bakonybéli parasztház|mh||||||16w|1qi|o
+Bakonyi Csillag Vendégház|mh|||Fürdő utca 24|8427||16v|1pq|o
+Bakonyi Kemencésház|mh|||Fürdő utca 20|8427||16s|1pv|o
+Bakonyi Kisbetyár Erdészeti Erdei Iskola|ah|||Huszárokelőpuszta|8427||1na|1gh|o
+Bakonyi Mandala Ház|mh|||Gyár utca 1|8427||16k|1sh|o
+Bakonyi Pallos Ház|mh|||Fő utca 18|8427||16f|1s5|o
+Bakonyi Sárgarigó Vendégház|mh|||Kossuth Lajos utca 2|8427||16k|1sp|o
+Bakonyvári Vendégház|mh|||Pápai út 70|8427||17k|1pv|o
+Bakonyújvár Vendégház|mh||||8427||1cy|1nr|o
+Békaváros Házikó|mh|||Rákóczi tér 9|8427||16v|1ro|o
+Béli Panzió|mh|||Gáthegyalja dűlő|8427||163|1op|o
+Dani Ház|mh|||Petőfi Sándor utca 19|8427||15p|1rm|o
+FAGUS Panzió|h|||Jókai Mór utca 62|8427||16k|1u9|o
+Fenyves Vendégház|mh|||Fürdő utca 22|8427||16u|1ps|o
+Főnix Vendégház|mh|||Petőfi Sándor utca 5|8427||160|1rn|o
+Gerence Fogadó Turistaszálló|ah|||Fürdő utca 59|8427||183|1o2|o
+Haik Vendégház|mh|||Pápai út 16|8427||16o|1qq|o
+Hegyalja Vendégház|mh|||Pápai út 50|8427||175|1q9|o
+Hubertlaki kulcsosház|ah||||||1gl|1cz|o
+Huszárokelőpusztai Vadászház és Üdülőház|mh|||Huszárokelőpuszta|8427||1n1|1gg|o
+Juhász Ház|mh|||Deák Ferenc utca 1|8427||17h|1rm|o
+Koppány Lovasudvar|mh||||||1s3|1f9|o
+Manna Apartman|mh|||Fürdő utca 60|8427||17r|1ow|o
+Muskátli Magánszállás|mh|||Malom utca 6|8427||16b|1qi|o
+Márkus-ház|mh||||||16n|1tl|o
+Odvaskő Turistaház|mh||||||1f4|1mj|o
+Odvaskő étterem és panzió|mh||||8427||1es|1mr|o
+Park Vendégház|mh|||Fürdő utca 26|8427||16w|1pp|o
+Patakpart vendégház|mh|||Fürdő utca 21|8427||16s|1pp|o
+Pál Ház|mh|||Széchenyi utca 10|8427||17h|1rv|o
+Pék Ház|mh|||Fő utca 9|8427||16d|1rs|o
+Somhegy Vendégház|mh|||Somhegy puszta 1|8427||16e|201|o
+Szalai Vendégház|mh|||Jókai Mór utca 10|8427||172|1sq|o
+Szekrényes Ház|mh|||Pápai út 33|8427||177|1q2|o
+Szentkereszty Ház|mh|||Öregrét|8427||12q|1rk|o
+Vendégház|ah||||||163|1r5|o
+Vándordiák Vendégház|mh|||Petőfi Sándor utca 13|8427||15u|1rm|o
+Zarándokszállás|ah||||||15x|1rg|o
+Örökzöld Vendégház|mh|||Pápai út 104|8427||18b|1p5|o
+Appartement touristique (nom non renseigné)|ap||||||16a|1rf|mo
+Pinto Ranch|ch||||8427||zf|1qn|mo

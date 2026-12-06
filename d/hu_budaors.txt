@@ -1,0 +1,18 @@
+@hu_budaors|47.3|18.8|hu|Budaörs
+Adler|h|||Budapesti út 2|2040||18s|19x|o
+Baross Vendégház|mh|||Baross utca 49|2040||17u|16r|o
+Betti|mh|||Szabadság út 266|2040||18f|102|o
+Ecostel Dolgozói Szállások|ah|||Kamaraerdei út 11|2040||13s|1di|o
+Helga szoba kiadó|mh|||Széles utca 68|2040||17h|160|o
+Herczog Gästehaus|mh|||Farkasréti út 81|2040||1a5|1c3|o
+Holiday Inn|h|||Rubik Ernő utca 2|2040||164|18u|o
+Mini Vendégház|mh|||Széles utca 70|2040||17g|160|o
+Musztáng Vendéglő és Panzió|h|||Kinizsi utca 38-40|2040||15c|1c4|o
+Olympos Panzio|h|||Öntő utca 36|2040||19k|1e3|o
+Panorama Gästehaus|mh|||Felsőhatár utca 25|2040||1a1|1e0|o
+Schneider Panzió|mo|||Aradi utca 44|2040||181|1bu|o
+Tichy Panzio & Café Rocco|mh|||Láng utca 5|2040||1a4|1bf|o
+Varga-ház|mh|||Károly király utca 46-48|2040||17l|18c|o
+Ágy-Asztal-TV apartpanzió|mh|||Kamaraerdei út 11/b|2040||13p|1dk|o
+Maison d'hôtes (nom non renseigné)|mh|||Szabadság út 184|2040||18p|11r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Széles utca 74/1|2040||17e|162|mo

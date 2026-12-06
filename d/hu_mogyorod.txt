@@ -1,0 +1,7 @@
+@hu_mogyorod|47.4|19.1|hu|Mogyoród
+Klastrom House|mh|||Dózsa György út 32|2146||1iv|135|o
+Morvai vendégház|mh||||||1k3|159|o
+Vis Vitalis Medical Wellness Hotel|h||||||16v|1cm|o
+Appartement touristique (nom non renseigné)|ap||||||1k0|15e|mo
+Kamarás|ap|||Vízipark út 5|2146||1ee|18n|mo
+Ring Fogadó|ap||||||1jg|171|mo

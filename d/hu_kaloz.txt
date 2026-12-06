@@ -1,0 +1,5 @@
+@hu_kaloz|46.8|18.3|hu|Káloz
+Fácános Hotel|h||20||||1kb|1cs|o
+Szoltan Privatroom|mh|||Táncsics Mihály utca|||17c|1ig|o
+Sárvíz fogadó|mh|||Rákóczi Ferenc utca|8127||1rr|1pi|o
+Taviparti Palota th.|mh||||||1bg|2ly|o

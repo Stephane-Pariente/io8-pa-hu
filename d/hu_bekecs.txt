@@ -1,0 +1,6 @@
+@hu_bekecs|48.0|21.0|hu|Bekecs
+Egykori plébánia|ah||2||||162|1bi|o
+TerraceON|ap||4||||16u|1c8|mo
+Erzsébet Vendégház|ch||3|Vörösmarty Mihály út 15|3903||17a|1fp|mo
+Nagy Köz vendégház|ch||3|Béke út 28|3903||15o|1dc|mo
+BényeLak zöldorom|ch||||||18m|16h|mo

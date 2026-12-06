@@ -1,0 +1,4 @@
+@hu_apostag|46.7|18.8|hu|Apostag
+Zarándokszállás|mh||||||1gd|1b2|o
+Zarándokszállás|mh|||Hunyadi utca 24|6088||1f6|18v|o
+Zarándokszállás|mh||||||1lu|1a1|o

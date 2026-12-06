@@ -1,0 +1,8 @@
+@hu_somlovasarhely|47.0|17.2|hu|Somlóvásárhely
+Hanna Vendégház|mh||||||153|17c|o
+Irsai Szelence Vendégház|mh||||||17d|1df|o
+Izabella Vendégház|mh||||||176|1dl|o
+Klára Vendégház|mh||||||11k|1b1|o
+Levendula Vendégház|mh||||||16o|1e1|o
+Somló Kincse Vendégház|mh||||||16r|1e0|o
+NemCsuri Vendégház Somló|ap||2||8481||133|1cg|mo

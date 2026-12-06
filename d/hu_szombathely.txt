@@ -1,0 +1,22 @@
+@hu_szombathely|47.1|16.5|hu|Szombathely
+P4W Hotel-Residence|h|3|19|Dózsa György utca 9|9700||zk|vm|o
+Alvég Panzió|mo|||Izsó Miklós utca 18|9700||sm|193|o
+Artis Boutique Hotel|h|||Hefele Menyhért utca 2|9700||101|x1|o
+Claudia Kávéház|h|||Savaria tér 1|9700||10l|yj|o
+Fekete Kakas Étterem és Panzió|mo|||Rumi út 21|9700||yf|zb|o
+Forum Hotel|h|||Kossuth Lajos utca 2|9700||102|xj|o
+Garda Hotel|h|2||Szent István park 15|9700||zz|sq|o
+Gerendás Hotel|h||||||14i|xi|o
+Haramia csapszék és fogadó|h|||Szinyei Merse Pál utca 37|9700||zw|ui|o
+Király Park|h|||Temesvár utca 44|9700||ul|sg|o
+Kispipa Panzió|mh|||Sólyom utca 70|9700||101|12e|o
+Magánszállás|mh|||Zanati út 22|9700||11v|12e|o
+MÁV szállás|mh||||||11n|yc|o
+Május 1 Vendégház|h|||Szent István park 9|9700||zd|sy|o
+Park Hotel Pelikán|h|4||Deák Ferenc utca 5|9700||128|y4|o
+Perintparti Panzió|mh|||Kunos Endre utca 3|9700||10o|uv|o
+RT Home Vendégház|mh|||Batsányi János utca 2abcd|9700||xw|t3|o
+Sunset Motel|h|||Minerva utca 4|9700||17h|w4|o
+Vadász Étterem|h||||||15p|tx|o
+Wagner Vendégudvar Hotel & Étterem|h|4||Kossuth Lajos utca 15|9700||zw|xi|o
+Rita Apartman|ap|||Kertész utca 24|9700||13j|w5|mo

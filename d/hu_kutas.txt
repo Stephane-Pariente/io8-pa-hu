@@ -1,0 +1,5 @@
+@hu_kutas|46.2|17.2|hu|Kutas
+Hertelendy-kastély|h|||Kozmapuszta|||1b2|1qf|o
+Nagypince Borhotel|h||||||1nb|1bs|o
+Turistaszállás (parókia)|mh||||||sp|28n|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ld|1g8|mo

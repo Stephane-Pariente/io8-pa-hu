@@ -1,0 +1,48 @@
+@hu_gyongyos|47.6|19.8|hu|Gyöngyös
+Dolgozói szállás, Munkásszállás Gyöngyös|mh||13|Béke utca 10|3232||1rz|1aa|o
+4 Évszak Hegyihotel|ah|3||Pagoda utca 4|3233||22v|1de|o
+Anna Hotel|h|3||Üdülősor utca 55|3232||1sl|19w|o
+Avar Hotel|h|4||Parádi út 24|3232||1sg|1ar|o
+Avar Vendégház|mh|||Béke utca 1|3232||1s9|1as|o
+Benevár Vendégház|mh|||Parádi út 33|3232||1sh|1b3|o
+Cicáskacus Vendégház|mh|||Pálosvörösmarti út 19|3232||1qi|1bx|o
+Diana Panzió|h|||Turista utca 1|3232||1rz|1ae|o
+Feketerigó Panzió|mh|||Avar utca 2|3232||1rz|1ar|o
+Galagonyás vendégház|mh||||||1l4|1kz|o
+Gyöngyvirág Hotel|h|||Béke utca 8|3232||1s2|1ad|o
+Hegedűs vendégház|mh||||||1h9|1hh|o
+Hegyalja vendégház|mh||||||1jd|1k6|o
+Hotel Mátra Vitál|h|3||Béke utca 7|3232||1s6|1a9|o
+Hotel Opál|h|3||Könyves Kálmán tér 12|3200||1ej|10r|o
+Kavalkád Étterem és Panzió|h|||Püspöki utca 2|3200||1dc|x9|o
+Kicsikék|mh|||Üdülősor utca 66/1|3232||1t4|19q|o
+Kilátó vendégház|mh|||Hegyalja utca 29|3232||1rg|19r|o
+Kolping vendégház|mh||||||1f2|zm|o
+Lajosháza Vendégház|mh||||||204|11u|o
+Lifestyle Hotel Mátra|h|4|||||1y4|1c3|o
+Maja Panzió|mh|||Kovács utca 6|3200||1fz|10j|o
+Malom Fogadó|mh|||Akadémia utca 11|3232||1tk|1bf|o
+Malom Panzió|mh||||||1bz|xh|o
+Mikola vendégház|mh||||||1nw|1i9|o
+Mátra Tábor Sástó|ah||||||1v0|185|o
+Mátrafüred Apartmanház|mh|||Pálosvörösmarti út 32|3232||1q9|1cc|o
+Mátraházai Akadémiai Tudós Üdülő|h||||3233||1z6|1bg|o
+Panoráma Panzió|mo||||||1wn|19b|o
+Poppi Vendégház|mh|||Dózsa György utca 5|3200||1ft|10i|o
+Református üdülő|mh||||||1xt|1by|o
+Rózsa Vendégház|mh|||Parádi út 43|3232||1t0|1ai|o
+Sziluett|h||||3200||1l3|16v|o
+Sástó Hotel|h||||||1vn|182|o
+Tornyos Panzió Étterem|h|3||Parádi út 25|3232||1sb|1bb|o
+Utasellátó Üdülőház|h||||||231|1do|o
+Vincellér Panzió|ah|||Erzsébet királyné út 22|3200||1g7|119|o
+Ózon Hotel & Luxury Villas|h|4||Ózon utca 1|3233||1z2|1bw|o
+Öreg Néne Vendégháza|mh|||Hegyalja utca 31|3232||1rk|19p|o
+Appartement touristique (nom non renseigné)|ap|||Üdülősor utca 56/1|3232||1sp|19p|mo
+Appartement touristique (nom non renseigné)|ap|||Üdülősor utca 35|3232||1rn|1a2|mo
+Chalet (nom non renseigné)|ch||||||1in|17j|mo
+Chalet (nom non renseigné)|ch||||||1v9|18c|mo
+Fakopáncs Apartman|ap|||Muzsla utca 8|3232||1t8|1ah|mo
+Hôtel (nom non renseigné)|h||||||1o9|10p|mo
+Maison d'hôtes (nom non renseigné)|mh|||Üdülősor utca 59/A|3232||1ss|19x|mo
+Motel (nom non renseigné)|mo||||||1vq|181|mo

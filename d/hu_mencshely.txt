@@ -1,0 +1,3 @@
+@hu_mencshely|46.8|17.6|hu|Mencshely
+Nyúlontúl|ap|||Vulkán utca|||10y|ud|mo
+Vulkán apartman|ap|||Vulkán utca|||10v|u2|mo

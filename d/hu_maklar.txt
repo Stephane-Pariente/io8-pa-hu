@@ -1,0 +1,4 @@
+@hu_maklar|47.7|20.3|hu|Maklár
+Napsugár Vendégház|mh||||||so|ux|o
+Puzsa apartmanház|mh|||József Attila utca 38|3397||tt|u9|o
+Sárga Csikó Falatozó és Vendégház|mh||||||sm|ua|o

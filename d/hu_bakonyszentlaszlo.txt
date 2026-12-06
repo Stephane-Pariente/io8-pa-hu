@@ -1,0 +1,22 @@
+@hu_bakonyszentlaszlo|47.2|17.6|hu|Bakonyszentlászló
+Detti vendégház|mh||2|Vak Bottyán utca 40|8431||1g4|1jl|o
+Bakonyi Vándor Vendégház|mh|||Vak Bottyán utca 7|8431||1gl|1je|o
+Cuhavölgye Vendégház|ah||||||18d|1q3|o
+Döre Vendégház|mh|||Ady Endre utca 12|8431||1ec|1kx|o
+Hosszú Ház turistaszálló|ah|||Vinye 14|8431||18l|1py|o
+Hódos-éri Turistaház|ah||||||17t|1kv|o
+Hódos-éri Vadászház|mh||||||18m|1j6|o
+Likas-kő Vendégház és Erdei Iskola|ah||||||17a|1kp|o
+Lábik vendégház|mh||||||1st|1qq|o
+Margaréta vendégház|mh||||||1gt|1jk|o
+Molly vendégház|mh|||Vak Bottyán utca 33|8431||1g0|1jh|o
+Máltai vendégház|ah||||||1gz|1jk|o
+Nimród vendégház|mh||||||1f2|1jp|o
+Ördögréti Vadászház|mh||||||1e5|1up|o
+Öregbakony Turistaház és Erdei Iskola|ah||||||188|1ox|o
+Ősfenyves kulcsosház|ah|||Ady Endre utca 16-18|8431||1ea|1l2|o
+Bakonyi turistaház|ch||||||176|1km|mo
+E-on Vinye Üdülő|ch||||||17f|1kf|mo
+Győri Szeszgyár|ch||||||17o|1kt|mo
+Kőpince Vendégház|ap||||||18s|1q2|mo
+Pannonvíz|ch||||||17q|1ku|mo

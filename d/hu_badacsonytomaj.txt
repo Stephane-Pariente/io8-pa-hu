@@ -1,0 +1,27 @@
+@hu_badacsonytomaj|46.6|17.3|hu|Badacsonytomaj
+Óbester Panzió|mh||10|Római út 203|8261||1gs|1gr|o
+Balaton-ko hostel|ah|||Balaton utca 14|8258||1k6|1nz|o
+Bella Ciao|mh|||Hősök tere 8|8258||1kh|1ns|o
+Borbarátok|mo|||Római út 88|8258||1j5|1n9|o
+Centrum Panzió|mh|||Egry sétány 7|8261||1gc|1kt|o
+Fortuna vendégház|mh||||||1ge|1k7|o
+Fred Vendeghaz|mh||||||1lp|1re|o
+Harsona|mh||||||1g8|1jw|o
+Hotel Bonvino Wine & Spa|h||||||1gs|1l2|o
+Hotel Halászkert Badacsony|h|||Park utca 5|8261||1gw|1lo|o
+Kapri Vendeghaz Guesthaus|mh|||Egry sétány 8|8261||1gd|1ko|o
+Korbély szálláshely|mh||||||1ic|1mu|o
+Piroska Ház|mh||||||1le|1v7|o
+Rózsakő ház|mh|||Erdős utca 45|8258||1js|1m7|o
+Szőlőskert Vendégház|mh|||Rodostói út 7|8261||1i6|1hv|o
+Villa Pátzay|h||||||1hi|1h3|o
+Váli Bor Vendégház|h||||||1qu|1sd|o
+Wild Boar Cottage - Badacsonyörs|mh|||Orgona utca 59|8257||1n6|1s1|o
+Oázis a klastromhoz - Apartman|ap||14|Klastrom utca 7|8257||1mx|1vq|mo
+Bacchus Apartman, Borbarlang, Vinotéka|ap||||||1hy|1ls|mo
+Csónakos ház|ap|||Fűzfa utca 9|8257||1l7|1rs|mo
+Maison d'hôtes (nom non renseigné)|mh|||Erdős utca 5|8258||1kd|1na|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mw|1vo|mo
+Panoráma Apartman|ap|||Kossuth utca 40|8261||1hw|1kq|mo
+Varga István|ch|||Római út 116|8258||1is|1mr|mo
+ÉderBirtok|ap|||Kossuth utca 16|8261||1hv|1l0|mo

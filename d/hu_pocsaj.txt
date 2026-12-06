@@ -1,0 +1,4 @@
+@hu_pocsaj|47.1|21.7|hu|Pocsaj
+Sinka Miska vendégház|mh|||Petőfi utca 38|4125||1fp|z7|o
+Szent Kristóf turistaszállás|mh||||||26d|1iu|o
+Tornácos vendégház|mh||||||15z|z4|o

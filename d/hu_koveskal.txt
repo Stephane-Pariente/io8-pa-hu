@@ -1,0 +1,9 @@
+@hu_koveskal|46.7|17.5|hu|Köveskál
+Gyümölcsöskert Vendégház|mh||||||1ff|sy|o
+Három Huszár Apartments|mh||||||1ef|t8|o
+Káli Art Inn|mh|||Fő utca 8|8274||1ed|u4|o
+Köveskál Vendégház|mh|||Városkút utca 1|8274||1en|t5|o
+Kővirág panzió étterem|h||||||1ek|u3|o
+Liszkay|h||||||1jd|zr|o
+Bánó Porta Köveskál|ap||||||1eg|u3|mo
+Káli Resort|ap||||||1fj|ul|mo

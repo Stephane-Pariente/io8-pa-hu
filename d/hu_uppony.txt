@@ -1,0 +1,14 @@
+@hu_uppony|48.1|20.2|hu|Uppony
+Varga vendégház|mh||2|Szabadság telep 23|3622||w9|1ut|o
+Agócs vendégház|mh|||Szabadság telep 31|3622||wc|1ud|o
+Koós vendégház|mh||||||wl|1ra|o
+Két Sólyom Vendégház|mh|||István telep 29|3622||va|1tk|o
+Marika Vendégház|mh|||Széchenyi István út 83|3622||vs|1t2|o
+Panoráma vendégház (Bereczki vendégház)|mh|||István telep 35|3622||v6|1tl|o
+Regica vendégház (Bereczki vendégház)|mh|||István telep 10|3622||vd|1to|o
+Tökszög kuckó|mh||||||10c|1cu|o
+Upponyi Erdész vendégház|mh|||Szabadság telep 18|3622||vz|1vb|o
+Upponyi turistaház|mh|||Kossuth utca 29|3622||w2|1sj|o
+Vadász vendégház (Bereczki vendégház)|mh|||Szabadság telep 6|3622||wm|1uu|o
+Érsek Udvar|mh||||||14z|1ns|o
+Sátai kulcsosház|ch||||||tw|1bo|mo

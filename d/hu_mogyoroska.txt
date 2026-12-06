@@ -1,0 +1,13 @@
+@hu_mogyoroska|48.2|21.2|hu|Mogyoróska
+Csonkás Kúria Vendégház|mh|||Csonkás Tanya|3893||1es|w1|o
+Hegyipatak vendégház|mh|||Fő utca 27|3893||1cd|yh|o
+Hercegnő Vendégház|mh|||Fő utca 84|3893||1dl|10l|o
+Kuckozó vendégház|mh|||Fő utca 119-2|3893||1dw|10z|o
+Kun-hegy vendégház|mh|||Fő utca|3893||1dz|118|o
+Kék-Lak vendégház|mh|||Fő utca 66/1|3893||1dj|10i|o
+Liget vendégház|mh|||Rákóczi utca 41|3893||1c2|10q|o
+Mogyoróskai turistaház|mh||||||1c9|ya|o
+Napkelte vendégház|mh|||Rákóczi utca 1/a|3893||1cr|za|o
+Sasfészek Panzió|mh||||||1ck|ze|o
+Vár-Lak Vendégház|mh|||Fő utca|3893||1dk|10k|o
+Várhegy alkotó és vendégház|mh||||||1d6|zm|o

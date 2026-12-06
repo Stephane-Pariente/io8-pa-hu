@@ -1,0 +1,36 @@
+@hu_veszprem|46.9|17.7|hu|Veszprém
+Péter Pál panzió|mo||13|Dózsa György utca 3|8200||1ha|1kk|o
+Baláca Panzió|h|||Baláca sor 21|8200||1et|1j6|o
+Betekints Hotel és Étterem|h|4|||||1iy|1hy|o
+CORNER vendégház|mh||||||1k4|1j0|o
+Centrál Panzió|mh||||||1ig|1nk|o
+Erdei Motel Kemping|mo||||||1hx|1hr|o
+Ezüsthíd Hotel és Étterem|h|4||Korona köz 1|8200||1ey|1ir|o
+Főnix Vendégház|h|||Budapest út 63|8200||1is|1pt|o
+Gizella Hotel és Étterem|h|3|||||1iu|1jt|o
+Green Vendégház|mh|||Veszprémvölgyi utca 20|8200||1iz|1h9|o
+Gyarmati Étterem és Panzió|mh|||Füredi utca 27|8200||1ew|1n5|o
+Hostel Mayer|ah|||Kabay János utca 1|8200||1hs|1o1|o
+Hotel Historia Malomkert|h|||Fenyves utca 15-17|8200||1j0|1m1|o
+Hotel História & Historante|h|4|||||1hg|1kx|o
+Hotel Jade|h|||Korona köz 3|8200||1f0|1it|o
+Hotel Veszprém|h|2||Mindszenty József utca 4|8200||1hh|1n3|o
+Kádárta Vendéglő & Panzió|mh||||||1nu|1vd|o
+Mandula|mh|||Ádám Iván utca 18|8200||1gz|1np|o
+Oliva Hotel és Étterem|h|||Buhim utca 14-16|8200||1i0|1lq|o
+Robitel Vendégház|mh||||||1td|1uz|o
+Sport Hotel|h|4||Füredi utca 26|8200||1f7|1n2|o
+Szalay Villa|mh|||József Attila utca 21|8200||1gd|1k6|o
+Szikla Vendégház|mh|||Jókai Mór utca 27|8200||1id|1ka|o
+Veszprémvölgyi Kúria|mh|||Veszprémvölgyi utca 83|8200||1il|1es|o
+Villa Medici Hotel & Restaurant|h|4||Kittenberger Kálmán utca 11|8200||1ig|1ia|o
+Villa Szófia Veszprém|mh|||Szófia utca 2|8200||1is|1nj|o
+Völgyikút Ház|h||||||1ix|1mq|o
+Völgyikút Panzió|mo||||||1iw|1ms|o
+Éllő Panzió|mh|||József Attila utca 23|8200||1gb|1k3|o
+Boróka Apartman|ap||||||1i4|1lu|mo
+Jeruzsálemhegyi Apartman|ch|||Fejesvölgy utca 13/A|8200||1gx|1jg|mo
+Kertes|ap|||Arany János utca 9|8200||1io|1o9|mo
+Madárfészek Apartman|ap||||||1kn|1kh|mo
+Vadszőlő Apartman|ap|||Sziklai János utca 2|8200||1hz|1l0|mo
+Várvölgy Vendégház|ch|||Kollégium utca 7|8200||1j3|1k2|mo

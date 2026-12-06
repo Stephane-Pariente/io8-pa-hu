@@ -1,0 +1,8 @@
+@hu_szatmarcseke|47.9|22.5|hu|Szatmárcseke
+Bede Fogadó|mh||3|Vasvári Pál utca 1|4945||1ec|10s|o
+Erdőszéli vendégház|mh||||||15b|148|o
+Király vendégház|mh||||||16q|130|o
+Ombódi Vendégház|mo||||||164|1wf|o
+Túr-Party vendégház|mh||||||15i|14e|o
+Öreg Túr vendégház|mh||||||15f|135|o
+Vízimalom Kemping és Panzió|ap||||||150|13p|mo

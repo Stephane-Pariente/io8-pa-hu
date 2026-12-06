@@ -1,0 +1,8 @@
+@hu_kerekegyhaza|46.8|19.3|hu|Kerekegyháza
+Kunsági Major|h||34|Kunpuszta dűlő 76|6041||z6|xy|o
+Eszter-ház Vendégház|mh||3|Kaszatanya dűlő 2|6041||16z|1gt|o
+Arany Ló fogadó|mh||||||12n|1vm|o
+Langó ház|mh||||||11v|1fg|o
+Vackor Vár **|mh||||||15z|21m|o
+Varga Tanya|h|||Kunpuszta 150|6041||15x|wv|o
+Varga Tanya Hotel, Konferencia és Szabadidő Központ|h||||||15j|wd|o

@@ -1,0 +1,10 @@
+@hu_bazakerettye|46.4|16.5|hu|Bázakerettye
+Hencz Vendégház|mh||2|Béke út 1|8887||yw|1r6|o
+Azálea vendégház|mh||||||wx|1r9|o
+Bone Chance restaurant & Hotel|h|||Fő út 72|8887||w6|1r2|o
+Erdei Szálló|h||||||xt|1rl|o
+Kemping Kantin|ah|||Petőfi Sándor utca 7|8887||zc|1qh|o
+Kerettye Turistaszálló|ah|||Olajmunkás köz 15|8887||xj|1s1|o
+Rózsa Apartman|mh|||Rózsa utca 2|8887||zn|1rb|o
+Turistaszálló|mh||||||132|1i0|o
+Zalagyöngye Panzió|mh||||||xi|1sm|o

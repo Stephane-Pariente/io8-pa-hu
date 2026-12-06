@@ -1,0 +1,4 @@
+@hu_kapolcs|46.8|17.5|hu|Kapolcs
+Hazai Provence Vendégház|mh|||Kossuth utca 84|8294||17g|uu|o
+Kata borház|ap||||||178|v0|mo
+Vörösmarty ház|ch|||Dózsa György utca 61|8294||16f|u2|mo

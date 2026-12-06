@@ -1,0 +1,4 @@
+@hu_cserszegtomaj|46.6|17.1|hu|Cserszegtomaj
+Lóbarát Lovasudvar Panzió|mh|3|8|Ménes utca 2|8372||1k8|xe|o
+Club Dobogómajor|h|||Hévízi út 1|8372||1hu|ss|o
+Hibiskus Appartementhaus|ap||||||1pk|sl|mo

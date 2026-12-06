@@ -1,0 +1,10 @@
+@hu_zselickisfalud|46.0|17.5|hu|Zselickisfalud
+Hotel Kardosfa|h|3|23|1|7477||1vl|1zh|o
+Kardosfa vadászház|h||||||1vq|1ze|o
+Kolat ház (katolikus egyház)|mh||||||23a|1so|o
+Magda-laki erdészház|mh||||||1k0|28l|o
+Református Ifjúsági Otthon (RIO)|mh||||||23h|1sl|o
+Vándor Turistaház|mh|||Fő utca 74|7477||22v|1s4|o
+Maison d'hôtes (nom non renseigné)|mh||||||14a|157|mo
+Stüble kabinház|ap|||Rózsahegy|||174|20x|mo
+Vándor kulcsosház|ch||||||22u|1s3|mo

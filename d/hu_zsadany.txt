@@ -1,0 +1,4 @@
+@hu_zsadany|46.7|21.2|hu|Zsadány
+Arany János Vendégház|h||||||1f5|2x3|o
+Suszti vendégház|mh||||||1hp|15p|o
+Maison d'hôtes (nom non renseigné)|mh|||Attila király körút 64|5537||1ow|26l|mo

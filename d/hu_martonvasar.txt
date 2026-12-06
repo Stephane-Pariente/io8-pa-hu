@@ -1,0 +1,5 @@
+@hu_martonvasar|47.2|18.6|hu|Martonvásár
+Hotel Ludwig|h||||||w4|1g2|o
+Macska Panzió és Étterem|mh|||Budai út 21|2462||w5|1gz|o
+Marton Hotel|h|||Budai út 83|2462||xh|1ia|o
+Hôtel (nom non renseigné)|h||||||xg|1i9|mo

@@ -1,0 +1,5 @@
+@hu_pusztazamor|47.3|18.6|hu|Pusztazámor
+Panzió|h||||||tz|1nr|o
+Rókusfalvy Fogadó|h||||||146|14p|o
+Villa Malom|ch||5|Kossuth Lajos utca 17/B|2039||te|1g1|mo
+Hôtel (nom non renseigné)|h||||||we|1p3|mo

@@ -1,0 +1,5 @@
+@hu_dorgicse|46.8|17.6|hu|Dörgicse
+Műemlék Nyaralóház|h||4|Fő utca 6|8244||vn|y9|o
+Landhaus Dörgicse|mh|||Diófa utca 35|8244||101|107|o
+PortusHome|mh|||Diófa utca|8244||10p|10l|o
+Sárffy House|mh|||Diófa utca 14|8244||109|108|o

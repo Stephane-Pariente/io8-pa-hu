@@ -1,0 +1,5 @@
+@hu_velem|47.2|16.3|hu|Velem
+Avar|h||||||15g|1fs|o
+Novákfalva|mo|||Rákóczi Ferenc út|9726||13f|1jp|o
+Virágos Vendégház|mh|||Rákóczi utca 8|9726||13m|1is|o
+Petra Apartmanok|ap|||Rákóczi Ferenc út 38|9726||141|1i9|mo

@@ -1,0 +1,6 @@
+@hu_pilisszanto|47.5|18.7|hu|Pilisszántó
+Kormos Róza vendégház|mh||2|Kossuth Lajos utca 122|2095||1bp|1fs|o
+Hosszúhegyi Vendégház|mh|||Novoszadek utca 67|2095||19j|1jw|o
+Nagy Ferenc vendégház|mh|||Kossuth Lajos utca 15|2095||1ag|1gf|o
+Som-hegyi turistaház|ah|||Erdősor utca|2095||1f8|1kj|o
+Pilis Kabin|ch||2|Sztugyenka utca 25|2095||1c9|1i1|mo

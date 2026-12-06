@@ -1,0 +1,7 @@
+@hu_pusztaszentlaszlo|46.5|16.6|hu|Pusztaszentlászló
+Angyalok kertje|mh||||||12z|1ko|o
+Hotel|h||||||16q|1bv|o
+Kolibri vendágház|mh|||Kossuth Lajos utca 74|8896||12h|1vd|o
+Lotti Apartman|mh|||Kossuth Lajos utca 90|8896||125|1vc|o
+Szentpéterföldei Horgász Lak|mh||||||sx|14a|o
+Turistaház|mh||||||16w|1bs|o

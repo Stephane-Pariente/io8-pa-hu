@@ -1,0 +1,13 @@
+@hu_balatonakarattya|46.9|18.0|hu|Balatonakarattya
+Gabriella panzió|h||15|Aligai utca 66|8172||s2|1ao|o
+Balaton Park Hotel|h|||Balatonfőkajár|8164||us|1k7|o
+Hotel Aranyhíd|h||||||yo|11m|o
+Hotel Napfény|h||||||xw|130|o
+Hotel Platán|h||||||yf|12c|o
+Hotel Sirály|h||||||yi|122|o
+Livintage|mh||||||y0|14o|o
+Chalet (nom non renseigné)|ch||||||vk|199|mo
+Chalet (nom non renseigné)|ch||||||v3|19d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1at|1bp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Koppány lejtő 2|8172||z6|12s|mo
+Part-Lak Faház|ch|||Koppány sor 6|8172||vv|16u|mo

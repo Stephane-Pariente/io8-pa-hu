@@ -1,0 +1,4 @@
+@hu_totvazsony|46.8|17.6|hu|Tótvázsony
+Bakony Hotel|h|||Magyar utca 60|8246||1ka|1h1|o
+Cseri kastély|h||||||1fp|1hv|o
+Kiskakas Panzió|h|||Magyar utca 12|8246||1lu|1g6|o

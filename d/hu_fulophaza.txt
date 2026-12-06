@@ -1,0 +1,4 @@
+@hu_fulophaza|46.7|19.3|hu|Fülöpháza
+Naprózsa Erdei Iskola|mh||5|I. körzet 29|6042||1au|z0|o
+Pusztafarm vendégház|mh||||||1hs|yp|o
+vendégházak|mh||||||18z|uc|o

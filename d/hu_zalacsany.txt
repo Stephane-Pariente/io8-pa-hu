@@ -1,0 +1,7 @@
+@hu_zalacsany|46.7|16.9|hu|Zalacsány
+Batthyány Kastélyszálló|h|||Csány László utca 24|8782||us|1hw|o
+Batthyány-kúria|h||||||u1|1i0|o
+Gulyás Panzió|mh||||||t6|1ju|o
+Platán Park Hotel|h||||||u0|1id|o
+Pálos Resort|mh|||Örvényeshegy 42|8782||z5|1dt|o
+Hôtel (nom non renseigné)|h||||||td|1jl|mo

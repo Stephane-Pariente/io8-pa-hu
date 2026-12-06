@@ -1,0 +1,4 @@
+@hu_szob|47.7|18.7|hu|Szob
+Malomkert Fogadó|mh||8|Malomkert telep 5|2628||10u|16r|o
+NapPorta|mh|||Régi Nosztrai út|2628||14e|1aw|o
+ToronySzoba|mh|||Köztársaság utca 39|2628||xl|18i|o

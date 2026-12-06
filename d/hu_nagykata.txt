@@ -1,0 +1,4 @@
+@hu_nagykata|47.3|19.6|hu|Nagykáta
+Box vendégház|mo||||||va|121|o
+Fazekasház|h|||Vásártér utca 35|2760||tt|15n|o
+Fekete Sas Vendéglő-Panzió|ap||||||we|13v|mo

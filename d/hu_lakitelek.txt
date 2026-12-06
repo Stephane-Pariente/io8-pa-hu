@@ -1,0 +1,6 @@
+@hu_lakitelek|46.7|19.7|hu|Lakitelek
+Kincsem Fogadó|mh||33||||1ht|213|o
+Hotel Club Tisza|h|3||Szentkirályi út 5|6065||1i3|21t|o
+Hungarikum Hotel|h|||Szentkirályi út 5|6065||1if|22l|o
+Apartman|ch||||||1y4|1hi|mo
+Faház|ch||||||1yc|1h5|mo

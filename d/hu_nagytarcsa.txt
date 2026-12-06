@@ -1,0 +1,5 @@
+@hu_nagytarcsa|47.3|19.1|hu|Nagytarcsa
+M0 Caffe & Motel|mo||11||2142||1pr|19b|o
+Szilas Park Motel|mo||7|Szilas utca 3|2142||1ou|18y|o
+Timi house|mh||||||1h4|14d|o
+Családi ház|ap|||Tompa Mihály utca|||1sf|1e9|mo

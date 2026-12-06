@@ -1,0 +1,3 @@
+@hu_pakozd|47.1|18.4|hu|Pákozd
+Dániel Vendégháza|mh|||Kossuth Lajos utca 90|8095||ui|13e|o
+Szőlőskert Vendégház|mh|||Budai út 59|8095||wk|144|o

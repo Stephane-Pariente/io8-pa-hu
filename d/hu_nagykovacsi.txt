@@ -1,0 +1,5 @@
+@hu_nagykovacsi|47.4|18.7|hu|Nagykovácsi
+Gréti Vendégház|mh|||Hársfa utca 17|2094||1d9|1d0|o
+Gubacs Matracszállás|ah||||||1ci|1gw|o
+Jurta szállások|ah||||2094||13d|1ma|o
+Margaréta Panzió|mh||||||u8|1nq|o

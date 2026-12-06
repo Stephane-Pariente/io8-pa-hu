@@ -1,0 +1,4 @@
+@hu_herend|47.0|17.6|hu|Herend
+Anna Panzió|ah|||Kossuth Lajos utca 83|8440||10y|14o|o
+Herend Szálló|ah|||Fasor utca 15|8440||118|188|o
+Holló és Bárány vendégház|mh||||||159|11r|o

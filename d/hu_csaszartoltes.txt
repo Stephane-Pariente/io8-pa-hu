@@ -1,0 +1,4 @@
+@hu_csaszartoltes|46.3|19.0|hu|Császártöltés
+Kiskastély vendégház|mh||||||18r|1i8|o
+Pincelakat Borház és Szálloda|h|||Keceli utca 91|6239||ym|1dn|o
+Középcsalai kulcsosház|ch||||||11x|1uw|mo

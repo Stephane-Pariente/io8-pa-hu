@@ -1,0 +1,27 @@
+@hu_salgotarjan|47.9|19.6|hu|Salgótarján
+Kis Rigó Vendégház|mh||4|Kassai sor 32|3100||1m5|1mh|o
+Bazalt Panzió|mh|||Wesselényi utca 11|3100||23c|1yq|o
+Beszterce vendégház|mh|||Camping út 56|3100||1se|1pb|o
+Deák Vendégház|mh||||||1vn|1zy|o
+Ezüstfenyő Panzió|mh||||||1p5|2cp|o
+Familia vendégház|mh||||||1bf|1g7|o
+Fenyőliget Vendégház|mh|||Harmat utca 8|3141||1ne|1x6|o
+Halász Fogadó|mh||||||1sp|1o3|o
+Hotel Medves|h||||||1vp|22x|o
+Liliom Vendégház|mh||||||1nn|1wd|o
+Lilom vendégház|mh||||||1pu|1ku|o
+Medves vendégház|mh||||||1vl|227|o
+Nimród Vadfarm|mh||||||17u|1lg|o
+Salgó Hotel|h|3|||||1y4|1wz|o
+Somoskabin|mh|||Nyerges utca 9|3100||22t|1wt|o
+Somoskő Vendégház|mh|||Wesselényi utca 5|3100||23b|1yx|o
+Somoskői kirándulóközpont|mh|||Wesselényi utca 14|3100||22z|1xp|o
+Szilváskő vendégház|mh||||||1nw|2dh|o
+Vár-lak vendégház I.|mh|||Mikes Kelemen út 3|3109||1vu|1zp|o
+Vár-lak vendégház II.|mh|||Balassi út 7|3109||1vs|1zm|o
+Völgyváros Vendégház|mh|||Nagymező út 63|3104||18x|1ic|o
+Vörösfenyő Apartmanház|mh||||||1vv|1yu|o
+Chalet (nom non renseigné)|ch||||||1wj|211|mo
+Ligetszépe Apartman|ap|||Liget utca 1/B|3100||1m1|1lo|mo
+Tavas Vendégház|ap||||||1oy|1a4|mo
+Tilia Ház|ap|||Kertész utca 12|3100||1f4|1iz|mo

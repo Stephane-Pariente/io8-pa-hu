@@ -1,0 +1,13 @@
+@hu_nyul|47.3|17.5|hu|Nyúl
+Platán Panzió|mh||12|Kossuth Lajos utca 30|9082||28w|1g6|o
+Szent Benedek Vendégház|mh||9||||1l2|28q|o
+Dombi és Fiai Vendégfogadó és Panzió|mh||||||1yk|153|o
+Familia Panzió|mh||||||1yk|1w3|o
+Hangyál Vendégház|mh|||Park utca 12|9082||29a|1fr|o
+Józandűlő vendégház|mh||||||25b|1bt|o
+Panoráma Szabadidőközpont étterem és panzió|mh||||||29d|19l|o
+Schreiner vendégház|mh||||||208|1ml|o
+Sokoró Fogadó|mh||||||1fm|1fc|o
+Szent Jakab Ház|h||||||1zw|1z6|o
+Szél Fiai Fogadó & Cellárium|mh||||||25e|1ay|o
+Vadászház|ch||||||1nt|1ki|mo

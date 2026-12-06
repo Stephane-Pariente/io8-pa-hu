@@ -1,0 +1,9 @@
+@hu_felsoors|46.8|17.8|hu|Felsőörs
+Kézműves Vendégház|mh||1|Petőfi Sándor utca 23|8227||1o2|160|o
+Balázs Vendégház|mh|||Szilas utca 5|8227||1nl|18r|o
+Belsőörs|mh||||||1n1|14u|o
+Csipetnyi Csoda Vendégház|mh|4|||||1jb|191|o
+Fenyves Vendégház|mh|||Fenyves utca 67|8227||1na|15q|o
+Rásky Vendégház|mh|||Almádi út 12|8227||1nc|18w|o
+Vass Villa Vendégház|mh||||||1ok|197|o
+Park Apartman Balatoni Vendégház|ap|||Alsóörsi út|8227||1kb|19s|mo

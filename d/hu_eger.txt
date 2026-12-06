@@ -1,0 +1,49 @@
+@hu_eger|47.7|20.2|hu|Eger
+Hotel Eger|h|4|177|Szálloda utca 1-3|3300||1in|1d6|o
+Hotel Villa Völgy|h|4|84|Tulipánkert utca 5|3300||1hz|181|o
+Centrooms Park Eger|h||21|Érsek utca 4|3300||1jv|1cq|o
+Kulacs Csárda|h|3|9|Szépasszonyvölgy utca|3300||1hd|18c|o
+Airbnb|h|||Bérc utca 24|3300||1lp|1dk|o
+Amulett|mh||||||1i3|19z|o
+Atrium Apartmanház|mh|||Neumayer János utca 8|3300||1iq|1at|o
+Borbarát vendégház|mh||||||1mk|1ez|o
+Burg vendégház|mh||||||1mq|1f3|o
+Deák Villa 37 Apartments|h|||Deák Ferenc utca 37|3300||1hy|1d6|o
+Eger, Lukács vendégház|mh||||||1le|1dl|o
+Eszterházy Károly Egyetem Sas úti kollégium|ah|||Sas utca 98|3300||1g1|1ic|o
+Európa Panzió|h||||||1i1|1cv|o
+Family Apartmanház|mh||||||1l8|1fi|o
+Hotel Eger Park|h|4||Szálloda utca 1-3|3300||1iv|1d1|o
+Hotel Korona Eger|h|||Tündérpart utca 5|3300||1kn|1b9|o
+Hotel Ködmön|h|4||Szépasszonyvölgy utca|3300||1hb|187|o
+Hotel Unicornis|h|3||Dr. Hibay Károly utca 2|3300||1k3|1dy|o
+Hunguest Hotel Flóra|h|||Fürdő utca 5|3300||1iz|1f3|o
+Ifjúsági és Diákszálló|ah||||||1lh|1d7|o
+Imola Hostel|ah||||||1ke|1ff|o
+Kedves Vendégház|mh|||Madách Imre utca 28|3300||1dv|1fo|o
+Kertész panzió|mo||||||1hz|1gh|o
+La Casa|mh|||Cecey Éva utca 30|3300||1lm|1fg|o
+Margaréta vendégház|mh||||||1l0|1b7|o
+Matyó vendégház|mh||||||1ib|1go|o
+Mediterrán Apartmentház Eger|mh|||Vámház utca 7|3300||1h2|1as|o
+Palazzo Wellness Villa|h|||Türk Frigyes utca 29|3300||1mi|1dj|o
+Panoráma Hotel|h|3||Joó János utca 2|3300||1l1|1fn|o
+Platán Hotel|h||||||1is|1f7|o
+Pozsonyi Ifjúsági és Diákszálló|ah|||Pozsonyi utca 8|3300||1ep|1d3|o
+Senator Ház|h||||||1kg|1dg|o
+St Kristóf panzió|mh||||||1iw|1bs|o
+Szilágyi Erzsébet Gimnázium kollégium|ah||||||1f9|1e5|o
+Vénusz Panzió|h||||||1h4|1cb|o
+Völgy Apartman|mh|||Vámház utca 8|3300||1h3|1ap|o
+Zalánki Apartmanház|mh||||||1l6|1fi|o
+Zöld Sziget vendégház|mh||||||1m0|1fg|o
+Fejedelem Vendégház|ap||7|Fejedelem utca 8|3300||1ib|19f|mo
+Agyagos Vendégház|ap|||Agyagos utca 11a|3300||1jm|1fy|mo
+Angel's Vendégház|ap||||||1is|19o|mo
+Deák53 Apartman|ap|||Deák Ferenc utca 53|3300||1hd|1do|mo
+Hibay Apartman|ap|||Dr. Hibay Károly utca 16|3300||1ke|1di|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hz|1ep|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1h1|1gm|mo
+Motel (nom non renseigné)|mo||||||1jv|1ey|mo
+Tulipán Apartman|ap|||Tulipánkert utca 12|3300||1i2|18a|mo
+Vinoport Apartmanház Szépasszony-völgy|ap||||||1gl|18e|mo

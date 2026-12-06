@@ -1,0 +1,3 @@
+@hu_tompa|46.1|19.4|hu|Tompa
+Shell|h|||Hunyadi utca 127|6422||zh|11t|o
+Tomahawk Wigwam|mh||||||15r|16y|o

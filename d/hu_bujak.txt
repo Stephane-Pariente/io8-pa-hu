@@ -1,0 +1,4 @@
+@hu_bujak|47.7|19.4|hu|Buják
+Muskátli vendégház|mh||||||1f7|14n|o
+Veronika Zarándokszállás és Vendégház|mh|||Deréksor út 9|3047||1fe|13r|o
+Maison d'hôtes (nom non renseigné)|mh||||||1eo|12y|mo

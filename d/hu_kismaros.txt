@@ -1,0 +1,4 @@
+@hu_kismaros|47.7|18.9|hu|Kismaros
+Csergő vendégház|mh|||Szokolyai út 55|2623||139|v6|o
+Magosfa|ah||||||13d|sg|o
+Zöld Kabin|mh||||||13t|vc|o

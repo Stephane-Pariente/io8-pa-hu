@@ -1,0 +1,15 @@
+@hu_szentendre|47.5|18.9|hu|Szentendre
+Hotel Skanzen|ah||33|Sztaravodai út|2000||1gw|14v|o
+Admiralitás Vízisport Panzió|mh||||||1ih|1gf|o
+Aradi Panzió|mh||||||19e|1bp|o
+Bükkös Hotel & Spa|h|||Bükkös part 16|2000||19z|1cl|o
+Cola Panzio|mh|||Dunakanyar körút 50|2000||1d7|1cs|o
+Corner Panzió|mh||||||1b1|1de|o
+Dunakavics XIII Apartman|mh|||Bogdányi utca 13|2000||1b4|1df|o
+Horváth Fogadó Panzió|mh|||Daru-piac tér 2|2000||1ci|1cp|o
+Hotel Róz|h||||||18f|1de|o
+Hotel Waterfront Szentendre|h||||||1c2|1e8|o
+Ilona Panzió|h|||Rákóczi Ferenc utca 11|2000||1av|1cc|o
+Mathias Rex Panzió és Étterem|h|3|||||19h|1cz|o
+Paprika panzió|mh||||||1el|1ev|o
+St. Andrea Panzió|mh||||||1d9|1c5|o

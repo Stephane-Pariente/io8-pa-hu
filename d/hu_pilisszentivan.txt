@@ -1,0 +1,5 @@
+@hu_pilisszentivan|47.5|18.7|hu|Pilisszentiván
+Kitti Panzió|mh|||Jóreménység utca 10|2084||t2|1kd|o
+Pilisi vendégház|mh|||Bányatelep 7|2084||tz|1kl|o
+Római Katolikus plébánia|mh|||Szabadság út 89|2084||ui|1iv|o
+Appartement touristique (nom non renseigné)|ap||||||w7|1p6|mo

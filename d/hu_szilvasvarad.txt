@@ -1,0 +1,38 @@
+@hu_szilvasvarad|47.9|20.2|hu|Szilvásvárad
+Anna Vendégház|mh||||||1mh|1g7|o
+Aranyszavas vendégház|mh||||||1jh|1gt|o
+Bárka református vendégház|mh|||Aradi vértanúk útja 33|3348||1li|1gd|o
+Bóbita Apartmanház|mh|||Jókai Mór utca 31|3348||1ln|1ff|o
+Bükkös vendégház|mh|||Kossuth Lajos utca 36|3348||1mw|1g1|o
+Czakó Vendégház|mh|||Rózsa utca 1|3348||1k7|1fl|o
+Erika Vendégház|mh|||Miskolci út 49|3348||1m2|1gd|o
+Fátyol Vendégház|mh||||||1ea|1kv|o
+Gasthaus Panzió és Étterem Szilvásvárad|mh|||Egri út 27|3348||1j6|1gt|o
+Harmónia Villa|mh|||Ózdi út 3|3348||1mk|1e2|o
+Hegyi Panzió***|mh|||Egri út 36/b|3348||1ig|1gb|o
+Hócza Vendégház|mh|||Miskolci út 97|3348||1nc|1h5|o
+Kalandtábor|ah|||Park utca 5|3348||1ko|1h5|o
+Kerékpáros-Motoros-Fapados|mh||||||1lk|1ga|o
+Kormos Apartmanház|mh|||Jókai Mór utca 9|3348||1ks|1fu|o
+Kék Panzió|mh|||Rózsa utca 1/b|3348||1k8|1fn|o
+La Contessa Kastélyhotel Wellness****|h|4|||||1l0|1hh|o
+Levente vendégház|mh||||||1jg|1h0|o
+Lipicai Hotel Turistaház és Étterem|h|||Egri út 12|3348||1jy|1gs|o
+Magyar Lovas Vendégház|mh|||Patak utca|3348||1n0|1f3|o
+Magyar Route 66 motoros panzió|mo|||Miskolci út 79-81|3348||1mg|1gn|o
+Napfény Vendégház és Apartman|mh|||Egri út 23/1|3348||1je|1gt|o
+Oázis vendégház|mh|||Zrínyi utca 4|3348||1n7|1fq|o
+Sylvas Vendégház|mh||||||1mk|1g7|o
+Szalajka Liget Hotel Wellness ****|h|4||Park utca 25/A|3348||1jx|1i5|o
+Tip-Top lak vendégház|mh|||Aradi vértanúk útja 34|3348||1lm|1gd|o
+Táltos vendégház|mh||||||1jj|1gs|o
+Villa Park panzió|h|||Park utca 11/B|3348||1k4|1gy|o
+Zsóka Vendégház|mh|||Miskolci út 104|3348||1m5|1g8|o
+Élménybázis ifjúsági és turistaház|ah|||Park utca 4|3348||1ki|1gv|o
+Öreg Erdész Apartmanház|mh|||Arany János utca 1|3348||1lp|1gt|o
+Csurgó Erdészház|ap||||||1i1|24r|mo
+Debreceni Búvár Klub kulcsosháza|ch||||||1i5|251|mo
+Hármaskúti üdülő|ch||||||1fs|210|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mi|1gq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Meggyes utca 2|3348||1n5|1h4|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jw|1hv|mo

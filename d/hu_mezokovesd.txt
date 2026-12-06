@@ -1,0 +1,6 @@
+@hu_mezokovesd|47.6|20.4|hu|Mezőkövesd
+Balneo Hotel Zsóry|h|||Fülemüle utca 2|3400||1ik|ya|o
+Boglárka panzió|h||||||1ig|wh|o
+Nefelejcs Hotel|h|||Bimbó utca 2|3400||1if|xc|o
+Zsóry Hotel|h||||||1iq|z5|o
+Chalet (nom non renseigné)|ch||||||1pz|29k|mo

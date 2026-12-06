@@ -1,0 +1,7 @@
+@hu_ganna|47.1|17.4|hu|Ganna
+Bokréta Vendégház|mh|||Fő utca 122|8597||zu|yg|o
+Gannaer Dorfstub'n Panzió|h||||||104|z6|o
+Gádoros vendégház|mh||||||110|zu|o
+Meseszép Vendégház|mh||||||121|10r|o
+Múzsa vendégház|mh||||||10e|zd|o
+Bodzás Vendégház|ap||||||110|ye|mo

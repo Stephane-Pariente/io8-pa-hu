@@ -1,0 +1,16 @@
+@hu_cserepfalu|47.7|20.4|hu|Cserépfalu
+Daniella Panzió|mh||||||1iq|11q|o
+Fecskefészek Vendégház|mh|||Bocskai utca 1|3413||1uf|11u|o
+Fülöp-vendégház|mh||||||1j3|11i|o
+Margaréta apartman|mh||||||1kj|11g|o
+Mátyásmadár Vendégház|mh||||||1fm|1ga|o
+Napsugár Vendégház|mh||||||1kq|110|o
+Napsugár vendégház|mh||||||1x6|12f|o
+Népies vendégház|mh||||||1w4|115|o
+Sütő vendégház|mh|||Berezdalja utca 46|3413||1um|11x|o
+Tomorvár apartmanház|mh||||||1l1|10o|o
+Viktória apartman|mh||||||1ka|z4|o
+Zöldvár Villa apartman|mh||||||1l4|yl|o
+Árpád-házi Szent Erzsébet Vendégház|mh||||||1ia|1fc|o
+Appartement touristique (nom non renseigné)|ap||||||1mi|zh|mo
+Kertvégi Pihenőház|ap|||Petőfi utca 46|3413||1wp|10s|mo

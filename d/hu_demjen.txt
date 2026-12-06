@@ -1,0 +1,17 @@
+@hu_demjen|47.7|20.2|hu|Demjén
+Vili Vendégház|mh||12|Rózsa Ferenc utca 4|3395||11v|11l|o
+Barrico Thermal hotel|h|4||Tölgyfa utca 5|3395||133|10h|o
+Bodza Vendégház|mh|||Petőfi Sándor utca 3|3395||119|11s|o
+Ginkgo Vendégház|mh|||Rákóczi utca 13|3395||10j|10u|o
+Halász vendégház|mh|||Széchenyi út 20|3395||zy|10y|o
+Hotel Cascade|h|||Fürdő utca 1|3395||12m|12s|o
+Judit Vendégház|mh|||Kossuth tér 14|3395||10p|10v|o
+Korona vendégház|mh||||||wy|12v|o
+Liliomfa Vendégház|mh|||Petőfi Sándor utca 5/a|3395||113|11r|o
+Napraforgó Véndegház és Étterem|mh||||||126|11l|o
+Pap Vendégház|mh|||Széchenyi út 30|3395||zt|10u|o
+Pásti vendégház|mh|||Táncsics Mihály utca|3395||115|zk|o
+Sasfészek Vendégház|mh|||Petőfi Sándor utca 11/a|3395||10q|11l|o
+Varázsfa Vendégház|mh|||Széchenyi út 38|3395||zk|10t|o
+Appartement touristique (nom non renseigné)|ap||||||wu|125|mo
+Hôtel (nom non renseigné)|h||||||wv|12g|mo

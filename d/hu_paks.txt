@@ -1,0 +1,4 @@
+@hu_paks|46.5|18.7|hu|Paks
+Erzsébet Nagy Szálloda|h|4||Szent István tér 2|7030||zf|1ar|o
+Família Pizzéria Panzió|h|||Zsíros köz 13|7030||xz|15v|o
+Paks Panzió|ch|||Deák Ferenc utca 17|7030||zy|1bh|mo

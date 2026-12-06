@@ -1,0 +1,7 @@
+@hu_komlo|46.0|18.1|hu|Komló
+Ambient Hotel & Aroma Spa|h|4||Fürdő utca 5|7300||1d6|xz|o
+Béke Szálló|h||||||1gx|197|o
+Emmauszi Ház|mh||||||1d8|t8|o
+Marana Tha Ház|mh||||||19y|vj|o
+Romantyk vendégház|mh||||||185|118|o
+Természetbarátok Háza|ah|||Villa sor|7300||1db|y5|o

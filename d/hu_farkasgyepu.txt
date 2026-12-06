@@ -1,0 +1,6 @@
+@hu_farkasgyepu|47.0|17.5|hu|Farkasgyepű
+Bakony Kőhegy Vendégház|mh||||||1el|1ez|o
+Boroszlán fogadó|mh|||Petőfi Sándor utca 47|8582||1kv|z9|o
+Forrás vendégház|mh||||||1p7|up|o
+Hölgykő Vendégház|mh||||||1jw|xp|o
+Malasics-ház|ch||||||1g3|1ds|mo

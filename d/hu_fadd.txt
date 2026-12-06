@@ -1,0 +1,7 @@
+@hu_fadd|46.2|18.7|hu|Fadd
+Donautica Étterem és Hotel|h|4|11|Dunasor utca 53|7133||1wp|171|o
+Duna vendégház & Wellness|mh|3|11|Tavasz utca 12|7133||1up|1a1|o
+D&K Panzió|mh||||||23s|112|o
+Margaréta Motel|mh||||||23u|111|o
+Zarándokszállás|mh||||||1gx|1zw|o
+Zarándokszállás|mh|||Duna-part|6352||1qy|1lm|o

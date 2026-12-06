@@ -1,0 +1,3 @@
+@hu_maza|46.1|18.2|hu|Máza
+Radics Vendégház|mh|||Kossuth utca 159/A|7351||180|1hi|o
+Szent Anna zarándokház|ah||||||1cc|1d3|o

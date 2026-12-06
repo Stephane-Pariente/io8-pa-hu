@@ -1,0 +1,93 @@
+@hu_matraszentimre|47.7|19.7|hu|Mátraszentimre
+Montem|mh||7|Ágasvár Utca|3235||1qx|19g|o
+Woodvilla|mh||6|Kúthegy utca|3235||1oy|1dd|o
+21 és fél fenyő Vendégház|mh|||Kossuth utca 1|3235||1r4|1e4|o
+3 Patak panzió|mh|||Petőfi Sándor utca 33|3235||1qv|1bu|o
+A Páholy - Grand Chalet Mátra|mh|||Petőfi Sándor utca 68/A|3235||1qx|1ag|o
+Altitude 817m Vendégház|mh|||Zrínyi utca 1/B|3235||1mq|1dr|o
+Aranyeső Vendégház|mh|||Eötvös József utca 4|3235||1m4|1cx|o
+BKV Zrt. Pihenőház|mh|||Madách Imre utca 2|3234||1o8|1p6|o
+Barangoló vendégház|mh||||||1ql|1e7|o
+Belle-Aire Hegyvidéki Vendégház|mh|||Fenyves utca 5|3235||1q7|1eu|o
+Boglárka Vendégház|mh|||Orgona utca 19|3235||1le|1ey|o
+BonDia Mátra Lux|mh|||Kankalin utca 25|3235||1kv|164|o
+Borhy-kastély|mh||||||13e|18i|o
+Borostyán Vendégház|mh|||Narád út 4|3235||1ms|1d4|o
+Boróka vendégház|mh||||||1qu|1bf|o
+Casa BonDia|mh|||Kankalin utca 24|3235||1kt|15z|o
+Csillagles Vendégház|mh|||Fenyves utca 7|3235||1q6|1dt|o
+Csuszka|mh||||||1qx|1c4|o
+Darázshegyi Vendégház|mh|||Darázshegy utca 39|3235||1m0|1ef|o
+Emma Vendégház|mh|||II. Rákóczi Ferenc utca 4|3235||1m7|1d9|o
+Endor|mh|||Bükkös utca 11|3234||1m8|1qe|o
+Erdőszéli Vendégház|mh|||Maléter Pál utca 9-11|3235||1l6|1d2|o
+Erzsébet Szálloda|h||||||1hz|1ar|o
+Felső-Mátra Oktatásáért Alapítván MITA Vendégháza|mh|||Óvár utca 13|3235||1lt|149|o
+Galya Apartmanház|mh||||||1o8|1qb|o
+Galya Garden Hegyi Ízek Háza|mh|||Mátrai út 66|3234||1mv|1q8|o
+Galya Vendégház|mh|||Mátrai út 30|3234||1n5|1oy|o
+Galyatető Vendégház|mh|||Vasas utca 19|3234||1nv|1ni|o
+Gertrúd Vendégház|mh|||Darázshegy utca 9|3235||1m3|1eq|o
+Grandhotel Galya|h|4|||||1nz|1q6|o
+Gyopár vendégház|mh||||||1r4|1bd|o
+Harmónia Vendégház|mh|||Széchenyi István utca 18|3235||1mm|1dd|o
+Havar Vendégház|mh|||Széchenyi István utca 15|3235||1mv|1dd|o
+Hello Mátra Vendégház|mh|||Mátrabérc utca 30|3235||1r5|1ab|o
+HoldViola Vendégház|mh|||Somhegy utca 8|3235||1lj|13z|o
+Hotel Bagolyirtás|h||||||1ho|1ax|o
+Hotel Jäger épülete|h||||||1rc|1b7|o
+Hotel Narád & Park|h|4||Narád út 6|3235||1mx|1d3|o
+Hívogat-Lak Vendégház|mh|||Mátrai út 23|3234||1n7|1pc|o
+Kaltz 365|mh||||||1m0|1ep|o
+Kankalin Residence|mh|||Kankalin utca 6|3235||1kx|15f|o
+Kétkerék vendégház|mh||||||1qo|1dj|o
+Larix Mátra Vendégház|mh|||Kossuth utca 32|3235||1q8|1dz|o
+Lombdeluxe Blue 749 Vendégház|mh|||Kápolna utca 52|3235||1l3|15k|o
+Mahónia Vendégház|mh|||Forrás utca 6|3235||1ln|14j|o
+Mantara Vendégház|mh|||Kossuth utca 32/A|3235||1qb|1e0|o
+Molnárkalács Vendégház|mh|||Vasas utca 29|3234||1ny|1n8|o
+Mountain Home|mh|||Turista utca 13|3234||1no|1ok|o
+Márta Vendégház|mh|||Maléter Pál utca 8|3235||1l4|1da|o
+Mátra Boutique|mh|||Kankalin utca 21|3235||1ky|15y|o
+Mátra Kulcsosház|mh|||II. Rákóczi Ferenc utca 19|3235||1m4|1do|o
+Mátra Zenit Vendégház|mh|||Zrínyi utca 24|3235||1me|1e2|o
+Mátrai 5 Vendégház|mh|||Vasas utca 1|3234||1nl|1o7|o
+Mátrai Kisház|mh|||Dózsa György utca 18|3235||1lr|1cr|o
+Mátraszentimre panzió|h|||Arany János utca 12|3235||1ll|1ee|o
+Natali Vendégház|mh|||Julianus barát utca 5|3235||1qq|1dp|o
+ONYF Üdülő|mh||||||1l5|15n|o
+Otthon a Pagonyban|mh|||Szabadság utca 45|3235||1mr|1cf|o
+Parrag Panzió|mh|||Kossuth utca 36|3235||1q6|1ea|o
+Pizsi Vendégház|mh|||Gyopár utca 14|3234||1mr|1px|o
+Ranunculus Vendégház|mh|||Hársfa utca 4|3235||1lb|14g|o
+Ráday konferencia központ|h||||||1n0|1pq|o
+Silver Apartman Club Hotel|h|||Darázshegy utca 6|3235||1m1|1ez|o
+Slowlife Mátra Vendégház|mh|||Darvas József utca 1|3235||1rb|1be|o
+Somhegy vendégház|mh||||||1lo|141|o
+Stella Üdülő|h|||Jókai út 1|3235||1ie|1a5|o
+Szalajkaház|mh||||||1fr|1n2|o
+Tornácos Ház|mh|||Ifjúság utca 18|3235||1li|1ey|o
+Tölgyes Kuckó|mh||||||1mo|1p2|o
+Vadrózsa Vendégház|mh|||Mátrabérc utca 14|3235||1r4|1al|o
+Vadvirág Selfness Hotel|h|||II. Rákóczi Ferenc utca 35-37|3235||1lz|1e5|o
+Vadász Turista Centrum Apartman|mh|||Kossuth utca 5|3235||1r1|1e5|o
+Vaskúti Faház|mh|||Vaskút utca 16|3235||1r9|1bv|o
+Verandi|mh|||Dózsa György utca 20|3235||1lr|1cq|o
+mátrAlak Vendégház|mh|||Vadas utca 6|3235||1ly|14n|o
+Áfonyácska Vendégház|mh|||Vasas utca 30|3234||1nz|1nb|o
+Észak Csillaga Vendégház|mh|||Hegyes utca 7|3235||1qi|1dj|o
+Mátra ForRest|ap||3||||1r4|1cj|mo
+A Zöldben a legjobb!|ap|||Alkotmány utca 22|3235||1ic|1b1|mo
+Foltos Bagoly Vendégház|ap|||Alkotmány utca 7-9|3235||1i1|1b5|mo
+Ifjúság Vendégház|ap|||Ifjúság utca 14|3235||1lh|1eu|mo
+Lilakő Apartman|ap||||||1mr|1dg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1o8|1p6|mo
+Mátraház|ap|||Mátrai út 100|3234||1m9|1qt|mo
+Mátraszíve Apartmanház|ap|||Jókai út 21|3235||1ih|1al|mo
+Pagony Villa|ap||||||1nb|1on|mo
+Panoráma Vendégház|ap|||Szabadság utca 19|3235||1mh|1cr|mo
+Parkerdő Vendégház|ap|||Park utca 1|3235||1lo|1ds|mo
+Postamester Háza|ap|||Szabadság utca 3|3235||1ma|1cz|mo
+Relax Rezidencia Hegycsúcs|ap|||II. Rákóczi Ferenc utca 14/a|3235||1lv|1dn|mo
+Terra Mátra|ap|||Béke utca 5|3235||1io|19o|mo
+Vöröskunyhó|ch||||||1di|1e6|mo

@@ -1,0 +1,7 @@
+@hu_samsonhaza|47.8|19.6|hu|Sámsonháza
+Zarándokház|h||27||||1jn|191|o
+Csend háza|mh||||||1jd|193|o
+Oliva vendégház|mh|||Rákóczi utca 10|3074||1g1|xf|o
+Piroska Vendégház|mh|||Petőfi utca 23|3074||1g0|yb|o
+Pálik Vendégház|mh|||Petőfi utca 29|3074||1g6|yi|o
+Zarándokszállás|mh||||||1jz|19g|o

@@ -1,0 +1,6 @@
+@hu_balatonbereny|46.6|17.1|hu|Balatonberény
+Balaton Panzió|h||||||vs|1pl|o
+Erzsébet Tábor Balatonberény|ah||||||v4|1kw|o
+Margaréta étterem|mh|||Hétvezér utca 5|8649||va|1md|o
+Tornácos Panzió|mo||||||tb|1gp|o
+Lovig Apartman|ch|||Botond utca 3|8649||v8|1mk|mo

@@ -1,0 +1,5 @@
+@hu_penzesgyor|47.1|17.6|hu|Pénzesgyőr
+Jázmin Panzió|h|||Fő utca 18|8426||zx|1h6|o
+Rezgő-ház|mh|||Kőris utca 4|8426||zg|1gt|o
+Sörényes udvarház|mh|||Kőris utca 2|8426||zi|1gr|o
+Maison d'hôtes (nom non renseigné)|mh|||Fő utca 53|8426||106|1ht|mo

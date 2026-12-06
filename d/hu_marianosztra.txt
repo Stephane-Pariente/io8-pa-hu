@@ -1,0 +1,6 @@
+@hu_marianosztra|47.7|18.7|hu|Márianosztra
+Márianosztrai Fogadóépület és Szálláshely|ah||3||||19u|1aa|o
+Márianosztrai Pálos kolostor plébániája|mh||||||1ah|1b9|o
+Nagydombi Vendégház|mh|||Kossuth Lajos utca 15|2629||1a0|1b0|o
+Zarándokszállás|ah|||Rákóczi út 13|2629||1a9|1b9|o
+Boróka kulcsosház|ch|||Malom utca 3|2629||19i|1bd|mo

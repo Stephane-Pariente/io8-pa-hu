@@ -1,0 +1,4 @@
+@hu_szigetszentmiklos|47.2|18.8|hu|Szigetszentmiklós
+M0 Lakihegy Motel|mo||10|Komp köz 7|2310||1d7|1kl|o
+Hotel Lotus|h||||||199|1gk|o
+Lacházi fogadó|mh||||||1du|1mb|o

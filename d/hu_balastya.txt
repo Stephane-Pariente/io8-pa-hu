@@ -1,0 +1,4 @@
+@hu_balastya|46.2|19.8|hu|Balástya
+Family Hotel|h||||||1kt|1co|o
+Hotel Orchidea|h|||Széchenyi utca 6|6764||1q3|1ne|o
+Platános-kúria|mh|||236|6764||1h9|1b6|o

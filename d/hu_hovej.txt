@@ -1,0 +1,13 @@
+@hu_hovej|47.4|16.9|hu|Hövej
+A1|ap||||||17k|vf|mo
+A2|ap||||||17l|vh|mo
+A3|ap||||||17m|vi|mo
+A4|ap||||||17m|vk|mo
+B5|ap||||||17k|vl|mo
+B6|ap||||||17j|vj|mo
+B7|ap||||||17j|vi|mo
+C8|ap|||Sellő út 7|9361||17e|w7|mo
+F10|ap|||Sellő út 8|9361||17g|w6|mo
+F11|ap|||Sellő út 9|9361||17h|w5|mo
+Mobil 01|ap|||Sellő út 11|9361||17l|w2|mo
+Mobil 02|ap|||Sellő út 12|9361||17m|w1|mo

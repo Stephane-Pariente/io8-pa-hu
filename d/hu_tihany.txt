@@ -1,0 +1,22 @@
+@hu_tihany|46.7|17.7|hu|Tihany
+Hello Balcsi Apartmanház|h||22|Kenderföld út 37|8237||1j1|1hy|o
+Szent Kristóf Vendégház|mh||10||||1na|1gm|o
+Adler étterem és panzió|h||||||1jm|1h6|o
+Aquilo Hotel Panoráma|h|3||Lepke sor 9-11|8237||1qe|19x|o
+BMW üdülőtelep|mo|||Kiskopaszhegy utca 15|8237||1is|1gp|o
+Barackvirág Apartmanház|mh|||Kossuth Lajos utca 5|8237||1nz|1eb|o
+CT Hostel|ah|||Kenderföld út 4|8237||1iu|1ii|o
+Club Tihany|h|||Rév utca 3|8237||1gl|1ft|o
+Echo Residence|h|4|||||1k1|1ic|o
+Gizella Apartman|mo|||Major utca 56|8237||1m0|1gg|o
+Hajóállomás Appartman|h||||||1o6|1hd|o
+Hotel Tihany Átrium|h|4||Kenderföld út 19|8237||1j6|1im|o
+Kántás Vendégház és Étterem|mh||||||1ng|1fp|o
+Oleánder Vendégház|mh|||Kossuth Lajos utca 21|8237||1nn|1fu|o
+Oliverlux Aparthotel|h||||||1nv|1hd|o
+Pilger vendégház|mh||||||1n4|1em|o
+Sylvia Üdülőház|mh|||Halász utca 50|8237||1i4|1gy|o
+The Herbalist|h||||||1nf|1fd|o
+Tihany Gyöngye Villa|mh|||Kenderföld út 13|8237||1je|1il|o
+Tihany vendégház|mh|||Kiserdőtelepi út 12|8237||1nh|1e3|o
+Yacht Club Tihany|mo|||Rév utca 12|8237||1gl|1f3|o

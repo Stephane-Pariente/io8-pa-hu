@@ -1,0 +1,7 @@
+@hu_nagyvazsony|46.8|17.5|hu|Nagyvázsony
+Bruderhaus|mh||||||1bh|1pi|o
+Kinizsi Turistaszálló|ah||||||1f8|1ij|o
+Malomkő Panzió és Étterem|mh||||||1eq|1iv|o
+Ménes Hotel|h|||Kossuth Lajos utca 10|8291||1gi|1iy|o
+Vázsonyvölgy Vendégház|mh|||Sörház utca 2|8291||1f0|1jf|o
+Zarándokszállás|ah||||||1ei|1im|o

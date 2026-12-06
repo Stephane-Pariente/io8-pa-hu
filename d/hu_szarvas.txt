@@ -1,0 +1,14 @@
+@hu_szarvas|46.7|20.4|hu|Szarvas
+Arany Ménes Panzió|mh||||||1a9|zt|o
+Aranyszarvas|h||||||1bh|zs|o
+Frankó Tanya Vendégház|mh|||72/2|5540||11j|107|o
+Judi Vendégház|mh||||||16t|10p|o
+Kétmadárka Vendégház|mh||||||113|zi|o
+Liget Wellness és Konferencia Hotel|h||||||18e|122|o
+Lipták Vendégház|mh||||||116|zo|o
+Lux panzió|mh|||Szabadság út 35|5540||18o|16q|o
+Mokka Panzió|h||||||19f|146|o
+Nemes vendégház|mh||||||11n|1gs|o
+Várkert Vendégház|mh|||Üdülő sétány 1|5540||1a5|12x|o
+Árpád Hotel|h||||||195|15e|o
+Szolid Bohém|ap|||Szent István utca 8|5540||1at|132|mo

@@ -1,0 +1,13 @@
+@hu_diosjeno|47.8|18.9|hu|Diósjenő
+Play Wellness Panzió|h||10|Petőfi Sándor út 59|2643||157|105|o
+Békástó Panzió Étterem és Kemping|mh|||Táncsics Mihály utca 24|2643||140|15f|o
+Börzsöny Gyöngye|mh||||||14t|10j|o
+Börzsönyalja Vendégház|h||||||13z|z2|o
+Diós Vendégház|mh|||Petőfi Sándor út 24|2643||14l|10t|o
+Diósjenő turistaház|ah|||Szabadság út 112|2643||14a|11y|o
+Kámor Fogadó|mh||||||12w|114|o
+Wenckheim-vendégház|mh||||||1he|xf|o
+Éva vendégház|mh|||Jog utca 25|2643||11r|13j|o
+Appartement touristique (nom non renseigné)|ap||||||15d|z3|mo
+Cseresznye ház|ap||||||15e|z0|mo
+Magdi Vendégház|ap||||||13i|zd|mo

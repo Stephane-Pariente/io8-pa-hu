@@ -1,0 +1,23 @@
+@hu_martely|46.3|20.1|hu|Mártély
+1. Fecskefészek|mo||||||ux|1on|o
+2. Harkálylak|mo||||||ux|1op|o
+3. Veréblak|mo||||||uw|1on|o
+4. Bagolyvár|mo||||||uv|1on|o
+5. Galambdúc|mo||||||uv|1op|o
+Cseresnyés Kollégium|ah||||||vj|1ou|o
+Erdei iskola|ah||||6636||1bi|11n|o
+Hotel Fáma|h||||||wr|1s3|o
+Hotel Ginkgo Sas|h|4|||||vv|1nx|o
+Hotel Kenguru|h||||||ye|1oo|o
+Hullámtér vendégház|mh||||||1at|ze|o
+Ifjúsági Szálló|ah||||||1ab|xt|o
+Kérész Panzió|mh|||Községház utca 1|6636||19v|143|o
+Mártély Gyöngye Vízparti Üdülő|mh||||||1ab|y6|o
+Mátyás Vendégház|mh||||||19v|13g|o
+Panoráma Vendégház|mh||||||1ak|z5|o
+Pelikán Hotel|h||||||v9|1oo|o
+Pihenőház|mh||||||1ah|z4|o
+Sárai vendégház|mh||||||1v4|1tk|o
+Égető Panzió|h||||||x8|1qk|o
+Hôtel (nom non renseigné)|h||||||vq|1n8|mo
+Tiszavirág Apartman|ap||||||1aa|z1|mo

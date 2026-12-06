@@ -1,0 +1,6 @@
+@hu_hajduboszormeny|47.5|21.3|hu|Hajdúböszörmény
+Mamre szálló|h||13|Káplár Miklós utca 2|4220||1by|1k7|o
+Veress Vendégház|mh||5|Poór Antal utca 1/b|4220||1f8|1iv|o
+Kati Apartman|mh||4|Számadó utca 20|4220||1fi|1hx|o
+Levendula Vendégház|mh||4|Nánási utca 57|4220||1e5|1kk|o
+Tünde Apartman|mh||4|Lucernás utca 93|4220||1fm|1i2|o

@@ -1,0 +1,16 @@
+@hu_vac|47.6|18.9|hu|Vác
+Camelot Club Hotel|h|3|||2600||1nu|1bh|o
+Csillag Panzió|mh|||Balassagyarmati út 8|2600||1ha|1ny|o
+Fenyveshegyi Házikó|mh||||||1ph|1ai|o
+Göncöl House Tourist Lodge|ah|||Ilona utca 3|2600||1ba|1sk|o
+Kútvölgy Vendégház|mh|||Kútvölgy dűlő 10|2600||1p2|1uv|o
+Lipicai Panzió|mh||||||1cq|1kq|o
+Lujza & Koriander|mh|||Ady Endre sétány 5|2600||1d5|1qt|o
+Napsugár Panzió|mh|||Pap Béla utca 15|2600||1h1|1o2|o
+Tabán Panzió|mh||||||1dy|1qe|o
+Vadászház Panzió|mh|||Kosdi út 79|2600||1gw|1wp|o
+Vácz Hotel|h|||Honvéd utca 14|2600||1dm|1tx|o
+Zeke Panzió|mh|||Zeke utca 5|2600||1he|1qd|o
+Althann Vendégház|ap|||Budapesti főút 5|2600||1ce|1s1|mo
+Appartement for Tourists|ap||||||1d5|1qu|mo
+Migazzi Vendégház|ap|||Galamb köz 5|2600||1c5|1rq|mo

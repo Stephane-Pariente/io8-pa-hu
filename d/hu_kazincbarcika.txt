@@ -1,0 +1,5 @@
+@hu_kazincbarcika|48.1|20.5|hu|Kazincbarcika
+Hotel Borsod Chem|h|3|||||15j|14i|o
+Hotel Borsodchem|h||||||15m|14j|o
+Julianna Vendégház|mh||||||1ph|v5|o
+Lukács Hotel|h|||Mátyás király út 50|3700||159|yy|o

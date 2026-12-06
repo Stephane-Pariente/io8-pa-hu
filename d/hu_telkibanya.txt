@@ -1,0 +1,20 @@
+@hu_telkibanya|48.3|21.1|hu|Telkibánya
+Smaragd Vendégház|mh||4|Nagy út 45|3896||1fz|201|o
+Zempléni Pitvaros Pihenő, étterem, vendégház|mh||3|Rákóczi utca 11|3896||1er|1zm|o
+Aranyalmás Felhőnéző Vendégház|mh|||Hegyi út 4/C|3896||1ez|1zp|o
+Aranybánya Hotel-Telkibánya|h|||Dózsa György utca 1|3896||1fc|1yl|o
+Aranybánya Panzió|mh|||Dózsa György utca 2|3896||1fg|1yj|o
+Aranygombos Fogadó|h|||Múzeum út 3|3896||1es|200|o
+Aranyhegyi vendégház|mh|||Hegyi út 39|3896||1ft|21z|o
+Csecse-Becse Vendégház Telkibánya|mh|||Petőfi utca 91|3896||1hd|1wd|o
+Ezüstfenyő Hotel|h|||Szabadság utca 11|3896||1fh|1xl|o
+Gyermek- és Ifjúsági Tábor|mh|||Fürdő utca 17|3896||1h5|1ye|o
+Gyöngy-Virág vendégház|mh||||||1d3|1ed|o
+Katica vendégház|mh|||Hegyi út 23|3896||1fe|209|o
+Margó néni vendégháza|mh|||Kossuth út 34|3896||1de|20l|o
+Nagymama vendégháza|mh|||Rákóczi utca 6|3896||1fe|1yr|o
+Trófeás vendégház|mh|||Hegyi út 4|3896||1f7|1zn|o
+Veréb vendégház|mh|||Múzeum út 10|3896||1fe|215|o
+Ósva-völgye vendégház|mh|||Kossuth út 30|3896||1dj|20f|o
+Gúnya-kúti vadászház|ch||||||1dh|299|mo
+Marianna apartman|ap|||Hegyi út 51|3896||1ff|22c|mo

@@ -1,0 +1,35 @@
+@hu_tata|47.4|18.2|hu|Tata
+Kristály Imperial Hotel|h|4|68|Ady Endre utca 22|2890||1xf|z9|o
+Hotel Gottwald|h|4|45|Fekete út 1|2890||1r2|10r|o
+Arnold Panzió|mh||||||1vm|wt|o
+Casablanca Panzió|h|3||Tópart sétány 3|2890||1vu|11i|o
+Czérna vendégház|mo||||||1w9|wz|o
+Hotel Arnold|h|||Erzsébet királyné tér 8|2890||1xn|zt|o
+Hotel Melitta Villa|h|||Nagyréti út 13/3|2835||21i|1df|o
+K4 Vendégház|mh|||Kocsi utca 4|2890||1va|vm|o
+Kalóz Fregatt Hotel|h||||||1yf|yl|o
+Kiss|h||||||20c|yp|o
+Malom és Kacsa|h|||Tópart utca 19|2890||1wx|za|o
+Malom és Kacsa boutique hotel|h||||||1wy|z6|o
+Mónika Panzió|mh||||||1vo|11t|o
+Old Lake Golf Hotel & Club|h|4|||||1oc|14q|o
+Platán Várárok Vendégház|mh||||||1wv|wv|o
+Sirály Panzió|h|||Tópart sétány 7|2890||1vp|11q|o
+Sylvia Panzió|mo||||||1o0|13f|o
+Szallo|ah|||Munkácsy Mihály utca 13|2890||1zq|11p|o
+Tata Panzió|h|||Dobozi Mihály utca 2|2890||1w7|113|o
+The Corner House panzió|mh|||Tulipán utca 1|2890||1tv|140|o
+Vitéz Dinnyés Zsigmond Református Konferenciatelep|ah||||||1bv|tw|o
+Váralja vendégház|mh||||||1xf|xf|o
+Várkanyar apartmanok|mh|||Hajdú utca 32|2890||1ww|wf|o
+Zarándokház|mh||||||20w|1kc|o
+Zöld Kocsi Vendégház|mh|||Erzsébet utca 2|2890||1pv|11u|o
+Apartman-Tata|ap|||Deák Ferenc utca 2|2890||1vu|12u|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1u0|13r|mo
+Fábián Apartman|ap|||Szarvas utca 16|2890||1q8|128|mo
+Hôtel (nom non renseigné)|h||||||1tx|13u|mo
+Kossuth apartman|ap|||Komáromi utca 1|2890||1vn|v7|mo
+Lakeside Apartment in Tata|ap|||Vágó utca|||1wp|zf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1tz|13j|mo
+Orchidea Apartman Tata|ap|||Vértesszőlősi út 45|2890||1vb|13a|mo
+Zöld Kocsi Apartman|ap||||||1pu|11u|mo

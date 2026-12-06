@@ -1,0 +1,20 @@
+@hu_hegyko|47.5|16.6|hu|Hegykő
+Tornácos Hotel|h||23|Kossuth Lajos utca 74|9437||xn|1fj|o
+Tornácos Lifestyle Hotel|h||11|Kossuth Lajos utca 97|9437||xr|1g3|o
+Filoméne vendégház|mh|||Fertő utca|9437||ya|1i4|o
+Hotel HegiQ|h|||Fürdő utca 9|9437||x4|1fh|o
+Marben|mh|||Alsószer utca 1|9437||xi|1gp|o
+Margaréta vendégház|mh||||||xd|1fj|o
+Party panzió|mh|||Kossuth Lajos utca|9437||xp|1fo|o
+Szalay Vendégház|mh|||Kossuth Lajos utca 3|9437||xr|1jd|o
+Szanyi vendégház|mh|||Patak utca 1|9437||xk|1gl|o
+Sá-Ra Termál Apartmán|h|||Fürdő utca 5|9437||x8|1f7|o
+Appartement touristique (nom non renseigné)|ap|||Kisérek utca 16|9437||wj|1h9|mo
+Jádekő apartman|ap||||||ws|1fr|mo
+János bácsi háza|ap|||Iskola utca 3|9437||x7|1i8|mo
+Kertész apartman|ap|||Kossuth Lajos utca 15/A|9437||xx|1j1|mo
+Natura Vita apartments|ap|||Pakusás utca|9437||wu|1fv|mo
+Orhidea apartman|ap||||||wv|1fq|mo
+Regina apartman|ap|||Patak utca 12|9437||wr|1hi|mo
+Relax apartman|ap|||Pakusás utca|9437||wx|1fx|mo
+Székely-lak apartman|ap|||Alsószer utca 6|9437||x8|1g9|mo

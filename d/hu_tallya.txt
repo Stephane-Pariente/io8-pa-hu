@@ -1,0 +1,3 @@
+@hu_tallya|48.1|21.1|hu|Tállya
+Trifecta Udvarház|h|3|11|Rákóczi út 25-27|3907||11i|10z|o
+Homoky Vendégház|mh||||||11r|zz|o

@@ -1,0 +1,5 @@
+@hu_garabonc|46.4|16.8|hu|Garabonc
+Hotel Villa Natura|h|3||Csobogó köz|8747||1d3|2hc|o
+Hét vezér turistaszálló|ah||||||1jl|1gn|o
+Postás kulcsosház|ah||||||1i7|1ye|o
+Termálvölgy vendégház|mh||||||1iv|1gl|o

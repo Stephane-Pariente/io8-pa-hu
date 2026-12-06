@@ -1,0 +1,5 @@
+@hu_hejce|48.3|21.1|hu|Hejce
+Emese Vendégház|mh|||Kossuth utca 17|3892||yn|1eu|o
+Kormos-vendégház|mh|||Fő út 128|3892||z5|1fx|o
+Marpa Ház|mh|||Eszterházy Károly utca 2|3892||xs|1d8|o
+Tornyos és Vendégház|mh|||Fő út 46|3892||yn|1e4|o

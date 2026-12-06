@@ -1,0 +1,18 @@
+@hu_tokaj|47.9|21.2|hu|Tokaj
+Torkolat Panzió|mh||7||||1s0|1lm|o
+Paulay Borház és Vendégház|mh||4|Hajdú köz 11|3910||1qb|1m7|o
+Angéla Vendegháza|mh||3|Zakó köz 3|3910||1qt|1m6|o
+Bodrogpart Vendégház|mh||2|4|3910||1rp|1mp|o
+Bogoly Apartman|mh|||Bethlen Gábor utca 20/A|3910||1rc|1lq|o
+Huli & Bodrog Panzió|mo||||||1pu|1mq|o
+Mercure Hotel|h|||Rákóczi utca 5|3910||1pt|1mz|o
+Millennium|h||||||1p7|1mz|o
+Minaro Hotel Tokaj MGallery|h|5||Csurgó völgyi út|3910||1tc|1g6|o
+Neva Vendégház|mh||||||wz|1ay|o
+Tisza panzió|mo|2|||||1ln|1ld|o
+Toldi Fogadó|h|||Hajdú köz 2|3910||1q6|1ml|o
+Vaskó Panzió|mo|||Rákóczi utca 12|3910||1ps|1mt|o
+Vár Hotel|h||||||1o6|1mx|o
+Elizabeth vendégház|ap||3|Serház utca 24|3910||1qr|1m7|mo
+Borálom Apartman Tokaj|ap||1|Bethlen Gábor utca 12/a|3910||1r4|1lr|mo
+Bodrodzug vendégház|ch|||Bodrogkeresztúri út 3|3910||1tq|1k5|mo

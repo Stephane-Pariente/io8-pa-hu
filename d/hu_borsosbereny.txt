@@ -1,0 +1,5 @@
+@hu_borsosbereny|47.8|18.9|hu|Borsosberény
+Börzsöny Wellness Vendégház|mh|||Petőfi Sándor utca 107|2644||1cl|1lt|o
+Börzsöny turistaház|mh||||||1bt|1i3|o
+Horpácsi Európa Pihenő Központ|ah||||||1jy|1rs|o
+Miller's Inn|mh||||||1l9|1g9|o

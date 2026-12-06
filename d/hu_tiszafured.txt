@@ -1,0 +1,29 @@
+@hu_tiszafured|47.4|20.6|hu|Tiszafüred
+Park7 Hotel|h||6|Kastély út 7|5350||1pi|11o|o
+Füzes Panzio|mh||||||1pn|14v|o
+Homok-bérc Vendégház|mh||||5350||1gs|14u|o
+Horgász és Családi Kemping|mo||||||1pr|12y|o
+Hotel Hableány|h||||||1l6|wq|o
+Ifjúsági szálló|ah||||||1pe|176|o
+Jánosi Ház|mh||||||1pn|15k|o
+Morotva Kemping|mh||||||1pr|123|o
+Patkós Motel|mo||||||1h5|1y4|o
+Szabó Imre vendégházai|mh||||||1jx|xb|o
+Szabó Vendégház|mh||||||1pl|14l|o
+Tisza Balneum Thermal Hotel|h|4|||||1rk|14h|o
+Ámor vendégház|mh||||||1oq|168|o
+1-2. apartman|ch|4|2||||1rf|14g|mo
+11-12. apartman|ch|4|2||||1re|14p|mo
+13-14. apartman|ch|4|2||||1rc|14o|mo
+15-16. apartman|ch|4|2||||1rb|14m|mo
+17-18. apartman|ch|4|2||||1ra|14l|mo
+3-4. apartman|ch|4|2||||1rg|14i|mo
+5-6. apartman|ch|4|2||||1rg|14k|mo
+7-8. apartman|ch|4|2||||1rh|14m|mo
+9-10. apartman|ch|4|2||||1rg|14p|mo
+Appartement touristique (nom non renseigné)|ap||||||1q4|13w|mo
+Appartement touristique (nom non renseigné)|ap||||||1qk|15n|mo
+Chalet (nom non renseigné)|ch||||||1sy|16w|mo
+Hôtel (nom non renseigné)|h||||||1qs|15p|mo
+Hôtel (nom non renseigné)|h||||||1ox|13r|mo
+Hôtel (nom non renseigné)|h||||||1pz|17f|mo

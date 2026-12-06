@@ -1,0 +1,19 @@
+@hu_tiszaug|46.6|19.8|hu|Tiszaug
+A mesés Vendégház|mh|||Körtvélyes sor 33|6064||1xw|232|o
+Anna Panzió|mh||||||2mb|2h8|o
+Barack Hotel|h||||||2lu|2he|o
+Botond Vendégház|mh||||||1yz|1z6|o
+Club Hotel Pegasus|h|3||Vörösmarty Mihály út 12|6064||20i|1xe|o
+Kemencés Vendégház|mh||||||1xo|1z8|o
+Kultúrművek|mh||||||22f|1jg|o
+Tiszapart Termál Hotel|h||||||2lp|2hf|o
+Viola Horgász- és Vendégház|mh|||Körtvélyes sor 87|6064||20m|22c|o
+1|ch||||||1mg|1kf|mo
+2|ch||||||1mh|1kh|mo
+3|ch||||||1mh|1kj|mo
+4|ch||||||1mi|1kk|mo
+5|ch||||||1me|1ki|mo
+6|ch||||||1md|1kg|mo
+Gólya Apartman|ap|||Kis Tisza utca 19/B|6064||20e|1xo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qo|1fy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1di|1fk|mo

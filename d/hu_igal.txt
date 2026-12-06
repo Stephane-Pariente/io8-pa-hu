@@ -1,0 +1,37 @@
+@hu_igal|46.4|17.6|hu|Igal
+Hotel Peresa|h|3|19|Rákóczi tér 26|7275||13a|2mk|o
+Diófa Vendégház|mh|||József Attila utca 28/A|7275||11m|2mi|o
+Döröcske vendégház|mh||||||1gq|34q|o
+Franciska portája|mh||||||11x|2mk|o
+Harmónia Vendégház|mh|||Rákóczi tér 22/D|7275||13m|2mz|o
+Haza Piroska|mh||||||1uc|2e1|o
+Hoeve Weltevree|mh||||||1uf|2dw|o
+Kastélyhotel - Somogygeszti|h||||||yw|1cy|o
+Kétpáva Vendégház|mh||||||12g|2mq|o
+Rózsa Vendégház|mh|||Camping utca 41|7275||14l|2o5|o
+Somogy Kertje|mh||||||1gz|2bb|o
+Somogydöröcskei Erdei Iskola|mh||||||1gs|34a|o
+Termál Panzió|mh||||||13d|2mj|o
+ABCD Apartmanház|ap|||Mátyás király utca 49|7275||134|2mg|mo
+Appartement touristique (nom non renseigné)|ap||||||151|2mn|mo
+Appartement touristique (nom non renseigné)|ap||||||13l|2n2|mo
+Appartement touristique (nom non renseigné)|ap||||||12e|2mi|mo
+B&B Apartman|ap|||Rákóczi tér 19|7275||13m|2mw|mo
+Fenyvesi Villa|ap|||Mátyás király utca 42/A|7275||131|2mv|mo
+Gellért Apartman|ap|||Mátyás király utca 32|7275||130|2mo|mo
+Gyugyi Istvánné magánszállás|ap|||Budavár utca 7/A|7275||13p|2lx|mo
+Gyöngy Apartman|ap|||Nyár utca 21-23|7275||13z|2n6|mo
+Holidays Hongarije|ap|||Mátyás király utca 61|7275||137|2md|mo
+Huisje Nooitgedacht|ch||||||1v0|2d7|mo
+Huisje Weltevree|ch||||||1uh|2dt|mo
+Igali Varázs Apartman|ap|||Rákóczi tér 22|7275||13o|2n2|mo
+Laci Ház|ap|||Rákóczi tér 29|7275||13d|2mu|mo
+Maison d'hôtes (nom non renseigné)|mh||||||16l|1cz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||180|1c5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18b|1bo|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17x|1a9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17g|1b0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17m|1bu|mo
+Tailor Apartman|ap|||Rákóczi tér 19/A|7275||13l|2mw|mo
+Termálfürdő Apartman|ap|||Rákóczi tér 22|7275||13n|2n2|mo
+Ágnes Apartman|ap|||Rákóczi tér 22/C|7275||13n|2my|mo

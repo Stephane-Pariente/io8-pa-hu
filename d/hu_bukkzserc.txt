@@ -1,0 +1,7 @@
+@hu_bukkzserc|47.8|20.3|hu|Bükkzsérc
+Piarista Kulcsosház Bükkzsérc|mh||7|Petőfi út 27|3414||17v|1l5|o
+Ilonka Vendégház|mh||3|Rákóczi út 62|3414||19c|1iy|o
+Bükki tulipános ház|mh||||||18e|1jv|o
+Fekete Kos fogadó|mh||||||182|1k3|o
+Tóth vendégház (30-3950032)|mh||||||19z|1jc|o
+Lakókocsi|ch||||||1es|1u4|mo

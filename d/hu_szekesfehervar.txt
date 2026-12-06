@@ -1,0 +1,27 @@
+@hu_szekesfehervar|47.0|18.2|hu|Székesfehérvár
+Castrum Hotel|h||95|Ady Endre utca 19-21|8000||1hv|1kx|o
+Vadászkürt Hotel|h|2|27|Móricz Zsigmond utca 1|8000||1j4|1oc|o
+Budai Panzió|mh||17|Budai út 286|8000||1ic|1z9|o
+Best Western Plus Lakeside Hotel|h|||Ligetsor 50/A|8000||1j2|1jo|o
+Central Lodge Székesfehérvár|mo||||||1gq|1mh|o
+Csi-Pet Lak|mh||||||1mm|1zn|o
+Csikó Panzió|h||||||1ko|1ne|o
+Diófa Vendéglő|h|||Kadocsa utca 32/A|8000||1jv|1t8|o
+Dominó Panzió|mo|||Fiskális út 111|8000||1lk|1w3|o
+Flamingó Panzió|h|||Puskin utca 13|8000||1k8|1sq|o
+Hotel Platán|h|||Gyümölcs utca 26,28,30|8000||1fw|1p1|o
+Hotel Szent Gellért|h|||Mátyás király körút 1|8000||1gv|1lr|o
+Jancsár Hotel|h|||Balatoni út 19-43|8000||1es|1ld|o
+Korona Vendégház|mh||||||1g5|1ou|o
+Kékszakáll Panzió|mo||||||1af|1qg|o
+Mercure Hotel Székesfehérvár Magyar Király|h|4|||||1i9|1lz|o
+Panama|h||||||1g0|1yd|o
+Prézli Étterem Panzió|h|||Nagyszombati utca 66|8000||1nk|21w|o
+Ruttkai Vendégház|mh||||||1lr|23m|o
+Ráchegy Hotel|h|||Köfém lakótelep|8000||1hn|21k|o
+Seregélyesi Úti Munkásszálló|h||||||1gc|1y1|o
+Sport Hotel|h||||||1jv|19y|o
+St. Hubertus Panzió - söröző|mh||||||1n5|16v|o
+Szárcsa Hotel és Étterem|h|||Szárcsa utca 1|8000||1cp|1on|o
+Öreghegyi Selfness Vendégház|mh|||Kassai utca 101/A,101/B|8000||1n6|20t|o
+Old Town Apartment|ap|||Lakatos utca 6-8|8000||1hg|1m8|mo

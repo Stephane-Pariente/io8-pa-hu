@@ -1,0 +1,4 @@
+@hu_szedres|46.3|18.5|hu|Szedres
+Thermal Hotel Tengelic|h||44||||1yr|1r4|o
+Görög vendégház|mh||3|Ady Endre utca 14|7056||1cw|1g5|o
+Lovas Udvarház|h||||||1df|1hk|o

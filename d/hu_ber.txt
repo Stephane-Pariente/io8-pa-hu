@@ -1,0 +1,4 @@
+@hu_ber|47.7|19.4|hu|Bér
+Andezit "hotel" turista szállás|h||||3045||1dr|s3|o
+Maison d'hôtes (nom non renseigné)|mh||||||1dp|si|mo
+Malom-udvar apartman|ap||||||1ad|sd|mo

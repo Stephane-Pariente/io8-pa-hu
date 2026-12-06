@@ -1,0 +1,4 @@
+@hu_matraderecske|47.8|19.9|hu|Mátraderecske
+Két Vándor Fogadó|h|||Kossuth Lajos út 70|3246||16n|1bk|o
+Marika Vendégház|mh|||Széchenyi István utca 19|3246||165|1en|o
+Kékesi apartman|ap|||Kékesi utca 3|3246||13n|1dk|mo

@@ -1,0 +1,12 @@
+@hu_kalocsa|46.3|18.8|hu|Kalocsa
+Club Haus 502 Hotel|mh|3|7|Szent István király út 64|6300||1qe|1e9|o
+A Két gólya fogadó|h|||Móra Ferenc utca 12|6300||1qf|188|o
+Alexandra apartman|mh|||Széchenyi utca 12|6300||1r0|1fk|o
+Hotel Korona|h||||||1rn|1c0|o
+Hotel Pirosarany|h||||||1qx|1dc|o
+Pilvax Hotel Kalocsa|h||||||1rb|1cn|o
+Zarándokszállás|mh||||||1f2|23x|o
+Zarándokszállás|mh||||||1se|1c1|o
+Zarándokszállás|mh||||||1sg|1e2|o
+Zarándokszállás|mh||||||26m|1ro|o
+Zarándokszállás|mh||||||27r|1rr|o

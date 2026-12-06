@@ -1,0 +1,5 @@
+@hu_turkeve|46.9|20.6|hu|Túrkeve
+Kamilla Vendégház|ah||7|Kuthen király utca 2|5420||1jl|15d|o
+GT Mama Vendégháza|mh||||||1k7|11n|o
+Túrkeve Termál Apartman|mh||||||1ih|160|o
+Thermália Apartman|ap||||||1im|164|mo

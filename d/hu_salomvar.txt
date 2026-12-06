@@ -1,0 +1,3 @@
+@hu_salomvar|46.7|16.5|hu|Salomvár
+Göcseji Turista Ház Salomvár|ah||2|Dózsa György utca 4|8995||15q|18l|o
+Salomvári Vendégház|mh||2|Dózsa György utca 76|8995||15f|15i|o

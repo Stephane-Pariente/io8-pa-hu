@@ -1,0 +1,14 @@
+@hu_orvenyes|46.8|17.6|hu|Örvényes
+Szent Benedek zarándokszállás|ah||8||||109|1s1|o
+Appartement touristique (nom non renseigné)|ap|||Malom utca 15|8242||vw|1oa|mo
+Családi ház – kiadó szobák|ap|||Fenyves utca 9|8242||wc|1nq|mo
+Diófa Vendégház|ap|||Orgona utca 4|8242||v1|1op|mo
+József Ház|ap|||Szent Imre utca 36|8242||vq|1o4|mo
+Klára Apartman|ap|||Szent Imre utca 11|8242||w2|1nt|mo
+Luxury Reed House|ap||||||xv|1gd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||vx|1oa|mo
+Marika Vendégház|ap|||Fenyves utca 11|8242||we|1no|mo
+Papp-Lak|ap|||Új utca 15|8242||vh|1n9|mo
+Philip-Cindy Haus|ap|||Fenyves utca 8|8242||wb|1nr|mo
+Steixner Ház|ap|||Új utca 3|8242||v8|1ns|mo
+Tulipán vendégház|ap|||Malom utca 2|8242||w8|1oi|mo

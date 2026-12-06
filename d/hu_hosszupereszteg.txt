@@ -1,0 +1,4 @@
+@hu_hosszupereszteg|46.9|16.9|hu|Hosszúpereszteg
+Patyi Étterem és Hotel|h||||||1i4|16f|o
+Szajki-tavak Apartmanok|ch||5|Halastó utca 10|9676||184|tx|mo
+Hôtel (nom non renseigné)|h||||||1i0|16d|mo

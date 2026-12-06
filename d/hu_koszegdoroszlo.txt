@@ -1,0 +1,4 @@
+@hu_koszegdoroszlo|47.2|16.4|hu|Kőszegdoroszló
+Akácos Vendégház I - Mami háza|ap||||||1b3|yd|mo
+Akácos Vendégház II - Sárga ház|ap|||Pogányok alsósor 12|9725||1b1|yj|mo
+Akácos Vendégház III - Tulipános apartman, Mini Lak|ap||||||1b0|yh|mo

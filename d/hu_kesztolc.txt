@@ -1,0 +1,4 @@
+@hu_kesztolc|47.6|18.6|hu|Kesztölc
+Kesztölci Erdészház|ah||2|Iskola utca 67|2517||vg|1hu|o
+Kostel Vendégház|mh|||Klastrom utca 2|2517||vl|1ld|o
+Vitek vendégház|mh|||Pincesor 243|2517||vr|1ld|o

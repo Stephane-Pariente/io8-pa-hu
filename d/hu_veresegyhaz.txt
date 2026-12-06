@@ -1,0 +1,4 @@
+@hu_veresegyhaz|47.5|19.1|hu|Veresegyház
+Gesztenyés panzió|mo||||||137|1o1|o
+Libra Hotel|h|3||Csokonai utca 2-4|2112||16p|1gm|o
+Nimród Vendégház|mh||||||19g|1dh|o

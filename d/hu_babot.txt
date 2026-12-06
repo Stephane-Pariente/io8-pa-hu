@@ -1,0 +1,5 @@
+@hu_babot|47.3|16.9|hu|Babót
+Mihályi Kastélyhotel|h||||||1nm|1i7|o
+Remete turistaszálló|ah||||||2co|2ox|o
+Vendégház|mh||||||16j|1oo|o
+Chalet (nom non renseigné)|ch|||Szálas sor 15|9351||22a|1fh|mo

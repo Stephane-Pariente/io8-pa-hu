@@ -1,0 +1,4 @@
+@hu_torony|47.1|16.4|hu|Torony
+Charlie Hotel|h|||Réffy László utca 2|9791||12t|11j|o
+Club Torony Hotel|h|||Felsőőr utca 10|9791||12j|xl|o
+Maison d'hôtes (nom non renseigné)|mh||||||113|w7|mo

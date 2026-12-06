@@ -1,0 +1,16 @@
+@hu_balatonboglar|46.6|17.5|hu|Balatonboglár
+BBB Apartman Balatonboglár|mh|||Balaton utca 2|8630||1do|15l|o
+Beach Hostel|ah||||||1e9|16p|o
+Boglárka Apartman|mh||||||1an|yy|o
+Erzsébet Vendéglő|mh|||Erzsébet utca 23|8630||1cz|16i|o
+Kentaur üdülőfalu|h||||||181|192|o
+Simply Szálló Balatonboglár|h|||Csalogány utca 22|8630||1b0|zv|o
+Szieszta Apartmanház|mo|||Dózsa György utca 108|8630||1bt|11s|o
+Kurucz vendégház|ch||6|Kikötő sétány 2|8630||1dj|154|mo
+Appartement touristique (nom non renseigné)|ap||||||1ei|16w|mo
+Appartement touristique (nom non renseigné)|ap||||||1cj|17b|mo
+Atlantika apartman|ap||||||1dr|19z|mo
+Bestapartman|ap|||Erzsébet utca 42|8630||1cp|15n|mo
+Mazurek üdülő|ap|||Tulipán utca 25|8630||1dc|1ap|mo
+Szegfű ház|ap||||||1ds|1aa|mo
+Szurok Apartman|ap||||||1cu|1a0|mo

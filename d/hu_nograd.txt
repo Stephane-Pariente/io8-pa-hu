@@ -1,0 +1,7 @@
+@hu_nograd|47.7|18.9|hu|Nógrád
+Berkenye vendégház|mh||||||1fo|1c8|o
+Fenyvespark Szálló és Rendezvényközpont|h||||||1j3|xn|o
+Szent Anna panzió és étterem|mh||||||1ga|1bv|o
+Tulipán vendégház|mh|||Kossuth utca 36|2642||1jb|13y|o
+Berkenye Ház|ch||||||1h6|1cb|mo
+Jó Pásztor Apartmanház|ap|||Hunyadi utca 24|2642||1lc|15o|mo

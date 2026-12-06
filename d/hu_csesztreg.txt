@@ -1,0 +1,3 @@
+@hu_csesztreg|46.6|16.4|hu|Csesztreg
+Kerka Vendégház|mh||2|Fő út 12|8973||10t|vb|o
+Maison d'hôtes (nom non renseigné)|mh||||||xd|wc|mo

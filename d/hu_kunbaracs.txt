@@ -1,0 +1,5 @@
+@hu_kunbaracs|46.8|19.2|hu|Kunbaracs
+Baracs Puszta Ifjúsági Szálló|ah||20|Kákás tanya 274|6043||1f3|1sw|o
+Hunor Lovastanya Vendégház|mh|||Kákás tanya 258|6043||1c6|1ug|o
+Mária öröme lelkigyakorlatos ház|mh|||Kákás tanya 287|6043||1gz|1ti|o
+Vörös-kastély|h|||Csarada dűlő 1|6043||1hw|1gw|o

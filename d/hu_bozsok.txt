@@ -1,0 +1,7 @@
+@hu_bozsok|47.2|16.3|hu|Bozsok
+Bozsoki Pihenő|mh|||Rákóczi utca 43|9727||yk|1h0|o
+Malomporta|h|||Rákóczi utca 2|9727||zs|1h7|o
+Nagy vendégház|mh|||Rákóczi utca 105|9727||xh|1fx|o
+Napsugár Vendégház|mh|||Rákóczi utca 119|9727||xy|1ga|o
+Patakparti Apartman|mh||||||w9|1fc|o
+Rákóczi vendégház|mh||||||yh|1gy|o

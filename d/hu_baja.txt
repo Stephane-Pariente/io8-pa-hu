@@ -1,0 +1,19 @@
+@hu_baja|46.0|18.8|hu|Baja
+Malom Panzió|h||8|Szegedi út|6500||1fe|189|o
+Sugó Panzió|h||8|Bajcsy-Zsilinszky Endre utca 52|6500||1fh|10m|o
+Bárka pihenőház|mh||||||1ip|x1|o
+Ciszterci Ház|h||||||1e1|16a|o
+Fekete Gólya Pihenőház|mo|||Harmat utca 23|6500||1ie|xh|o
+Főtér Panzió|mh||||||1di|15u|o
+Harmat pihenőház|mh|||Harmat utca|6500||1i6|xm|o
+Hotel Elizabeth|h|||Bokodi út 17-21|6500||1b3|1a6|o
+Kaiser|h||||||1eh|177|o
+Kisviza Vendégház|mh|||Március 15. sétány 20|6500||1dg|139|o
+Mathiász Vendégház|mh||||||19l|19k|o
+Napsugár Szálló|ah||||||1dg|14f|o
+Sobri Halászcsárda|mh||||||1dg|13o|o
+Tölgyfa Kuckó|mh||||||1jx|18c|o
+Vadvirág vendégház|mh|||Vadvirág utca 68|6500||1ip|x5|o
+Vizafogó Panzió|mh|||Március 15. sétány 27|6500||1di|132|o
+Kálvária apartman|ap|||Kálvária utca 1/a|6500||1bp|18w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dg|13l|mo

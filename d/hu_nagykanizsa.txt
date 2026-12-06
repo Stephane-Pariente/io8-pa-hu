@@ -1,0 +1,21 @@
+@hu_nagykanizsa|46.2|16.8|hu|Nagykanizsa
+Hotel Centrál *** - Nagykanizsa|h|3|50|Erzsébet tér 23|8800||1yy|1go|o
+Hotel Vineyard Inn|h|3|12|Szőlősgazda út 1|8800||1uz|1so|o
+Nyírfás Motel|mo||6||||1zg|14b|o
+Cserfa Panzió|mh|||Cserfa utca 5|8800||1ut|1a6|o
+Herkules Panzió|mh|||Herkules utca 90|8808||285|1gp|o
+Hugi panzió|h|||Király utca 7|8800||1yl|1eq|o
+II. Förhénc vendégház|mh||||||2gw|1lf|o
+III. Förhénc vendégház|mh||||||2gl|1ld|o
+Krisztina Panzió|mo|||Szekeres József utca 64|8800||1xw|1m1|o
+König Hotel|h|4|||||228|1gy|o
+Marika Panzió|mo|||Sugár út 45|8800||210|1hj|o
+Mini Hotel|mh|||Felsőerdő utca 83|8808||289|1gw|o
+Oázis Hotel|h|3||Magyar utca 19|8800||200|1g1|o
+Sportszálló|mh||||||1x6|1md|o
+Touring Hotel|h|2|||8800||1zj|1jz|o
+Borbély Vendégház|ap||||||1xr|195|mo
+City Center Apartman|ap|||Ady Endre utca 14/D|8800||1yb|1gc|mo
+Hôtel (nom non renseigné)|h||||||267|20r|mo
+Szaplányosi Erdei Lak|ch||||||1cr|1af|mo
+Zsigárdi Erdei és Vadászlak|ap||||||2c7|12b|mo

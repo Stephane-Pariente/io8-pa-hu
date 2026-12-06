@@ -1,0 +1,4 @@
+@hu_kophaza|47.5|16.5|hu|Kópháza
+Levanda|mh|||Fő utca 60|9495||12a|13o|o
+Mátyás vendégház|mh|||Soproni utca 2/B|9495||13c|13s|o
+Motel (nom non renseigné)|mo||||||zx|zf|mo

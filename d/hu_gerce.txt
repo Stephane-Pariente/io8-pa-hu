@@ -1,0 +1,5 @@
+@hu_gerce|47.0|16.8|hu|Gérce
+Bianka Apartman|mh|||Kossuth Lajos utca 12|9672||1p2|1kv|o
+Hegylánc Fogadó|mo||||||1ik|15f|o
+Kismackó turistaszoba|mh|||Kossuth Lajos utca 91|9672||1ny|1o1|o
+Napsugár Üdülő|ch||||||18p|2b1|mo

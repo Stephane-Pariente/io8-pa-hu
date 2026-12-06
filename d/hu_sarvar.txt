@@ -1,0 +1,44 @@
+@hu_sarvar|47.1|16.7|hu|Sárvár
+Spirit Hotel Thermal Spa*****superior - Sárvár|h|5|273|Vadkert körút 5|9600||145|1vb|o
+Platán Hotel Sárvár|h|3|14|Hunyadi János utca 23|9600||17b|1s7|o
+Szieszta Panzió|mh||14|Rákóczi Ferenc út 57/a|9600||15b|1x9|o
+Adél Apartman|mh|||Orsolya utca 22|9600||15x|1q3|o
+Ensana Health Spa Resort Sárvár|h|||Rákóczi Ferenc út 1|9600||169|1uu|o
+Erdei Vendégház|mh||||||175|x4|o
+Galéria panzió|mo|||Rákóczi Ferenc út 5|9600||162|1v0|o
+Harmónia Termál Hotel Sárvár|h|||Rákóczi Ferenc út 46/A|9600||155|1x4|o
+Hold Apartmanok|mh|||Hold utca 8-10/a|9600||15k|1sz|o
+Hotel Arboretum|h|3||Medgyessy Ferenc utca 20|9600||16u|1w0|o
+Hotel Bassiana|h|||Várkerület 29/2|9600||16b|1uk|o
+Hotel Wolf|h|||Alkotmány utca 4|9600||15q|1v8|o
+Korona Panzió|mh||||||156|1xn|o
+Maróthy-kúria - Kastélyszálló|h|3|||||1ul|1kr|o
+Melea – The Health Concept Hotel|h|||Rákóczi Ferenc út 28|9600||154|1vl|o
+Onyx Luxury|h||||||15k|1w3|o
+Park Inn Sárvár|h||||||14x|1ws|o
+R31|h||||||15n|1w6|o
+Rozmann Family Panzió|mo|||Várkerület 9|9600||15z|1tc|o
+Tinódi Fogadó|mh||||||16t|1s7|o
+Vadászkastély|mh||||||133|12s|o
+Viktória Hotel|h||||||16u|1u8|o
+Villa|mh|||Sótonyi utca 38|9600||13a|21a|o
+VitalMED Hotel Sárvár|h||||||14x|1xa|o
+Vár-Park Panzió|mo|||Tizenháromváros utca 1|9600||160|1t8|o
+Wolf panzió|mo|||Rákóczi Ferenc út 11|9600||15y|1va|o
+Zafír|h||||||15l|1wc|o
+Éva Panzió|mh||||||159|1xc|o
+Mara Apartman|ap||27|Szatmár utca 4|9600||15h|1wu|mo
+Kata Apartman|ch||3|Petőfi Sándor utca 25|9600||174|1rt|mo
+Corner Apartman|ap||2|Arad utca 13|9600||15l|1qi|mo
+Adrián Apartman|ap|||Szatmár utca 1|9600||15g|1wx|mo
+Apartmany R31|ap||||||15n|1w6|mo
+Appartement touristique (nom non renseigné)|ap||||||14r|1ra|mo
+Appartement touristique (nom non renseigné)|ap||||||17i|1vt|mo
+Chalet (nom non renseigné)|ch||||||1g2|174|mo
+Fagyöngy Apartman|ap|||Feketehíd utca 34|9600||17i|1vt|mo
+Finta Apartman|ap|||Rákóczi Ferenc út 51|9600||15d|1wx|mo
+Hôtel (nom non renseigné)|h||||||1uk|1kr|mo
+Hôtel (nom non renseigné)|h||||||153|1vh|mo
+Levander Apartment|ap|||Markusovszky utca 2|9600||15g|1wg|mo
+Mirzsó Apartmanház|ap|||Esze Tamás utca 1|9600||15g|1r0|mo
+Pleiveisz Apartman|ap|||Szatmár utca 11|9600||15t|1xa|mo

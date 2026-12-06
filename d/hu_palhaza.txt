@@ -1,0 +1,12 @@
+@hu_palhaza|48.3|21.3|hu|Pálháza
+Hanyi Istók Turistaház és Erdei Tábor|mh||17|Ipartelep utca 8-12|3994||1a4|1ir|o
+Gál István Vendégház|mh||3|Petőfi Sándor utca 2|3994||1bc|1oa|o
+Diófa vendégház|mh||||||171|1sw|o
+Fenyvesalja vendégház|mh||||||153|1ql|o
+Hegyköz Kincse Vendégház|mh||||||173|1ss|o
+Illés vendégház|mh||||||1b9|1o6|o
+Kati vendégház|mh||||||1be|1mx|o
+Kis-Kocsis vendégház|mh||||||1co|1li|o
+Megálló Üdülőház és Fogadó|mh|||Dózsa György út 160|3994||1bj|1ne|o
+Silvanus Panzió|mh||||||1bm|1n5|o
+Tölgyfa Panzió|h|||Dózsa György út 131|3994||1bo|1m7|o

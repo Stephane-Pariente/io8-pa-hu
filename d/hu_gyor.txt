@@ -1,0 +1,62 @@
+@hu_gyor|47.5|17.4|hu|Győr
+Corvin Hotel|h|3|20|Corvin utca 19|9023||1ef|1vb|o
+Achilles Park|ah||||9012||14i|1jy|o
+Alpha Hotel|h|||Tihanyi Árpád út 23|9023||1e5|1w0|o
+Amstel Hattyú Panzió és Étterem|mh|||Töltésszer utca 18|9025||1h7|1qa|o
+Anker Panzió|h||||||1su|3ej|o
+Arany Szarvas Fogadó és Captain Drake's Pub|h|||Radó sétány 1|9025||1g3|1rm|o
+Arpad Pension Győrszentiván|mh|||Gólyarét utca 11|9011||1iy|2jm|o
+Barokk Hotel|h|4||Kenyér köz 4|9022||1gi|1su|o
+Baross Hotel|h|||Baross Gábor út 69|9024||1d8|1um|o
+Bolero Hotel & Étterem|h|||Fehérvári út 75|9028||1cq|23r|o
+City Camping|ah|||Hédervári út 56|9026||1jp|1rv|o
+Csanaki szálló|mo||||||10l|1pb|o
+Famulus Business Hotel****|h|4||Budai út 4-6|9027||1gh|1we|o
+Fehér Hajó panzió és vendéglő|mh|||Kiss Ernő utca 4|9025||1ge|1qd|o
+Fonte Hotel|h|3||Kisfaludy utca 38|9022||1g2|1tf|o
+Fortunatus Hotel|h|||Kandó utca 15/B|9027||1ff|231|o
+Főtér Rezidencia|h|||Kenyér köz 3|9022||1gh|1sx|o
+Garzon Plaza|h|||Vasvári Pál utca 1/b|9024||1b2|1x3|o
+Golden Ball Club|h|||Szent István út 4|9021||1ej|1sb|o
+Hotel Amarillis|h||||||137|1oi|o
+Hotel Capitulum|h|4||Sarkantyú köz 13|9021||1g8|1sc|o
+Hotel Domus Collis|h|4||Jedlik Ányos utca 8|9022||1gm|1so|o
+Hotel Klastrom|h||||||1fr|1s7|o
+Hotel Konferencia|h|||Apor Vilmos püspök tere 3|9021||1gd|1sa|o
+Hotel Kálvária|h|||Kálvária utca 24c|9024||1ct|1rz|o
+Hotel Maros|h||||||1fz|1of|o
+Hotel Paár|h|||Nagy Imre út 47|9024||1bd|1vg|o
+Hotel Smaragd|h|||Eörsy Péter utca 19|9024||1cj|1t8|o
+Hotel Szieszta|h|||Attila utca 41-43|9023||1el|1vz|o
+Hotel Weldi|h|||Pesti út 35|9027||1m2|23s|o
+Hotel Wesselényi|h|||Wesselényi utca 3|9024||1ds|1u4|o
+Hummel Panzió|h|||Kálvária utca 57|9024||1c7|1rv|o
+Hunyadi Panzió|h|||Hunyadi utca 10|9024||1e4|1td|o
+Ibis Győr|h|||Szent István út 10b|9021||1fm|1v4|o
+Kiskút-liget Panzió|h|||Kiskúti út 41|9027||1h1|217|o
+Kossuth Lajos szk Leány kollégiuma|ah|||Kossuth Lajos utca 22/A|9025||1fm|1qk|o
+Kuckó Panzio|h|||Arany János utca 33|9021||1fw|1t3|o
+Leier Business Hotel|h||||||1to|3dg|o
+Lőtér|h||||||1sq|3gv|o
+MOTEL Stop & Sleep Győr|h||||||138|1n9|o
+Muskátli Panzió|mh||||||zi|1nv|o
+Natural Panzió|h|||Hegyalja utca 32|9012||10d|1nl|o
+Pension Pető|h|||Kossuth Lajos utca 20|9025||1fq|1qs|o
+Pihenő Camping és Fogadó|mh|||Duna sor 6|9011||1qp|2fb|o
+RQ Hotel|h|||Híd utca 12|9025||1g7|1qq|o
+Revesz Hotel and Restaurant|h||||||1il|1ru|o
+Rába Hotel|h|||Árpád út 34|9021||1f9|1tg|o
+Senator Hotel|h|||Bácsai út 44|9026||1jm|1u6|o
+Szederfa panzió|mh||||||1i3|1s1|o
+Szenti Panzió|h|3||Fehérvári út 155|9028||1b6|26j|o
+Szigetköz Panzió|mh||||||1vi|1e8|o
+Szárnyaskerék Hotel|h|||Révai Miklós utca 5|9021||1er|1t5|o
+Teátrum Étterem és Panzió|h|||Schweidel utca 7|9022||1fy|1ta|o
+WHB Hotel|h|||Juharfa utca 11|9027||1e7|2ba|o
+Apáca 80 apartman|ap||||||1gq|1tj|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1ft|20o|mo
+Hôtel (nom non renseigné)|h||||||1st|3ej|mo
+Hôtel (nom non renseigné)|h||||||1ub|3ax|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10h|1p3|mo
+Malasits Apartman|ap|||Kisfaludy utca 23|9021||1fz|1sy|mo
+Soda Apartman|ap|||Jedlik Ányos utca 15|9022||1gf|1sw|mo

@@ -1,0 +1,3 @@
+@hu_erdohorvati|48.2|21.3|hu|Erdőhorváti
+Rebeka vendégház|mh||4|Kassai utca 162|3935||xm|y2|o
+Kazsimér vendégház|mh||||||ux|100|o

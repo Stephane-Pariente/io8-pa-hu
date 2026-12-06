@@ -1,0 +1,4 @@
+@hu_jaszszentlaszlo|46.4|19.6|hu|Jászszentlászló
+Kézműves Tanya|mh|2||Békásparti dűlő 6|6133||1aw|1e1|o
+Sallai Vendégház|mh||||||1si|1i4|o
+Zarándokház|ah||||||1n6|1vp|o

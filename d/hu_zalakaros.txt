@@ -1,0 +1,27 @@
+@hu_zalakaros|46.4|16.9|hu|Zalakaros
+Park Inn|h||238|Üdülő sor 1|8749||14q|1qz|o
+AquaTherm Hotel|h|3|||||13x|1r9|o
+Arany Apartmanház Zalagyöngye Zalakaros|h|||Zalagyöngye utca 59|8749||154|1om|o
+Balla Apartmanház|mh||||||15s|1n9|o
+Freya|h|3|||||14x|1q4|o
+Hotel Aphrodite|h|4|||||15o|1pq|o
+Hotel Forrás*** Zalakaros|h|3||Termál utca 6|8749||14q|1qk|o
+Hotel Napfény|h|3|||||144|1qt|o
+Hotel Venus|h|3|||||15r|1pq|o
+Hotel Vital|h|||Üdülő sor 6/b|8749||13z|1rm|o
+Ifjúsági szállás|ah||||||15q|1qd|o
+Karos Spa|h|||Alma utca 1|8749||14j|1q8|o
+Laci Apartman|mh||||||16k|1px|o
+Lenke Apartman Zalakaros|ah|||Park utca 34|8749||16m|1ne|o
+MenDan Magic Hotel|h||||||15y|1qg|o
+Yellow House|mh|||Liget utca 14|8749||17s|1ou|o
+Club MenDan Apartmanház|ap|||Gyógyfürdő tér 6|8749||164|1qx|mo
+Hajni Apartman|ap|||Bodahegyi utca 3|8749||17b|1q5|mo
+Herkules Apartman|ap||||||188|1qg|mo
+Hôtel (nom non renseigné)|h||||||14h|1pw|mo
+Hôtel (nom non renseigné)|h||||||14g|1qp|mo
+Jankó - Zalakaros|ap|||Petőfi Sándor utca 27|8749||17o|1pk|mo
+Jó-Comfortable Apartments Zalakaros|ap|||Pipacs utca 15|8749||178|1om|mo
+Kiadó apartman|ap||||||16i|13d|mo
+Koma Apartmanház|ap|||Bodahegyi utca 3|8749||17b|1q0|mo
+Rush Apartman|ap|||Gyógyfürdő tér 6|8749||163|1qv|mo

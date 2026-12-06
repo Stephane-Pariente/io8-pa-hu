@@ -1,0 +1,11 @@
+@hu_vonyarcvashegy|46.6|17.2|hu|Vonyarcvashegy
+Bodo Haus|mh||||||19y|sx|o
+Eldorádó Fogadó, Guest House|mh|||Fürdő utca 2|8314||16x|wh|o
+Hotel Lido|h|2||Arany János utca|8314||176|un|o
+Janika Panzió|mo||||||17d|vp|o
+Villa Plattensee|mo|||Petőfi Sándor utca 201-203|8314||189|t2|o
+Zenit Hotel Balaton|h|||Helikon utca 22|8314||1aw|tx|o
+Ezüsthíd Vendégház|ch|||Cseri utca 47|8314||1b3|uk|mo
+Harmónia Vendégház|ch|||Cseri utca 49|8314||1b6|uk|mo
+László Apartmanház|ap|||Damjanich utca 7/A|8314||17m|vp|mo
+Villa Schwalbennest|ap||||||18c|yd|mo

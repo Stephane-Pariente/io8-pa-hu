@@ -1,0 +1,10 @@
+@hu_inarcs|47.1|19.2|hu|Inárcs
+Viktória Fogadó|h||7|Galamb utca 2|2365||18v|12h|o
+Bodrogi Kúria Wellness Hotel****|h|4|1|Szent György utca 1|2365||1cu|vi|o
+Bagolyvár Panzió|mo|||Honvéd utca 73|2365||1ae|z1|o
+Bodrogi-kúria|h|||Szent György utca 1|2365||1cy|vx|o
+Flow Hotel|h|4||Szent György utca 12|2365||1c9|z6|o
+Kelet-Európa Misszió|mh|||Szőlőhegyi utca 1|2365||1cb|t8|o
+Levendulás|h|||Offner dűlő|||1by|t3|o
+Vénusz I. Panzió|mo||||||1co|zd|o
+Vénusz II. Panzió|mo||||||1ci|yy|o

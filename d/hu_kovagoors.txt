@@ -1,0 +1,12 @@
+@hu_kovagoors|46.7|17.4|hu|Kővágóörs
+Frank vendégház|mh||||||14m|1hq|o
+Keresztes Apartman vendégház|mh||||||155|1iu|o
+Kővágó Panzió|mh|||Kossuth Lajos utca 28|8254||150|1k2|o
+Netti Villa|mh|||Teleki út 16|8254||15c|1l1|o
+Pálos vendégház|mh||||||15d|1ja|o
+Theodorakert|h|||Jókai utca 42|8254||15h|1jj|o
+XS Vendégház|mh|||Petőfi Sándor utca 6|8254||15t|1kb|o
+Maison d'hôtes (nom non renseigné)|mh||||||156|1jx|mo
+Orbán Apartman|ap|||Ady Endre utca 15|8254||156|1k2|mo
+Orbán Vendégház|ap|||Kossuth Lajos utca 35|8254||149|1k6|mo
+Red Stone Deluxe Apartman|ap||||||152|1il|mo

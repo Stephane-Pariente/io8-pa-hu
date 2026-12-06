@@ -1,0 +1,18 @@
+@hu_revfulop|46.7|17.4|hu|Révfülöp
+Beach Szálló Révfülöp|h|3|53|Halász utca 37|8253||zq|1tg|o
+Vakáció üdülő|mh||18|Kossuth utca 18|8253||zj|1pp|o
+Káli44|mh||6|Káli út 44|8253||yy|1pm|o
+Matróz|mh||5||||zv|1t2|o
+Aventurin House|mh|||Sirály köz 1|8253||10b|1v5|o
+Fülöp Panzió|mh|||Füredi út 5|8253||zn|1rt|o
+Liget vendégház|mh|||Liget köz 8|8253||10g|1t1|o
+Pomale vendégház|mh||||||109|1vg|o
+Sport Üdülő|ah||||||10c|1tb|o
+Vöröskő Apartmanház|mh|||Hajnal utca 13|8253||z0|1oo|o
+Háromfenyő Apartman|ap|||Óvoda köz 16|8253||zw|1rd|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ady Endre utca 8|8253||10a|1ry|mo
+Maison d'hôtes (nom non renseigné)|mh||||||10s|1kd|mo
+Pálkövei Ifjúsági Tábor|ch||||||xs|1ho|mo
+Révfülöp Panoráma Kúria|ap||||||127|1nn|mo
+Simon Apartman|ap|||Óvoda köz 5/A|8253||zv|1rh|mo
+Tabódy-Villa|ch|||Vincellér utca 25|8253||11p|1rl|mo

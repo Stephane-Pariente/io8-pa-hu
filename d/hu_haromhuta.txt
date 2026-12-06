@@ -1,0 +1,11 @@
+@hu_haromhuta|48.2|21.2|hu|Háromhuta
+Hudi-Lak Vendégház|mh||5|Kossuth út 25|3936||1f1|1xu|o
+Flórika vendégház|mh||2|Petőfi út 47|3936||1dd|1sa|o
+Barátok Panzió|mh||||||1eu|1xz|o
+Erdei szalonka vendégház|mh||||||1ck|1mo|o
+Kamilla vendégház|mh|||Rákóczi út 31|3936||1dl|1ir|o
+Kiskörtés vendégház|mh|||Rákóczi út 43|3936||1dj|1j2|o
+Mária vendégház|mh||||||1di|1jf|o
+Oázis turistaház|mh||||||1f6|1xv|o
+Újhuta Kastélyszálló|h||||||1ek|1xi|o
+Erdész kulcsosház|ch||||||19c|1yf|mo

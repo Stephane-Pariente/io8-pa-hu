@@ -1,0 +1,8 @@
+@hu_hegyeshalom|47.8|17.0|hu|Hegyeshalom
+György Vendégház|mh||7|Aradi vértanúk utca 27|9222||vz|18b|o
+Barokk-Hotel|h|||Gesztenye sor 3|9222||ud|1dp|o
+Horvath Vendégház|mh|||Damjanich utca 20|9222||un|18x|o
+Paprika csárda|h|3||Miklóshalmi utca 1|9222||xi|x0|o
+Paprika hotel|h|3|||||xn|wt|o
+Popeye Panzió és étterem|mh|||Fő utca 105|9222||vq|180|o
+Wind Rancho|mh||||||uk|1df|o

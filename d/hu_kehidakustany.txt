@@ -1,0 +1,34 @@
+@hu_kehidakustany|46.7|16.9|hu|Kehidakustány
+Aranypatak Panzió és vendéglő|mh||||||1fr|1m8|o
+Barátságos faházak|mh|||Kossuth Lajos utca 21|8784||13i|1jc|o
+Birdsong Hotel|h||||||194|1nc|o
+Diófa Vendégház|mh||||||11s|1gi|o
+Erdőszélén Házikó|mh|||Kerékdomb utca 22|8784||123|1fw|o
+Hertelendy Ház|h||||||10e|1lf|o
+Hotel Kehida Veronika|h|3|||||121|1k7|o
+Hotel Szerencsemák|h||||||11n|1lf|o
+Hévíz Springs***** Resorts|h|4||Dr. Kovács Lajos sétány 3|8784||10t|1l0|o
+Kehida Termál Hotel|h|||Kossuth Lajos utca 62|8784||10x|1li|o
+Marika Vendégház|mh|||Kossuth Lajos utca 26|8784||132|1j8|o
+Márta Apartman|mh||||||10s|1jk|o
+Mézes vendégház|mh|||Ady Endre utca 20|8784||12j|1gw|o
+Renáta Vendégház|mh|||Deák Ferenc utca 8|8784||13p|1hn|o
+Tuboly Vendégház|mh|||Kossuth Lajos utca 18|8784||13c|1j9|o
+Viola Vendégház|mh||||||12u|1hz|o
+Wanda Vendégház|mh||||||12v|1jh|o
+Ágoston vendégház|mh||||||11n|1he|o
+3 Barát Apartman|ap||||||121|1ji|mo
+Admirál Villa|ap||||||11t|1ky|mo
+Dominika Apartmanház|ap||||||13i|1h3|mo
+Gróf Apartmanház|ap||||||12h|1jp|mo
+Hajnalka Apartmanház|ap||||||11q|1l4|mo
+Kehida Élményfalu|ap||||||10k|1lk|mo
+Kis Kastély Vendégház|ch||||||10z|1jd|mo
+Luca Apartman|ap|||Ady Endre utca 23|8784||12j|1h0|mo
+Napartman|ap||||||11a|1jc|mo
+Napsütötte Kehida|ch||||||13a|1in|mo
+Nati Apartman|ap||||||11u|1js|mo
+Panoráma Apartman|ap||||||12c|1gi|mo
+Petra Apartmanház|ap||||||11b|1jg|mo
+Pipagyújtó Malom|ap||||||11e|1lm|mo
+Villa Mella|ap|||Ady Endre utca 54|8784||11q|1gu|mo

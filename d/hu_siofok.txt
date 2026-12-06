@@ -1,0 +1,142 @@
+@hu_siofok|46.7|17.9|hu|Siófok
+CE Plaza Hotel|h||92|Somogyi utca 18|8600||1jq|14x|o
+Hotel Kentaur|h|3|38|Akácfa utca 1|8600||1ii|sw|o
+REED hotel&bistro|h|5|23|Vécsey Károly utca 20|8600||1ju|we|o
+Balaton Panzió Siófok|mh||7|Szent László utca 16|8600||1ne|1ac|o
+Slezák resident|h||2||||1pw|1kt|o
+A BKM Budapesti Közművek Nonprofit Zrt. üdülője|mh||||||1ke|z6|o
+Adler (closed)|h||||||1in|wx|o
+Balaton Colors|h||||||1l4|127|o
+Balaton Hotel & Restaurant|h|||Petőfi sétány 9|8600||1mz|17q|o
+Balla apartman|mh||||||1l5|1by|o
+Belvárosi panzió|mh||||||1l9|17o|o
+Boróka ház|mh|||Vasút sor 22a|8600||1js|zo|o
+Bungalók|mh||||||1u2|1si|o
+CE Hotel Napfény|h||||||1m8|14v|o
+City Hotel|h||||||1kv|15v|o
+Club Aranypart|h|||Beszédes József sétány 78|8600||1oe|1bl|o
+Club Siófok|h||||||1n2|17v|o
+Colors Holiday Hotels|h|||Tihany utca 15|8600||1kg|yz|o
+Crystal panzió|mh|||Szent László utca 95/b|8600||1pe|1fd|o
+Diana Hotel & Restaurant|h||||||1o1|1bp|o
+Doris Apartments|mh|||Szent László utca 35|8600||1nw|1be|o
+Erika villa|mh|||Deák Ferenc sétány 65|8600||1jn|wj|o
+Faházak|mh||||||1tk|1rn|o
+Green Wood Vendégház|mh|||Vécsey Károly utca 11|8600||1jj|wc|o
+Gyerektábor|mh||||||1tq|1st|o
+Harmony Boutique Villa|mh|||Erkel Ferenc utca 14|8600||1kw|120|o
+Helena Vendégház|mh||||||1wk|1uf|o
+Holiday House|mh|||Szent László utca 104|8600||1oz|1er|o
+Hotel|h||||||1bb|14i|o
+Hotel Aranypart|h|||Beszédes József sétány 82|8600||1nw|1a1|o
+Hotel Azúr|h|4||Erkel Ferenc utca 2/C|8600||1lk|135|o
+Hotel Balaton|h||||||1n1|17p|o
+Hotel Carpe Diem|h||||||1mc|16e|o
+Hotel Doris|h|||Batthyány Lajos utca 26|8600||1m4|175|o
+Hotel Európa|h||||||1nc|18o|o
+Hotel Korona|h|||Erkel Ferenc utca 53|8600||1kh|11a|o
+Hotel Lido|h||||||1n2|17y|o
+Hotel Magistern|h|||Beszédes József sétány 72|8600||1pa|1ee|o
+Hotel Móló|h|4||Vitorlás utca 16|8600||1mm|138|o
+Hotel Nostra|h|||Erkel Ferenc utca 51|8600||1kl|11g|o
+Hotel Szabadi|h|||Szent László utca 145|8600||1q7|1hu|o
+Hotel Viola|ah||||||1ko|12p|o
+Hotel Vénusz|h||||||1mm|17s|o
+Hotel Yacht Club|h|4||Vitorlás utca 12-14|8600||1mg|13b|o
+Hungária Vendégház|mh|||Hungária utca 30|8600||1ja|ul|o
+Ifi tábor|mh||||||1sx|1tc|o
+Janus Boutique Hotel & SPA|h|4||Fő utca 93-95|8600||1lz|17p|o
+Jókai-villa|h|4|||||1lj|15e|o
+KINCSŐ Vendégház|mh|||Szent László utca 14|8600||1ne|1a8|o
+Kati Panzió|mh|||Tamási Áron utca 7|8600||1na|1a3|o
+Krisztina Apartman|mh||||||1or|1d4|o
+La Riva Panzió|mh||||||1mr|16s|o
+Lidó Wellness és Bor Villa|mh||||||1it|x8|o
+Luxury Apartment Hotel Siófok|h|||Beszédes József sétány 70/c|8600||1pj|1f7|o
+Luxury Spa Conference Hotel|h|||Beszédes József sétány 70/d|8600||1pl|1fe|o
+Marina Vendégház|h|||Erkel Ferenc utca 71|8600||1kc|10g|o
+Matróz Üdülőház|mh|||Erkel Ferenc utca 42|8600||1kk|10u|o
+Müller's Hotel|h|||Fő utca 106|8600||1kh|13j|o
+Müller's Hotel 3|h||||||1kk|13v|o
+Nyírfa Apartman|mh|||Tihany utca 8/B|8600||1k1|zd|o
+Négy Évszak Kertészet és Vendégház|mh||||||1ry|1ut|o
+Olivia Vendégház|mh||||||1iw|14t|o
+Piknik Wellness Hotel|h|||Honvéd utca 73|8600||1di|1bc|o
+Plage-On Panzió|mh|||Sirály utca 8|8600||1kq|10d|o
+Plázs Hotel|h|||Deák Ferenc sétány 2/E|8600||1kl|ys|o
+Preimusz Vendégház|mh|||Liszt Ferenc sétány 7|8600||1jp|vx|o
+Princess Apartman|mh|||Erkel Ferenc utca 26|8600||1kq|11g|o
+Prémium Hotel Panoráma|h|4||Beszédes József sétány 80|8600||1o5|1at|o
+Residence Siófok Conference & Wellness Hotel|h|4||Erkel Ferenc utca 49|8600||1kl|11n|o
+Rooms for Rent|mh|||Erkel Ferenc utca 91/A|8600||1k4|zb|o
+See Panzió|mh|||Szent László utca 83|8600||1op|1dp|o
+Solero|h|||Batthyány Lajos utca 25|8600||1m9|171|o
+Sungarden Wellness & Conference Hotel|h|3|||||1m1|16y|o
+Unio Vendégház|mh|||Beszédes József sétány 73/19|8600||1p1|1dw|o
+Villa 55 & Pool|h|||Szent László utca 55|8600||1o9|1cf|o
+Villa Clara|mh|||Tamási Áron utca 5|8600||1n9|1a6|o
+Villa Oliver 1|mh|||Szent László utca 140|8600||1pl|1ge|o
+Villa linett|mh|||Szent László utca 181/B|8600||1ql|1iz|o
+Vár-lak Apartman|mh|||Erkel Ferenc utca 2/A|8600||1li|13u|o
+Várlak|mh||||||1mr|1ay|o
+Vécsey Apartman|mh|||Vécsey Károly utca 16|8600||1jl|wh|o
+Zsuzsa Apartman|mh|||Erkel Ferenc utca 45|8600||1kq|11w|o
+calvados|mh||||||1la|13h|o
+villa oliver 2|mh||||||1p9|1gf|o
+Ádám-Gergő Vendégház|mh||||||1jo|vo|o
+Ötös Fogat Panzió|mh||||||1kn|19q|o
+GusztiLak|ap||9||||1mm|19j|mo
+Riviéra|ap||8|Fő utca 19|8600||1kt|14c|mo
+MySIlver Apartman Siófok|ap||2|Liszt Ferenc sétány 2-10|8600||1jw|vq|mo
+Appartement touristique (nom non renseigné)|ap||||||1no|1a6|mo
+Appartement touristique (nom non renseigné)|ap||||||1n2|1as|mo
+Appartement touristique (nom non renseigné)|ap||||||1mj|19q|mo
+Appartement touristique (nom non renseigné)|ap||||||1uj|1rf|mo
+Appartement touristique (nom non renseigné)|ap||||||1o1|1cn|mo
+Appartement touristique (nom non renseigné)|ap||||||1ki|13l|mo
+Bakter Apartman|ap||||||1lt|1b4|mo
+Balatinus Apartmanház|ap|||Siófoki utca 29|8600||1ji|wv|mo
+Barka|ap|||Lidó utca 28|8600||1j6|yp|mo
+Beach 101 Villa|ap||||||1uu|1rs|mo
+Berta Ház|ap||||||1nu|1bg|mo
+Bettina vendégház|ap|||Fő utca 34|8600||1jw|10x|mo
+Centrum Apartman|ap||||||1lc|16a|mo
+Corylus vendégház|ap|||Fő utca 94|8600||1kf|135|mo
+Diamond Bay|ap||||||1mw|186|mo
+Elekes Ház|ap||||||1nt|1be|mo
+Farkas|ap||||||1io|11b|mo
+Four Flowers|ap|||Siófoki utca 25|8600||1jk|x1|mo
+FűszáLak|ap|||Bajcsy-Zsilinszky utca|||1lv|1b9|mo
+Golden House|ap||||||1ns|1ba|mo
+Gosztonyi Villa|ap|||Batthyány Lajos utca 18|8600||1lx|16i|mo
+Gyarmati Apartman|ap||||||1k9|12g|mo
+Hanna Villa|ap|||Fő utca 41|8600||1ky|153|mo
+Happy Bunnies Apartman II|ap||||||1kb|12p|mo
+Hôtel (nom non renseigné)|h|||Erkel Ferenc utca 2/c|8600||1lp|13j|mo
+Hôtel (nom non renseigné)|h||||||1o9|1b6|mo
+Hôtel (nom non renseigné)|h|||Beszédes József sétány 81|8600||1nz|1af|mo
+Hôtel (nom non renseigné)|h|||Bél Mátyás utca 33|8600||1tc|1pu|mo
+Kerner|ap||||||1ka|13i|mo
+LARA Aparman|ap|||Szent László utca 14|8600||1nf|1a9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k6|zm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Erkel Ferenc utca 45|8600||1kq|11v|mo
+Maison d'hôtes (nom non renseigné)|mh|||Erkel Ferenc utca 19|8600||1l6|136|mo
+Maria|ap||||||1os|1e7|mo
+Patricia Apartman|ch|||Batthyány Lajos utca 55|8600||1mt|18n|mo
+Pitypang apartman|ap|||Fő utca 46|8600||1jz|11d|mo
+Pusztai|ap|||Aradi vértanúk útja 61|8600||1mo|1ap|mo
+Relax Apartman Sóstó|ap|||József Attila utca 92|8600||1wl|1wj|mo
+SILVERBEACH Residences|ap|||Deák Ferenc sétány 10|8600||1k6|x2|mo
+Silver Beach Apartman|ap|||Erkel Ferenc utca 6/A|8600||1kz|12b|mo
+Siórelax|ap|||Fő utca 153|8600||1mw|1ad|mo
+Szilvia apartman|ap|||Tessedik Sámuel utca 19|8600||1l9|1bk|mo
+The Boys apartman house|ap|||Fő utca 98|8600||1kg|139|mo
+Toscana Apartments|ap|||Beszédes József sétány 73/25|8600||1ox|1dk|mo
+Turul étterem apartman|ap||||||1ru|2na|mo
+Villa Frida|ap|4||Babits Mihály utca 6|8600||1jb|wa|mo
+Villa Oliver 3|ap|||Szent László utca 79|8600||1oo|1di|mo
+Villa Oázis|ap||||||1np|1b3|mo
+Villa Szofia|ap|||Koltói Anna utca 1|8600||1jh|14b|mo
+Zelia Apartman|ap|||Kossuth Lajos utca|||1kj|14r|mo
+ZoZi|ap||||||1iw|xi|mo
+Édenkert Panzió|ap||||||1pz|1jm|mo

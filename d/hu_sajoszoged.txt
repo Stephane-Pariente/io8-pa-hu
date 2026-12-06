@@ -1,0 +1,4 @@
+@hu_sajoszoged|47.8|20.8|hu|Sajószöged
+Borostyán Panzió és étterem|mh||||||13l|1is|o
+Gyula Vendégház|mh|||Bem út 14|3599||13v|1k8|o
+Anna apartman|ap|||István út 8|3599||13n|1k8|mo

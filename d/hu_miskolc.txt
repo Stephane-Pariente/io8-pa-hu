@@ -1,0 +1,67 @@
+@hu_miskolc|47.9|20.4|hu|Miskolc
+Hotel Aurora|h|4|78|Fagyöngy utca 2-4|3519||19s|2q6|o
+Avalon Resort & Spa|h|5|33|Iglói út 15|3519||19t|2kd|o
+Hotel Szeleta|h||25|Szeleta utca 12-14|3517||1ly|1u9|o
+Abigél Vendégház|mh||7|Aradi utca 6|3519||18v|2q0|o
+Abigél 2 Vendégház|mh||6|Aradi utca 10|3519||18t|2q3|o
+Alfa Hotel|h||||||18l|2q5|o
+Ambrózia szálláshely és étterem|mh|||Görömbölyi utca 14|3519||18e|2pb|o
+Amoretto|mh|||Bencések útja 13|3519||19w|2ok|o
+Aphrodite Panzió és Kávézó|mh||||||1b2|2qz|o
+Aranykorona Étterem - Szálloda|h||||||1j9|2yh|o
+Bástya Konferencia és Wellness Hotel|h|4||Miskolctapolcai út 1|3519||198|2oh|o
+Calimbra Wellness és Konferencia Hotel|h||||||19s|2oh|o
+City Hotel Miskolc|h|4||Csabai kapu 6-8|3529||1hm|2z1|o
+Dolce Vita Panzió|mo|||Déryné utca 7|3525||1km|2yn|o
+Erdővarázs Panzió|mh|||Erzsébet sétány 19|3517||1je|1pn|o
+Fiáker Panzió|h|||Budai József utca 26|3529||1hy|30s|o
+Flóra Panzió|mh||||||1a1|2pp|o
+Fortuna Hotel|h||||||195|2pu|o
+Hotel Kitty|h||||||193|2nr|o
+Hotel Kolibri|h||||||17i|2ri|o
+Hotel Lido|h|3||Kiss József utca 4|3519||19s|2o6|o
+Hotel Lignum|h|||Csabai utca 6|3519||19g|2q7|o
+Hotel Pannonia Miskolc|h|3||Kossuth Lajos utca 2|3525||1ke|2y2|o
+Hotel Tókert Szálloda és Étterem|h|||Erzsébet sétány 3|3517||1ku|1pr|o
+Kakuk panzió|mo||||||1en|4ee|o
+Kemencés Fogadó|mo|3||Csabai utca 36|3519||1a5|2qu|o
+Kikelet Klub Hotel|h||||||18v|2pv|o
+Kádár-villa|ah||||||191|2pv|o
+Károly Hotel|h|||József Attila út 55|3527||1lf|36w|o
+Lillafüred Palotaszálló|h|||Erzsébet sétány 1|3517||1ku|1q2|o
+Lévay Villa Hotel|h||||||1hv|2zy|o
+Panoráma Vendégház|mh|||Nyitrai utca 5|3519||19z|2oy|o
+Park Hotel|h||||||1a8|2qr|o
+Sebesvíz panzió|h||||||1jm|16e|o
+Székelykert Panzió|mh||||||1je|2yf|o
+Tölgyfa Panzió|mh||||||1aa|2n6|o
+Tündérerdő Vendégház|mh|||Erzsébet sétány 2/a|3517||1jp|1pl|o
+UNI-Hotel|h||||||1dq|2v2|o
+Viktória Vendégház|mh|||Miskolctapolcai út 61|3519||1av|2ql|o
+Várkert Panzió és Étterem|mo|||Tapolcarét 2/A|3535||1j4|27p|o
+Zenit Panzió|mh||||||19s|2ph|o
+Zöldfa Panzió|mh||||||1lc|1qq|o
+Öreg Miskolcz Hotel|h||||||1l3|2zg|o
+Üdülő|mh||||||1p2|1ye|o
+La Bohem Apartman|ap||8|Szilágyi Dezső utca 4|3529||1hn|30x|mo
+Lullaby Apartman|ap||4|Széchenyi István utca 19|3525||1ke|2ya|mo
+A Ház|ap||||||1jn|27l|mo
+Baráthegy Panzió|ap||||||1o1|24m|mo
+Boróka Apartman|ap||||||1a1|2o4|mo
+Bükk Penthouse|ap||||||1kn|2w5|mo
+Centrál Apartman|ap||||||1kc|2y8|mo
+Junior Üdülőpark|ch||||||1a3|2l4|mo
+Lehel Apartman|ap||||||1m1|30r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17f|2yw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Görömbölyi utca 51|3519||17r|2q6|mo
+Mokka Apartman|ap||||||1k4|2yd|mo
+Mókus Apartman|ap||||||187|2q6|mo
+Nyilas Misi Ház|ap||||||1ku|2y7|mo
+Pizza Tábor Apartman|ap||||||1l1|2wc|mo
+Promenade Panzió|ap|||Széchenyi István utca 61|3525||1kb|2zg|mo
+Rigó Lak|ap|||Toronyalja utca 20|3530||1jx|2wg|mo
+Sallai Vendégház|ap||||||19j|2nt|mo
+Sárkány Apartman|ap||||||1aq|2qb|mo
+Tulipán Vendégház|ap|||Tulipán utca 20|3530||1jr|2ut|mo
+Zemplen Terrace|ap||||||1kq|2w6|mo
+Ötköb Cottage|ch||||||1j7|2xo|mo

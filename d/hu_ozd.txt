@@ -1,0 +1,7 @@
+@hu_ozd|48.0|20.0|hu|Ózd
+Hotel Ózd|h|||Ív út 9|3600||1o6|29i|o
+Ivánkai vendégház|mh||||||16l|1nd|o
+Urbán vendégház|mh||||||1qg|1j1|o
+Zöld Panzió|h||||||1q8|21i|o
+Maison d'hôtes (nom non renseigné)|mh||||||1r5|1k0|mo
+Árpád Vendégház|ap||||||1pn|21i|mo

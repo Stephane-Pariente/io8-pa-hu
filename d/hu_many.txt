@@ -1,0 +1,6 @@
+@hu_many|47.3|18.5|hu|Mány
+Báder fogadó|h||||||1iv|11r|o
+Leimen-ház|mh|||Szent István utca 1|2065||1rp|16w|o
+Palota Panzió|h||||||294|14o|o
+Waidmannsheil Vendégház|mh|||Béke tér 1|2065||1st|17o|o
+Álomvölgy|ap||||||1y4|12f|mo

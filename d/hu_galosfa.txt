@@ -1,0 +1,19 @@
+@hu_galosfa|46.0|17.7|hu|Gálosfa
+Sasrét Vendégház|h||18||||1kr|1i1|o
+Kikerics Erdészeti Erdei Iskola és Ifjúsági Szállás|mh||8||||1k9|1iw|o
+Alsókövesdi vendégház|mh||||||1jl|21w|o
+Astra vendégház|mh||||||1ux|150|o
+Csipkerózsa Vendégház|mh||||||1km|17x|o
+Diákszállás|mh||||||1ve|15l|o
+Meseszálló|h||||||1v9|15q|o
+Nagy apartman|mh||||||1d6|12o|o
+Túra Vendégház|mh|||Dózsa György utca 50|7473||1x5|1gq|o
+Vörösalma Vadászház|mh||||||1xj|19h|o
+Aligvár kulcsosház|ch||||||1kw|18f|mo
+Deák-kúria|ap||||||1cn|12m|mo
+Erdei Pihenőház|ch||||||1ju|173|mo
+Hôtel (nom non renseigné)|h||||||1zi|1f1|mo
+Kisház|ap||||||1d3|12l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d2|12p|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ka|1iz|mo
+Zrínyi kulcsosház|ch||||||1ko|18t|mo

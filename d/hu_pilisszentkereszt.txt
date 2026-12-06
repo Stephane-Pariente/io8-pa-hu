@@ -1,0 +1,14 @@
+@hu_pilisszentkereszt|47.5|18.7|hu|Pilisszentkereszt
+Cardoner Hotel és Konferenciaközpont|h|4|57|Fény utca 1|2099||1on|1i2|o
+Dobogókő jurtaszállások|ah|||Eötvös Loránd utca 10|2099||1on|1kw|o
+Hotel Pilis|h|||Téry Ödön út 1|2099||1om|1g0|o
+Kislugas panzió és vendéglő|mh|||Fő út 76|2098||1hh|1jt|o
+Makovecz vendégház|mh|||Eötvös Loránd utca 10|2099||1op|1kw|o
+Oak Tree Apartment|mh|||Hársfa utca 30|2098||1ig|1kq|o
+Pilis Hotel|h||||||1p1|1g3|o
+Platán Étterem Panzió|mh|||Téry Ödön út 15|2099||1ol|1gg|o
+Rózsaszín Béka Vendégház. Zarándokszállás|mh|||Kossuth Lajos utca 26|2098||1g6|1jd|o
+turistaszálló|mh|||Szabadság utca 52|2098||1iq|1il|o
+Appartement touristique (nom non renseigné)|ap|||József Attila utca 20|2099||1o6|1hy|mo
+Kincs Apartman és Jurtaszállás|ap|||Téry Ödön út 11|2099||1oj|1ga|mo
+Piliskapu Guest house|ap|||Kossuth Lajos utca 73|2098||1fu|1j7|mo

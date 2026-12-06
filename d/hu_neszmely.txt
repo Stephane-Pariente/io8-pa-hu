@@ -1,0 +1,7 @@
+@hu_neszmely|47.6|18.2|hu|Neszmély
+Molnár porta|mh||||||si|1f2|o
+Neszmély hajó|ah||||||11z|17b|o
+Panorama Residence Duna|mh||||||u1|1do|o
+Appartement touristique (nom non renseigné)|ap||||||tk|1df|mo
+Appartement touristique (nom non renseigné)|ap||||||ty|1du|mo
+Hôtel (nom non renseigné)|h||||2544||yu|1dg|mo

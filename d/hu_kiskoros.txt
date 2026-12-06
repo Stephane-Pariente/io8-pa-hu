@@ -1,0 +1,11 @@
+@hu_kiskoros|46.4|19.1|hu|Kiskőrös
+Flóra vendégház|mh||||||yp|16w|o
+Korona|mo||||||10z|15h|o
+Napsugár vendégház|mh||||||1r7|1cq|o
+Szarvas Hotel|h||||||1pj|1fj|o
+Termál Hotel|h||||||1pd|1bw|o
+Vinum Hotel|h||||||1n2|1im|o
+La'Róna Rooms|ap||4|Petőfi Sándor utca 8|6200||1op|1g0|mo
+Appartement touristique (nom non renseigné)|ap||||||xf|17y|mo
+Motel (nom non renseigné)|mo||||||1mq|1jk|mo
+Petőfi Vendégház|ap|||Alkotmány utca 3|6200||1p5|1ep|mo

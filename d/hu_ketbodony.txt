@@ -1,0 +1,5 @@
+@hu_ketbodony|47.8|19.1|hu|Kétbodony
+2.sz. turistaház|mh||||||11m|1eu|o
+Bagolyvár apartmanház|mh|||Rákóczi út 7|2655||zv|1br|o
+Cserhát Vendégházak|mh|||Jókai út 4|2655||11v|1ew|o
+Chalet (nom non renseigné)|ch||||||110|1ej|mo

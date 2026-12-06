@@ -1,0 +1,10 @@
+@hu_kisvarda|48.1|21.9|hu|Kisvárda
+Bástya Panzió|h||||||z2|1dh|o
+Cserepi vendégház|mh||||||2eg|2f6|o
+Európa|h||||||2bp|261|o
+Motel|mh||||||1o3|1oc|o
+Motel|h||||||2de|233|o
+Parish Bull|h||||||tx|1ga|o
+Still Panzió|mo||||||107|1ar|o
+Várda Sport Hotel|h|||Városmajor utca 43|4600||10e|1bd|o
+Motel (nom non renseigné)|mo||||||1o0|1of|mo

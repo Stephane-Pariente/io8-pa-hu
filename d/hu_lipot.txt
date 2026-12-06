@@ -1,0 +1,7 @@
+@hu_lipot|47.7|17.3|hu|Lipót
+Horgony tanya|mh||||||171|x4|o
+Ilona vendégház|mh||||||1cs|12e|o
+Orchidea Hotel****|h|4||Rákóczi Ferenc utca 42-44|9233||18k|19j|o
+Tamás Vendégház|mh||||||16q|zn|o
+Trófea Vendéglő és Tekéző|mh||||||1ft|te|o
+Apartman Lipót|ap|||Béke fasor 7/A|9233||18q|17y|mo

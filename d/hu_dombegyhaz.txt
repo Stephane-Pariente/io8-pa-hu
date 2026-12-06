@@ -1,0 +1,5 @@
+@hu_dombegyhaz|46.1|20.9|hu|Dombegyház
+Tulipános Vendégház|mh|||Béke utca 19/a|5836||1ul|1t7|o
+Öreg Tölgy Panzió|mh||||||1f8|xe|o
+Maison d'hôtes (nom non renseigné)|mh||||||1f8|xr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g5|x8|mo

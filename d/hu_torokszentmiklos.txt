@@ -1,0 +1,5 @@
+@hu_torokszentmiklos|47.0|20.2|hu|Törökszentmiklós
+Almásy Vendégház|mh|||Batthyány út 130|5200||1d1|1m8|o
+Convoy City|mo||||||1cp|t2|o
+Fenyőszálló Magánszálláshely|mh||||||1dj|1mm|o
+Godó Panzió|mh||||||1el|tr|o

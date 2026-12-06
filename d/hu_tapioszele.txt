@@ -1,0 +1,4 @@
+@hu_tapioszele|47.2|19.7|hu|Tápiószele
+Saldona Hotel|h|||Bartók Béla út 18|2766||100|1co|o
+Viczián Villa|h||||||12l|1d8|o
+Maison d'hôtes (nom non renseigné)|mh||||||1gn|2s2|mo

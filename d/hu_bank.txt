@@ -1,0 +1,15 @@
+@hu_bank|47.8|19.0|hu|Bánk
+ÖKO-Land Tábor|mh||16|Petőfi út 1|2653||zx|1be|o
+Berecz lovasudvar|mh||||||10l|1ai|o
+Bánkgyöngye Panzió|h||||||ya|1cv|o
+Bánki Vadászház|mh||||||w6|1em|o
+Bánki tábor|mh||||||vz|1ed|o
+Tavi-Fészek Fogadó|mh|||Petőfi út 53|2653||ye|1d3|o
+Tengerszem panzió|mh|||Petőfi út 25|2653||z8|1bz|o
+Tó Wellness Hotel|h|||Petőfi út 73|2653||y6|1dt|o
+Tóparti panzió|mh||||||xu|1cp|o
+Appartement touristique (nom non renseigné)|ap||||||106|1bh|mo
+Chalet (nom non renseigné)|ch|||Petőfi út 13|2653||zl|1bo|mo
+Iványi vendégház|ch|||Tó utca 12|2653||yz|1c1|mo
+Oswald Studio Apartman|ch|||Petőfi út 29|2653||yz|1c8|mo
+Tóapartman Házak|ap|||Petőfi út 24|2653||103|1bd|mo

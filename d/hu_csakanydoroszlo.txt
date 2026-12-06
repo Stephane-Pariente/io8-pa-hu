@@ -1,0 +1,7 @@
+@hu_csakanydoroszlo|46.8|16.3|hu|Csákánydoroszló
+Császár Vendégház|h|||Vasút utca 12|9919||1c3|1kt|o
+Kati Motel|mo||||||1dr|1ky|o
+Pinka-parti Pihenő|h||||||1s9|1hv|o
+Rába munkásszálló|h|||Vasút utca 18|9919||1c8|1kq|o
+Őrség Kapuja Ifjúsági Szálló|mh|||Vasút utca 11|9919||1bq|1kz|o
+Maison d'hôtes (nom non renseigné)|mh||||||110|1p1|mo

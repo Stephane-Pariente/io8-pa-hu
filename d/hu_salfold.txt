@@ -1,0 +1,4 @@
+@hu_salfold|46.7|17.4|hu|Salföld
+Alig-vár Tanya|mh||||||127|128|o
+LindenTree - Harmony Apartman|mh|||Kossuth utca 29|8256||115|15u|o
+Postaláda Vendégház|mh|||Kossuth utca 35|8256||111|160|o

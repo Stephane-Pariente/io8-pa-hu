@@ -1,0 +1,7 @@
+@hu_asotthalom|46.0|19.6|hu|Ásotthalom
+Bűbáj Birtok|mh|||II. körzet tanya 67|6783||1qt|1g0|o
+Fenyő Panzió|mo||||||1na|1i7|o
+Gyömbér tanya|mh|||1028|6783||1fe|19l|o
+Majoros tanya|mh|||1028|6783||1e8|17y|o
+Rúzsafa Vendégház|mh||||||1h9|1hb|o
+Bűbáj Élménybirtok|ap||||||1jv|1e2|mo

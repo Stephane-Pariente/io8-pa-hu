@@ -1,0 +1,5 @@
+@hu_szazhalombatta|47.2|18.8|hu|Százhalombatta
+Hotel Training|h||49|Augusztus 20. utca 6|2440||ww|ul|o
+Halom Apartman|ah||||||wv|uf|o
+Oktán Szálló|ah||||||x1|ul|o
+Palma apartments|mh||||||vu|tk|o

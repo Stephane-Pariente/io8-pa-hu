@@ -1,0 +1,11 @@
+@hu_kospallag|47.7|18.7|hu|Kóspallag
+Málnáskert Vendégház|mh||8|Farkastói utca 4|2625||1df|1rk|o
+Apukám háza|mh||||||1d4|1sw|o
+Casa Rosa Vendégház|mh||||||1fy|1ry|o
+Kisinóci Turistaház|mh|||Kisinóci utca|2625||1gx|1rc|o
+Orgona vendégház|mh|||Béke utca 3|2625||1dp|1s8|o
+Szent Orbán Erdei Residence|mh||||||1jb|1fc|o
+Szent Orbán Erdei Wellness Hotel|h|4|||||1jg|1ec|o
+Szépvölgy Vendégház|mh|||Szent István út 14|2625||1cm|1tf|o
+Rablótanya kulcsosház|ch|1|4||||1c9|1or|mo
+Börzsöny Apartman|ap||||||1bt|1rr|mo

@@ -1,0 +1,4 @@
+@hu_szentes|46.5|20.1|hu|Szentes
+Antal-tavi fogadó|mh||||||1gk|tz|o
+Napsugár apartman és szoba|ap||8|Kiss Zsigmond utca 22|6600||18t|15a|mo
+Holdfény Panzió|ap|||Arany János utca 8|6600||17i|185|mo

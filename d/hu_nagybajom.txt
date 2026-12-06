@@ -1,0 +1,5 @@
+@hu_nagybajom|46.2|17.3|hu|Nagybajom
+Bíbic Vendégházak|mh||6|Iskola köz 3-5|7561||1i4|1lh|o
+Csarnok kulcsosház|mh||1||||1nx|2a9|o
+Ciframalom|ch||||||1t7|18z|mo
+Kulcsosház|ch||||||21e|217|mo

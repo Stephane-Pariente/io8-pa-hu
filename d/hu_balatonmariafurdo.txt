@@ -1,0 +1,16 @@
+@hu_balatonmariafurdo|46.5|17.2|hu|Balatonmáriafürdő
+Arkánum Medhotel|h|||Vilma utca 38|8647||1l5|1a2|o
+Bél Mátyás Vendégház|mh||||||1jq|1b4|o
+Fekete Macska Panzió|mh||||||1jv|1b4|o
+Hullám Villa|h|3|||||1l9|1ce|o
+Miskolc város üdülője|mh||||||1lh|1at|o
+Mária Hotel|ah||||||1ls|1b8|o
+Napsugár Hotel|mh|||Vilma utca 1|8647||1l7|1b8|o
+Pelso Panzió|h|||Ady Endre utca 50|8647||1lk|19e|o
+Port panzió|mh||||||1l9|1em|o
+Regens Wagner Otthon, nappali intézmény és vendégház|mh|||Rákóczi utca 2|8647||1l7|1bq|o
+Viktor bor- és vendégház|mh|||Vilma utca 9|8647||1la|1ax|o
+Vilma vendégház|mh||||||1l7|1ao|o
+Kerti apartman|ap||||8648||1jl|1bq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ll|1at|mo
+Motel (nom non renseigné)|mo||||||1iv|1ah|mo

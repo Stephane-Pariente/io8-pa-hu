@@ -1,0 +1,5 @@
+@hu_abda|47.5|17.4|hu|Abda
+Fortuna vendégház|mh||||||1i9|136|o
+Panna vendégház|mh|||Szent István utca 12|9151||1hx|130|o
+Vendégház|mh||||||1hk|12n|o
+ZamoVelo|ah||||||1v2|1d5|o

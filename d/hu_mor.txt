@@ -1,0 +1,11 @@
+@hu_mor|47.2|18.0|hu|Mór
+Szolgáló Szeretet Háza|ah||10|Perczel Mór utca 10|8060||1cx|1k3|o
+Pischkóta Vendégház|mh||4||||1cm|1k2|o
+Bokodi vadászház.|mh||||||25y|1kr|o
+Grünfeld-kastély|h||||||184|un|o
+Malomerdő panzió|h||||||1p4|1vl|o
+Pedro turistaház|mh||||||1dt|1ml|o
+Vértes Tábor|mh||||||1ho|1zw|o
+Vörös Torony fogadó|mh||||||1cz|1hj|o
+Maison d'hôtes (nom non renseigné)|mh||||||1c7|1l9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c0|1n0|mo

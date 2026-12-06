@@ -1,0 +1,15 @@
+@hu_abadszalok|47.2|20.4|hu|Abádszalók
+Aranyhal Vendégház|mh||||||24i|1ke|o
+Hubertus vendégház|mh||||||2f6|1v3|o
+Kalandpark Vendégház|mh||||||2gr|1dc|o
+Kontra - Madarasi lakás|mh||||||255|1iw|o
+Malom Vendéglő|mh||||||1bi|1qo|o
+Szelíd Novella Vendégház|mh||||||2gs|1cr|o
+Szilvia Vendégház|mh||||||2gc|1c4|o
+Unicum Vendégház|mh|||Damjanich utca 10|5241||25s|1hv|o
+Chalet (nom non renseigné)|ch||||||2d3|x2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2f5|1v7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2h4|1dj|mo
+NAVOSZ üdülő|ch||||||2d7|xs|mo
+Szilvia II. Apartman|ap||||||2gh|1c8|mo
+Tisza-tó Apartmanpark|ap||||||2cv|y6|mo

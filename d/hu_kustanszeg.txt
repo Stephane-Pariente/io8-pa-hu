@@ -1,0 +1,6 @@
+@hu_kustanszeg|46.6|16.5|hu|Kustánszeg
+Erdei Pihenőcentrum|mh||||||1kl|170|o
+Göcsej-Gyöngye Vendégház|mh|||Dessewffy utca 11|8919||1ct|1an|o
+Göcsej-szíve Vendégház|mh|||Dessewffy utca 11|8919||1cv|1ag|o
+Muskántlis Kustánház|mh|||Rákóczi Ferenc utca 9|8919||1dw|1cc|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1gn|1ek|mo

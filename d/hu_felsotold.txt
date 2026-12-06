@@ -1,0 +1,9 @@
+@hu_felsotold|47.8|19.4|hu|Felsőtold
+Cserhát Vendégház|mh|||Széchenyi utca 15|3067||1ak|1m3|o
+Felső Fogadó|mh|||Széchenyi utca 21|3067||1ap|1m6|o
+Lugas Vendégház|mh|||Kossuth utca 10|3067||1am|1mf|o
+Szent Imre-kápolna|mh|||Széchenyi utca 12|3067||1at|1m0|o
+Toldi Vendégház|mh|||Széchenyi utca 25|3067||1as|1m5|o
+Farkaskútvölgy|ch||||||1dy|1j7|mo
+Kárpát-ház|ch||||||1dw|1ja|mo
+Lomb-ház|ch||||||1ds|1jz|mo

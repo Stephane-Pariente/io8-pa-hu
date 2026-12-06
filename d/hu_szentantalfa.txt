@@ -1,0 +1,4 @@
+@hu_szentantalfa|46.8|17.5|hu|Szentantalfa
+Villa Alexandra|mh||6|Barcfa dűlő|8272||wo|1d2|o
+Dobosi Birtok étterem és borbár|mh|||Rizling utca 8|8272||u2|1dk|o
+Zsóka fogadója|mh|||Fő utca 33|8272||vn|1c9|o

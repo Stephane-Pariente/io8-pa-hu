@@ -1,0 +1,3 @@
+@hu_csevharaszt|47.1|19.2|hu|Csévharaszt
+INSZE tábor|mh|||Farkasordító dűlő|2212||1dj|1a2|o
+Kerpner Udvarház|h|||Farkasordító dűlő|2212||1c0|1dk|o

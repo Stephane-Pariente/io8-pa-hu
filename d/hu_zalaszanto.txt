@@ -1,0 +1,5 @@
+@hu_zalaszanto|46.7|17.0|hu|Zalaszántó
+Kék Pitypang Vendégház|mh|||Fő utca 19|8353||1fj|1r1|o
+Zöldvendégház|mh|||Ádám utca 34|8353||1gw|1pz|o
+Öreghegyi Apartman|mh|||Fő utca 10|8353||1f6|1r6|o
+Öreghegyi Appartmanok|mh||||||1i8|1e6|o

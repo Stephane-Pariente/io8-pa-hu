@@ -1,0 +1,2 @@
+@hu_pogany|45.8|18.1|hu|Pogány
+Zsályaliget Hotel|h|||Zsályaliget|7666||1hp|18e|o

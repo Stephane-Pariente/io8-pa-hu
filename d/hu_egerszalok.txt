@@ -1,0 +1,50 @@
+@hu_egerszalok|47.7|20.2|hu|Egerszalók
+Villa Cuvée|mh||21|Fenyves utca 3-9|3394||19d|yx|o
+Villa Apartmanház|h|3|19|Thermál kemping sor 2|3394||165|zh|o
+Andrea Vendégház|mh|||Laskó út 6|3394||1bn|xw|o
+András Apartmanházak|mh|||Jókai Mór utca 5|3394||19w|xe|o
+Anna Vendégház|mh|||Széchenyi István út 25|3394||1b8|y6|o
+Borozók Vendégháza|mh|||Ady Endre út 20|3394||1ay|ys|o
+Csillagfény Vendégház|mh|||Széchenyi István út 82|3394||19t|wx|o
+D&A Apartman|mh|||Forrás utca 3|3394||177|10d|o
+Diána Apartman|mh|||Széchenyi István út 17|3394||1bb|ye|o
+Fekete Rigó Vendégház|mh|||Ady Endre út 66|3394||1a0|ze|o
+Forrás Vendégház|mh|||Ady Endre út 34-36|3394||1ai|yx|o
+Gerendás Vendégház|mh|||Kossuth Lajos utca 90|3394||1de|xx|o
+Gábor Vendégház|mh|||Sarló utca 18|3394||1bq|yd|o
+Gólyafészek Vendégház|mh|||Széchenyi István út 15|3394||1bc|yg|o
+Harangláb Vendégház|mh|||Kossuth Lajos utca 57|3394||1cf|yo|o
+Harmony|mh||||||1c9|ys|o
+István Vendégház|mh|||Ady Endre út 29|3394||1ad|yw|o
+Katimama Vendégház|mh|||Kossuth Lajos utca 45|3394||1c4|yq|o
+Kohári Pincészet Vendégház|mh|||Külső sor 1|3394||1a0|w9|o
+Kohári Vendégház|mh|||Dolgozó út 33|3394||1ac|ww|o
+Krisztina Vendégház|mh|||Laskó út 2|3394||1bk|xx|o
+Kék Laguna Apartmanok|mh|||Széchenyi István út 44|3394||1as|xn|o
+Margaret Vendégház|mh|||Sarló utca 11|3394||1c3|y9|o
+Molnár Vendégház|mh|||Széchenyi István út 54|3394||1am|x7|o
+Mónika Vendégház|mh|||Ady Endre út 12|3394||1b3|ym|o
+Napfény Vendégház|mh|||Sarló utca 23|3394||1bt|y9|o
+Napsugár Vendégház|mh|||Ady Endre út 58|3394||1a7|z7|o
+Oázis Vendégház|mh|||Széchenyi István út 72|3394||1a2|ws|o
+Patakpart Vendégház|mh|||Béke utca 12|3394||1ag|xq|o
+Petrény Borpanzió|mh|||Ady Endre út 11|3394||1av|yr|o
+Piroska Vendégház|mh|||Ady Endre út 42|3394||1ae|z1|o
+Saliris Resort - Spa Conference Hotel|h||||||16s|11o|o
+Shiraz Hotel|h|4||Széchenyi István út 31|3394||1b6|xy|o
+St. Gergely Vendégház|mh|||Ady Endre út 30|3394||1ao|yx|o
+Thermal Park|h|4||Thermál kemping sor 1-3|3394||16d|zm|o
+Tündérliget Panzió|h|||Széchenyi István út 4|3394||1bf|yv|o
+Vadásztanya Fogadó|mh|||Széchenyi István út 18|3394||1b8|yi|o
+Varga Borbarát Vendégház|mh|||Dolgozó út 5|3394||1ak|yf|o
+Vintiamo Apartmanok|mh|||Ifjúság utca 12|3394||1a4|yk|o
+Zöld Sziget Üdülőház|mh|||Ady Endre út 52|3394||1ad|z3|o
+Fecskefészek Vendégház|ch|||Fecske utca 34|3394||19m|11k|mo
+HamvasDomb Vendégház|ch|||Sáfrány utca 17|3394||1b7|zc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a9|wu|mo
+R-Relax Vendégház|ch|||Sáfrány utca 27|3394||1b3|zp|mo
+Sweet Life Wellness Apartments|ap||||||1az|xv|mo
+Villa Venezia Vendégház|ch|||Fecske utca 37|3394||19n|11d|mo
+Zöld Terasz Vendégház|ch|||Rigó utca|3394||19b|11s|mo
+Ámbitus-ház|ch|||Sáfrány utca 36/A|3394||1au|10l|mo
+Öreghegy Vendégház|ch|||Galamb utca 39|3394||19j|11v|mo

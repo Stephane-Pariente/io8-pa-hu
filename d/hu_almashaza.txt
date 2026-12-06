@@ -1,0 +1,5 @@
+@hu_almashaza|46.7|16.8|hu|Almásháza
+Almásháza Panzió|mh||||||13f|1wz|o
+Almáskert Vendégház|mh|||Béke utca 9|8935||13f|1wx|o
+Kastélyszálló|h||||||tc|1gb|o
+Kék Madár Vendégház|mh||||||170|1of|o

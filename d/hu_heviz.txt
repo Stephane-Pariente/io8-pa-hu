@@ -1,0 +1,55 @@
+@hu_heviz|46.6|17.0|hu|Hévíz
+Lotus Therme Hotel & Spa|h|5|232|Lótuszvirág utca 1|8380||1dv|1ib|o
+Aquamarin Hotel|h|3|96|Honvéd utca 14|8380||1gk|1ew|o
+Gabi Villa|mh||4|Zrínyi Miklós utca 17|8380||1hf|1fj|o
+Anna Vendégház|mh||||||1gv|1eq|o
+Apart Hotel|h|||Erzsébet királyné utca 19|8380||1gd|1gr|o
+Bonvital Wellness & Gastro Hotel Hévíz|h|||Rákóczi utca 16-18|8380||1ge|1gk|o
+Brill apartmanház|mh||||||1dt|1gl|o
+Bötös Villa|mh||||||1gs|1gh|o
+CE Hotel FIT|h|||Kossuth Lajos utca 76|8380||1eb|1gb|o
+Centrum Hotel|h|||Jókai utca 4|8380||1h6|1gj|o
+Ensana Thermal Aqua|h|||Kossuth Lajos utca 13|8380||1ej|1gh|o
+Ensana Thermal Hévíz|h|||Kossuth Lajos utca 9|8380||1fy|1fy|o
+Europa Hotel Fit|h|||Jókai utca 3|8380||1hc|1gr|o
+Feng Shui Wellness Apartmanház|h|||Vörösmarty utca 22|8380||1g4|1ee|o
+Ferenc Vendégház|mh|||Kisfaludy utca 54|8380||1hy|1df|o
+Guszti Villa|mh|||Széchenyi utca 18|8380||1h1|1gg|o
+Gyula Villa|h||||||1gt|1g4|o
+HUNGUEST Hotel Helios***superior|h||||||1e5|1fg|o
+Holiday Club Apartman Hotel Hévíz|ap|||Vajda Ákos utca 3|8380||1h0|1ep|o
+Hotel Erzsébet|h|3|||||1gk|1gu|o
+Hotel Kalma|h|3||Rákóczi utca 12|8380||1gk|1gj|o
+Hotel Majerik|h|3||Kölcsey Ferenc utca 6|8380||1gr|1gz|o
+Hotel Napsugár|h|3||Tavirózsa utca 3|8380||1et|1fv|o
+Hévíz|mh||||||1gu|1g8|o
+Hévízí Tópark Panzió II + III|h||||||1fj|1fr|o
+Kis Helikon Residence Hotel|h|||Kossuth Lajos utca 72|8380||1eg|1g8|o
+Kővirág Apartman|mh||||||1gg|1dp|o
+Lila és Limetta apartmanok|mh||||||1dg|1gw|o
+NaturMed Hotel Carbona****|h|4||Attila utca 1|8380||1h9|1g8|o
+Palace Hotel Hévíz|h|||Rákóczi utca 1|8380||1gv|1gn|o
+Pannon Hotel|h||||||1gw|1fm|o
+Panoráma Hotel|h|||Petőfi Sándor utca 9|8380||1gh|1ge|o
+Park Hotel|h|||Petőfi Sándor utca 26|8380||1g9|1ga|o
+Szent Kristóf Szálloda|h||||||1gv|1gt|o
+Toldi Panzió Hévíz|mh||||||1g3|1dt|o
+Villa Amphora|h||||||1gs|1g8|o
+Water Lily Boutique B&B|mh|||Arany János utca 13|8380||1g4|1du|o
+Ágnes Hotel|h|||Honvéd utca 7|8380||1g9|1f4|o
+Állami Egészségügyi Központ Hévízi Rehabilitációs Intézete|h|||Kossuth Lajos utca 7|8380||1gb|1fo|o
+Abolem villa|ch||||||1fa|1fx|mo
+Aguszin Apartmán|ch||||||1ju|1h2|mo
+Appartement touristique (nom non renseigné)|ap|||Fecske utca 22|8380||1ir|1er|mo
+Aranyhal Apartman|ap|||Széchenyi utca 37|8380||1gp|1ef|mo
+Betti Apartman|ch||||||1jz|1h3|mo
+Chalet (nom non renseigné)|ch||||||1fl|1fr|mo
+Hévíz Springs City Central Apartments|ap|4|||||1fq|1fh|mo
+Hôtel (nom non renseigné)|h||||||1fx|1fx|mo
+Kaktusz Villa|ap|||Attila utca 116|8380||1jl|1h6|mo
+Korona Etterem & Panzio|ap|||Széchenyi utca 43|8380||1go|1e9|mo
+Nexu|ap||||||1gv|1ee|mo
+Nymphaea ház|ch||||||1fl|1fr|mo
+Spa Residence Carbona 101 & 307|ap||||||1h1|1g9|mo
+Takács apartmanház|ap||||||1he|1dn|mo
+Villa Ladver|ch||||||1jw|1h3|mo

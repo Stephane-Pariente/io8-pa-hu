@@ -1,0 +1,26 @@
+@hu_morahalom|46.0|19.7|hu|Mórahalom
+Colosseum Hotel|h||82|Millenniumi sétány 4-6|6782||1om|1g8|o
+Csodarét Kúria|mh||6|65|6782||1hm|13u|o
+Szélkakas Vendégház|mh||4|Bartók Béla utca 31|6782||1n0|1cn|o
+Abigél Apartmanház|mh||3|Béke utca 30|6782||1n4|1fp|o
+Belvárosi Vendégház|mh|||Szegedi út 16|6782||1o1|1ga|o
+Borostyán Vendégház|mh|||Szegedi út 27|6782||1o9|1ep|o
+Elixír Hotel|h|||Millenniumi sétány 2|6782||1oi|1gb|o
+Jázmin Vendégház|mh|||Szabadság utca|6782||1oc|1h3|o
+Laura Apartmanház|mh|||Tanács utca 6|6782||1lm|1ey|o
+Orchidea Vendégház|mh|||Dózsa György utca 2|6782||1o4|1fu|o
+Platán Vendégház|mh||||||1o2|1g5|o
+Páva Vendégház|mh|||10/a|6782||1os|182|o
+Sissy Vendégház|mh|||Szegedi út 9|6782||1o7|1fe|o
+Sétány apartman|h|||István király út 6|6782||1nx|1ht|o
+Thermal Panzió|h|3||Szegedi út 1/B|6782||1o7|1g5|o
+Zamina Apartman|mh|||Szegedi út 22|6782||1o3|1fw|o
+Akácvirág & Lilaakác Apartman|ap|||Röszkei út 14a|6782||1nl|1gx|mo
+Bivaly rezervátum|ch||||||1mr|1yu|mo
+Centrum apartman|ap||||||1nx|1hy|mo
+Kristály Apartman|ap||||||251|1fk|mo
+Miraggio Apartmanház|ap|||Délibáb utca 32|6782||1ob|1i9|mo
+Motel (nom non renseigné)|mo|||Szabadság utca 34|6782||1o5|1hb|mo
+Nagyszéksósi Kulcsosház|ch|||155|6782||1mw|1wz|mo
+Relax Apartmanház|ap|||Rigó utca 5|6782||1ph|1fi|mo
+Tündérrózsa apartman|ap||||||1mp|1x9|mo

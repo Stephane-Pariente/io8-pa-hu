@@ -1,0 +1,7 @@
+@hu_kakucs|47.1|19.2|hu|Kakucs
+Deák Udvarház|h|||Kökényes utca 4|2366||16f|1gd|o
+Doresz Wellness Hotel|h||||||vr|1hz|o
+Hotel Krisztina|mo||||||11j|1vy|o
+Muskátli Motel|mo|||405-ös főút 12 km|2367||13k|1u6|o
+Muskátli motel|mo||||||11u|1w5|o
+Vánkos és Eszcájg|h||||||x6|1h3|o

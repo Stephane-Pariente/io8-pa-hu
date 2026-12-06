@@ -1,0 +1,4 @@
+@hu_dunafalva|45.9|18.6|hu|Dunafalva
+Farkas Vendégház|mh|||Dózsa György utca 19|6513||1dv|1bd|o
+Florentia Vendégház|mh|||Park utca 6|6513||1f5|1b0|o
+Fodor Ház|mh|||Park utca|6513||1ew|1ba|o

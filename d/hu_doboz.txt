@@ -1,0 +1,8 @@
+@hu_doboz|46.5|21.0|hu|Doboz
+Bodor porta|mh||4|Batthyány utca 1|5624||1ta|1wc|o
+Dalerd|mh||||||1l7|21m|o
+Fater Motel|mh||||||1k4|23l|o
+Hársfa Vendégház|mh||||||1rm|1v1|o
+Mókus csárda|mh||||||1ff|1ia|o
+Vadász panzió|mh|||Körösbalpart 36|5624||1pl|1ob|o
+Chalet (nom non renseigné)|ch||||||1l5|21g|mo

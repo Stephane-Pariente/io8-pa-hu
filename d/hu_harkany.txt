@@ -1,0 +1,34 @@
+@hu_harkany|45.7|18.0|hu|Harkány
+Hamarics vendégház|mh||3|48-as tér 9|7815||15e|1wh|o
+Alcatraz Apartman|mh|||Bezerédi utca 2|7815||17i|1r9|o
+Arborétum Hotel|h|||Siklósi utca 21|7815||16b|1xe|o
+Ciklámen társasüdülő|mh||||||16q|1vn|o
+Clubhotel Siesta|h||||||165|1tb|o
+Csicseri vendégház|mh||||||1d1|16g|o
+Dráva Hotel Thermal Resort|h|4||Bartók Béla utca 1|7815||16v|1uh|o
+Erkel F. társasüdülő|mh||||||16v|1vk|o
+Fasor üdülő|h|||Bartók Béla utca 2|7815||16x|1v6|o
+Harkány Psoriasis Centrum|h||||||15j|1tz|o
+HolidayHouse Apartment|mh||||||15w|1xe|o
+Hotel Korona Thermal|h|||Bajcsy-Zsilinszky Endre utca 3|7815||16c|1v6|o
+Hotel Lidia|h||||||16m|1t0|o
+Hotel Schafer|h||||||173|1su|o
+Jókai ApartmentHouse|mh|||Jókai Mór utca 16|7815||15l|1wz|o
+Kiadó szoba|mh||||||156|1v5|o
+Krémer-Ház|mh|||Fürdő utca 140|7815||14m|1xg|o
+Kálmán nyaraló|mh|||Jókai Mór utca 22|7815||15n|1x2|o
+Menta Apartman|mh||||||15k|1sh|o
+Nefelejcs vendégház|mh||||||1d0|16n|o
+Olimpia társasüdülő|mh||||||16r|1vi|o
+Oázis Apartman|ah|||Ady Endre utca 8/B|7815||15k|1vc|o
+Park Hotel Harkány|h|||Bajcsy-Zsilinszky Endre utca 5-7|7815||16j|1v1|o
+Pepe Panzió|mh||||||14l|1vt|o
+Thermal Hotel Harkány|h|||Járó József utca 1|7815||17q|1v1|o
+Túraállomás 72/706435|mh||||||s9|22p|o
+Xavin Hotel|h||||||16j|1t2|o
+Átrium Hotel, Étterem|h||||||15k|1tg|o
+Égerliget Vendégház|mh|||Berek utca 44|7815||159|1y2|o
+Appartement touristique (nom non renseigné)|ap||||||15h|1vg|mo
+Chalet (nom non renseigné)|ch|||Homok utca 59|7815||14q|1z8|mo
+Lila Ház|ap|||Bajcsy-Zsilinszky Endre utca 11/A|7815||173|1ul|mo
+Maison d'hôtes (nom non renseigné)|mh|||Béke utca 4|7815||15u|1x3|mo

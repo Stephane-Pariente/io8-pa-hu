@@ -1,0 +1,11 @@
+@hu_davod|45.8|18.7|hu|Dávod
+Pipacsos Pihenőház|mh||2|Dózsa György utca 75|6524||1hs|1n6|o
+Füzes-parti Tanya|mh||||||1uz|1gg|o
+Horgász-lak Vendégház|mh||||||1tc|1ip|o
+Hotel Fortuna|h|||Rákóczi Ferenc utca 55|6524||1ki|1j7|o
+Hotel Fortuna Étterem|h|4||Rákóczi Ferenc utca 55|6524||1kk|1j3|o
+Ponty-Lak Vendégház|mh|||Gárdonyi Géza utca 4|6524||1lr|1jj|o
+Ponty-Poronty Vendégház|mh||||||1tg|1iy|o
+Sanyesz Vendégház|mh|||Szent István utca 34|6524||1jb|1mt|o
+Varga Vendégház|mh|||Madách Imre utca 5|6524||1ki|1ir|o
+Fészek Apartman|ap||2|Petőfi Sándor utca 15|6524||1id|1np|mo

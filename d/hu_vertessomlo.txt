@@ -1,0 +1,8 @@
+@hu_vertessomlo|47.3|18.2|hu|Vértessomló
+Beatrix vendégház|mh||||||1f4|w2|o
+Czermann Panzió és étterem|mh||||||1gr|wz|o
+Gubicza Vendégház|mh|||Rákóczi Ferenc utca 34|2823||1me|19x|o
+Kata panzió|mo||||||1dh|xm|o
+Kati vendégház|h||||||1qp|su|o
+Kolostor szálló|h||||||1in|129|o
+Margó Panzió|mh||||||1n0|19u|o

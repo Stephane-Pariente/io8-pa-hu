@@ -1,0 +1,15 @@
+@hu_szigliget|46.6|17.3|hu|Szigliget
+Krisztina Vendégház|mh||2|Aranykagylói út 35|8264||1gp|13k|o
+Aranykagyló 36|mh|||Aranykagylói út 36|8264||1go|13y|o
+Guns pince|mh||||||1ky|17o|o
+Jani Gyula|mh||||||1iq|14d|o
+Janka apartman|mh||||||1j7|10v|o
+Mandulakert Vendégház|mh||||||1jp|11c|o
+Napsugár Vendégház|mh||||||1j2|10t|o
+Nyíregyházi gyermeküdülő|mh||||||1hg|112|o
+Sziklakert panzió|h|||Kossuth Lajos utca 138|8264||1hy|10d|o
+Üdülő tábor|mh||||||1iu|14b|o
+Vasvári Vendégház|ch||3||||1iw|116|mo
+Fehér Bárány Apartman|ap||||||1jp|11f|mo
+Liget Apartmanház|ap||||||1j7|10n|mo
+Villa Kabala|ch|||Kamonkői út 40|8264||1hd|13f|mo

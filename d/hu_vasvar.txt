@@ -1,0 +1,10 @@
+@hu_vasvar|46.9|16.6|hu|Vasvár
+Csurgóparti Vendégház|ah||||||1f4|1xx|o
+Fogadó|mh||||||11w|245|o
+Greffer Lászlóné magánszállás|mh||||||179|1ki|o
+Szentkút Patak Szálló|h|||Dr. Tretter László utca 8|9800||15q|1it|o
+Turista ház és kápolna|ah||||||zw|132|o
+Vaskapu Fogadó|h||||||15h|1iz|o
+Vendégház|mh||||||17r|rw|o
+Wagner Lovaspanzió és Étterem|ah||||||1fb|20g|o
+Zarándokszállás|mh||||||15d|1j9|o

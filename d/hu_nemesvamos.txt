@@ -1,0 +1,5 @@
+@hu_nemesvamos|46.9|17.7|hu|Nemesvámos
+Fatima Vendégház|ah||5|Fészek utca 5|8248||166|1dk|o
+Borcsi Panzió és söröző|mh||||||118|1ix|o
+Sportistálló|mh||||||18l|191|o
+Vámosi vendégház|mh|||Kossuth Lajos utca 364|8248||15f|1dj|o

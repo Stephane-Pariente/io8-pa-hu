@@ -1,0 +1,9 @@
+@hu_kishuta|48.3|21.3|hu|Kishuta
+Gabi Vendégház|mh|||Szuhavölgy utca 12|3994||17o|1e0|o
+Huta Vendégház|mh|||Szuhavölgy utca 69|3994||17p|1dl|o
+Jager vendégház|mh|||Szuhavölgy utca 67|3994||189|1d6|o
+Szuha Panzió|mh||||||19n|19n|o
+Vadrózsa Vendégház|mh||||||17i|1dd|o
+Fanni Vendégház|ch|||Kossuth Lajos utca 72|3994||12x|1ff|mo
+Kishuta kulcsosház|ch||||||17m|1di|mo
+Sompatak Vendégház|ch|||Kossuth Lajos utca 12|3994||17c|1el|mo

@@ -1,0 +1,23 @@
+@hu_poroszlo|47.5|20.5|hu|Poroszló
+Pipacs Vendégház|mh||10|Üdülősor 3|3388||11f|135|o
+Akác apartman|mh||||||15t|17u|o
+Anser vendégház|mh|||Sárgapart út 13-15|3388||121|12d|o
+Erika vendégház|mh||||||135|14m|o
+Fűzfa Hotel és Pihenőpark|h||||||15p|1bp|o
+Fűzfa Pihenőpark|h||||||15p|1bq|o
+Gabi Panzió|mh||||||12y|15r|o
+Grevia apartman|mh||||||148|16e|o
+Ibolya vendégház|mh||||||14v|151|o
+Jégmadár apartman|mh||||||15x|17p|o
+Lepkés vendégház|mh||||||14e|17m|o
+Piros Ponty falusi vendégház|mh||||||13f|15c|o
+Strand vendégház|mh||||||143|17b|o
+Szúcs vendégház|mh||||||150|15k|o
+Thermal Kastély|h||||||13e|13q|o
+Vadvirág panzió|mh|||Tompa Mihály utca 14|3388||145|13y|o
+Viktor vendégház|mh||||||15j|1aq|o
+Zserbó vendégház|mh||||||14n|15u|o
+Arany Tisza Apartmanház|ch||||||13p|12m|mo
+Nagy Ho-Ho Vendégház|ch||||||13h|14j|mo
+Nagymama Vendégháza|ch||||||155|177|mo
+Nyárfa Kemping|ch||||||11l|13e|mo

@@ -1,0 +1,3 @@
+@hu_berente|48.1|20.5|hu|Berente
+Relax Center Hotel|h||60|Ipari út 13|3704||10h|1g1|o
+Hotel Fremon|h||||||10j|1fn|o

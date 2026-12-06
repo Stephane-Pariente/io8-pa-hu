@@ -1,0 +1,28 @@
+@hu_balatonszemes|46.6|17.6|hu|Balatonszemes
+Platán Üdülőház|mh||25|Petőfi Sándor utca 8|8636||1mm|1dp|o
+Blue Bike Hostel|ah|||Ady Endre utca 1/D|8636||1mt|1bv|o
+BÉ-CY Villa|mh|||Kikötő utca 1|8636||1mm|1bn|o
+Csillag Vendégház|mh|||Vörösmarty utca 14|8636||1kn|1ba|o
+Csillag Villa|mh|||Csillag utca 28|8636||1kz|1be|o
+EMI Vendégház|mh|||Bajcsy-Zsilinszky utca 72|8636||1l4|1ao|o
+Európa Apartmanház|mh|||Bem József utca 10|8636||1m5|1fx|o
+Fasor Vendégház|mh|||Szabadság utca 72|8636||1mh|1d7|o
+Garden Panzió|mh||||||1nb|1eo|o
+Marton Ház|mh||||||1li|1aa|o
+Rajczi Panzió Ádám Vendégház|mh|||Fő utca 68|8636||1m4|1c8|o
+Sam Ash Vendégház|mh|||Bocskai István utca 12/A|8636||1ki|1b1|o
+Szemes Vendégház|mh||||||1ms|1dx|o
+Szinbád Wellness Hotel|h||||||1mm|1ek|o
+Balatom|ap|||Széchenyi utca 54|8636||1jk|1ds|mo
+Balatonszemesi Beach Club Üdülőház és Camping|ap|||Fő utca 42-44|8636||1lq|1co|mo
+Beach Resident|ap||||||1jw|12x|mo
+Chalet (nom non renseigné)|ch||||||1jr|11u|mo
+Era Apartman|ap|||Tűzoltó utca 36|8636||1m9|1cg|mo
+House4U|ap|||Tűzoltó utca 22|8636||1m6|1cv|mo
+Hôtel (nom non renseigné)|h|||Ady Endre utca 31|8636||1np|1ej|mo
+Kati néni Apartmanja|ap|||Szabadság utca 30|8636||1lw|1ds|mo
+Kenge Apartman|ap|||Sport utca 34|8636||1lb|1bl|mo
+Kikötő Sétány Apartman III.|ap|||Kikötő utca 3/3|8636||1mq|1b4|mo
+Pusztai apartmanok|ap|||Kisfaludy utca|8636||1mb|1c9|mo
+Reider Beach|ap|||Lellei utca 4|8636||1iv|zo|mo
+Szederszem Apartman|ap|||Szeder utca 20|8636||1ks|19s|mo

@@ -1,0 +1,5 @@
+@hu_somloszolos|47.0|17.2|hu|Somlószőlős
+Horka-Somló Vendégház|mh|||Kossuth Lajos utca 25|8483||1dl|15y|o
+Ludas fogadó|mh||||||1sb|17f|o
+Somlói Sellő Vendégház|mh|||Kossuth Lajos utca 22|8483||1dm|162|o
+Appartement touristique (nom non renseigné)|ap|||Kossuth Lajos utca 186|8483||1ao|18s|mo

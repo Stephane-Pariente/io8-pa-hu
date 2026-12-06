@@ -1,0 +1,9 @@
+@hu_kaszo|46.1|17.0|hu|Kaszó
+Kaszó Vadászház és Üdülő|h||20|1|7564||1pf|1q9|o
+Villa Kazaw|mh||5||7564||1pc|1pn|o
+Deer Forest Residence|mh|||24/2|7564||1pi|1pa|o
+Forest Cottage Kaszó|mh||||7564||1pb|1pc|o
+Lord Panzió|h||||||tj|15p|o
+Tölgyfa Vendégházak|mh|||23/6|7564||1pd|1p5|o
+Erdei lak|ch||2||7564||1pk|1q2|mo
+Kaszói Apartmanok|ap||2|8|7564||1p5|1pp|mo

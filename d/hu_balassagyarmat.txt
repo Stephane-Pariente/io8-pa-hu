@@ -1,0 +1,15 @@
+@hu_balassagyarmat|47.9|19.1|hu|Balassagyarmat
+Cédrus Club Hotel|h|||Luther utca 2|2660||1d4|1i2|o
+Fenyvesi Vendégház|mh|||Széchenyi utca 2|2660||1cq|1fz|o
+Ipoly Party-ház|mh||||||1ef|1hp|o
+Kolping erdei ház|mh||||||101|11m|o
+Nyírjes Vendégház|mh|||Fenyves utca 46|2660||16k|1dp|o
+Nyírjesi Gátőrház|mh||||||164|1ct|o
+Nyírjesi Házikó|mh|||Tópart utca 11|2660||16f|1cq|o
+Szabó József Tanulmányi Ház|ah|||Luther utca 4|2660||1d4|1i6|o
+Szontágh Pál u. 10|mh||||||1d8|1lp|o
+Sztár Motel és Étterem|mo|||Kóvári út 12|2660||1bw|1e5|o
+Tó kincse vendégház|mh|||Tópart utca 14|2660||16d|1ct|o
+Tóvidéki Kisház Nyírjes|mh|||Fenyves utca 3|2660||16r|1ci|o
+Zöldkapu Vendégház|mh|||Bercsényi utca 5|2660||1di|1g8|o
+Gösser Club Panzió|ap|||Teleki László utca 14|2660||1d5|1hy|mo

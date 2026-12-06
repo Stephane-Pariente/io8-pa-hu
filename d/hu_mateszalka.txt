@@ -1,0 +1,4 @@
+@hu_mateszalka|47.8|22.1|hu|Mátészalka
+Hubertusz Panzió|mh|||Baross László utca 31|4700||13r|1md|o
+Nefelejcs Panzió|mh|||Ipari út|4700||16h|1k8|o
+Maison d'hôtes (nom non renseigné)|mh||||||xe|1aa|mo

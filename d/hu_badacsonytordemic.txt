@@ -1,0 +1,4 @@
+@hu_badacsonytordemic|46.6|17.3|hu|Badacsonytördemic
+Berkes Vendégház és Borozó|mh||||||1hh|1d8|o
+Kele Vendégház|mh||||||1lj|1b0|o
+Panoráma Nyaraló|ap|||Orgona utca 31|8263||1in|1e0|mo

@@ -1,0 +1,4 @@
+@hu_szalkszentmarton|46.8|18.9|hu|Szalkszentmárton
+Szalki fogadó|mo|2|10|Hősök tere 16|6086||1fj|ty|o
+Zarándokszállás|mh||||||1oy|1kb|o
+ÁGOTA Falva|ah||||||1ax|1se|o

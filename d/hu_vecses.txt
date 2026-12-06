@@ -1,0 +1,18 @@
+@hu_vecses|47.3|19.1|hu|Vecsés
+ibis Styles - Budapest Airport Hotel|h|3|145|Airport Terminal 2|2220||106|194|o
+Airport Glossel Panzio|mh|||Telepi út 9|2220||uj|1bm|o
+Airport Hotel Budapest|h|||Lőrinci utca 130/A|2220||vp|143|o
+Airport Hotel Stáció|h|||Széchenyi utca 20|2220||s8|14f|o
+Budapest Airport Almáskert Panzió|h||||||to|zf|o
+Hargita panzió|mh||||||tc|19o|o
+Hotel Ferihegy|h|||Üllői út 809/B|2220||y7|114|o
+Károly centrál 75 Panzió|h||||||ua|1dp|o
+Leila-vendégház|mh||||||u3|1cg|o
+NOA Panzió|h||||||t4|125|o
+Sarokház Panzió|h|||Üllői út 845|2220||xq|12l|o
+SasSzirt Panzio|mh|||Telepi út 9|2220||ul|1bn|o
+Tenisz Apartment|mh|||Üllői út 841|2220||xu|12c|o
+Vándor fogadó|h||||||ud|1dk|o
+Airport Jazmin Guesthouse|ap|||János utca 16/a|2220||uy|1a2|mo
+Airport17 B&B|ap|||Álmos utca 54|2220||w9|177|mo
+Night & Flight Airport Apartman|ap|||Hunyadi János utca 18|2220||vk|17e|mo

@@ -1,0 +1,3 @@
+@hu_agfalva|47.5|16.4|hu|Ágfalva
+Vadvirág|h|||Magyar utca 25|9423||1g6|ss|o
+Ágfalvi|mh|||Lépesfalvi utca 16|9423||1h6|uz|o

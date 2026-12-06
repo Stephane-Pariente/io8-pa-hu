@@ -1,0 +1,9 @@
+@hu_szecseny|47.9|19.4|hu|Szécsény
+Agro Hotel|h||||||1ea|ws|o
+Bástya Panzió|mh||||||1ej|xb|o
+Folyóka vendégház|mh||||||26y|1ub|o
+Major Hotel és Apartmanház|h||||||1gl|yw|o
+Matula vendégház|mh|||Fő út 62|3170||1jw|19b|o
+Márta vendégház|mh|||Batthyány út 11|3170||1fr|yv|o
+Tarnócz vendégház|mh||||||2m3|1r8|o
+Piliny Pihenő Centrum|ap||3||||1us|1jj|mo

@@ -1,0 +1,6 @@
+@hu_somoskoujfalu|48.0|19.6|hu|Somoskőújfalu
+Mountain House|mh||2|Nyuszi sétány 25|3121||138|1ol|o
+Karancslak vendégház|mh||||||1h2|13s|o
+Karancsvölgye Pihenőház|mh||||||1go|1by|o
+Somosi Fogadó|h|||Somosi út 188|3121||191|1pe|o
+Vargánya vendégház|mh||||||17w|1qj|o

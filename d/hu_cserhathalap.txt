@@ -1,0 +1,3 @@
+@hu_cserhathalap|47.8|19.2|hu|Cserháthaláp
+Nagyhaláp Vendégház|mh|||Fő út 54|2694||1e9|1cr|o
+Palóc Porta Vendégház|mh|||Fő út 22|2694||1eq|1c3|o

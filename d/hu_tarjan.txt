@@ -1,0 +1,11 @@
+@hu_tarjan|47.4|18.3|hu|Tarján
+Sancho|ah||8||||1mu|1k0|o
+Werli Residenz|h||8|Csalogány utca 13/A|2831||1lg|1ml|o
+Blanka apartan és Szent Jakab zarándokszállás|mh|||Rózsa utca 35|2831||1ku|1l8|o
+Bodzaház Apartman|mh||||||1mf|1l6|o
+Kenderesi szállás|mh||||||1kc|1ob|o
+Lindenhof Apartman|mh||||||1mm|1mr|o
+Rózsa Strasse|mh||||||1l5|1lo|o
+Sport Hotel|mo||||||1vm|1ov|o
+Sziget Panzió és Vendéglő|mh|||Kossuth Lajos tér 22|2831||1lz|1kn|o
+Chalet (nom non renseigné)|ch||||||1hi|1i3|mo

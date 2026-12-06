@@ -1,0 +1,13 @@
+@hu_siklos|45.7|18.1|hu|Siklós
+Aralica parasztház|mh||2|Csukmadűlő|7800||1bq|1i0|o
+Joóreménység Vendégház|mh||2|Stefán Sztiljanovity köz 1|7800||16o|1jy|o
+Brigadéros|mh||||||163|1il|o
+Erzsike vendégház|mh|||Harkányi út 5/B|7800||181|1fg|o
+HAnd Birtok|mh||||||1c7|1mr|o
+Hotel Castello|h|4||Baross Gábor utca 8|7800||15d|1il|o
+Mária-ház (zarándokszállás)|mh||||||1dm|1c9|o
+Weidl vendégház|mh||||||181|1fd|o
+Zarándokszállás|mh||||||1dg|1cy|o
+R1 Rolléder Apartmanház|ap||6|Felszabadulás utca 65|7800||17n|1he|mo
+Fecskefészek Apartman|ap|||Felszabadulás utca|||16x|1id|mo
+Két Sirály Apartman|ap|||Mária utca 8|7800||16z|1j7|mo

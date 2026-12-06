@@ -1,0 +1,7 @@
+@hu_cserkeszolo|46.7|20.0|hu|Cserkeszőlő
+Aqua-Lux*** Wellness Hotel|h|3||Fürdő utca 27|5465||19m|1km|o
+Aqua-Spa**** - Konferencia és Wellness Hotel|h|4||Thermál út 1|5465||193|1jw|o
+Csipkeház Apartman|h|||Szabadság út 2|5465||19l|1md|o
+Pihenőház|mh||||||1av|1kx|o
+Maison d'hôtes (nom non renseigné)|mh||||||19z|1hn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ag|1je|mo

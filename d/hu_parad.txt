@@ -1,0 +1,16 @@
+@hu_parad|47.8|19.9|hu|Parád
+Zöldövezet Vendégház|ah||10|Kristály út 91|3240||ys|15h|o
+Boróka Panzió|h|||Peres utca 18|3240||z4|1ax|o
+Erzsébet Park Hotel|h|||Kossuth Lajos út 372|3240||yx|18f|o
+Forrás Vendégház|mh|||Peres utca 34|3240||z1|1br|o
+Hubertus Vendégház|mh|||Széchenyi István út 36|3240||sr|wy|o
+Izabella Vendégház|mh|||Peres utca 43|3240||z6|1b6|o
+Lóca Vendégház 2.|mh|||Kossuth Lajos út 192|3240||y8|11a|o
+Marika vendégház|mh||||||13g|z9|o
+Muflon fogadó|mh|||Peres utca 10|3240||z6|1ah|o
+Mátyás vendégház|mh||||||yc|wp|o
+Mátyás vendégház|mh|||Peres utca 6|3240||z4|1at|o
+BurgerLand|ap|||Peres utca 5|3240||z9|19j|mo
+Parádka Panorámaház|ap|||Peres utca 37|3240||z8|1ax|mo
+Ribizli Vendégház|ap|||Kossuth Lajos út 152|3240||y8|10e|mo
+Vízesés Apartman|ap||||||yt|17e|mo

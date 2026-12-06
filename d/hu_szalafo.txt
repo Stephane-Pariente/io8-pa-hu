@@ -1,0 +1,32 @@
+@hu_szalafo|46.7|16.2|hu|Szalafő
+100 bárányos|mh|||Alsószer 18|9942||17v|1c2|o
+Aranydomb vendégház|mh|||Csörgőszer 14/A|9942||192|163|o
+Berkenye Fogadó|mh|||Alsószer|9942||18g|1cb|o
+Borcsa porta|mh|||Papszer 30|9942||1bc|178|o
+Boronaház|mh|||Alsószer 15|9942||17o|1cb|o
+Csavargó Tanya|mh|||Papszer 10|9942||1bd|16w|o
+Cseri Porta|mh|||Csörgőszer 1|9942||19k|178|o
+Csörgő Vendégházak|mh|||Csörgőszer 20|9942||198|171|o
+Démon tanya|mh|||Felsőszer 7|9942||1bn|13u|o
+Ferencz Porta|mh|||Templomszer 11|9942||1ab|19o|o
+Gatter Fogadó|mh||||||1ah|18o|o
+Gyöngy|mh||||||18m|17z|o
+Hubertus vendégház|mh||||||179|1cw|o
+Kódisállás Vendégház|mh|||Papszer 11/b|9942||1bh|175|o
+Kódisállás és Fagerendás Vendégház|mh|||Papszer 11/A|9942||1bf|173|o
+Lugas Vendégházak|mh||||||18y|15m|o
+Múltidéző Vendégház|mh|||Papszer 1|9942||1bc|18i|o
+Naturpark vendégház|mh|||Felsőszer 11/A|9942||1bp|134|o
+Orbán-porta|mh|||Felsőszer 12|9942||1bn|13e|o
+Tulipán vendégház|mh||||||18x|154|o
+Tündérviola|mh||||||186|1c2|o
+Zsuzsi néni vendégmarasztaló portája|mh||||||19a|16z|o
+Zsúpfedeles házikó|mh|||Csörgőszer 15|9942||197|16a|o
+Őrszem Fogadó|mh|||Templomszer 22/C|9942||1a0|199|o
+Őrségi Ízek Portája|mh|||Papszer 22|9942||1bl|16n|o
+Őrvidéki tanya|mh|||Alsószer 26|9942||187|1a3|o
+Chalet (nom non renseigné)|ch||3|Papszer 3|9942||1bd|18a|mo
+Görbe Körte vendégház|ch|||Felsőszer 25|9942||1az|14u|mo
+Holdas Pagony|ch|||Alsószer 36|9942||18e|1bp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Felsőszer 20|9942||1b9|14a|mo
+Olasz Porta apartman|ch|||Felsőszer 2|9942||1bb|14j|mo

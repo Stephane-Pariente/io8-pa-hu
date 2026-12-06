@@ -1,0 +1,6 @@
+@hu_boldogkovaralja|48.2|21.0|hu|Boldogkőváralja
+Vár-Lak vendégház|mh||3|Malompatak utca 3|3885||12d|1tf|o
+BoldogKőHáz|mh|||Dózsa György út 1|3885||13b|1ud|o
+Enyh-hely Vendégház|mh|||Major utca 4|3885||12f|1sz|o
+Levendula Vendégház|mh|||Alkotmány utca 2-4|3885||132|1tr|o
+Éva panzió|mh||||||15r|1gd|o

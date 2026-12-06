@@ -1,0 +1,4 @@
+@hu_kapolnasnyek|47.1|18.5|hu|Kápolnásnyék
+Nyéki Vándor Panzió és Tekeklub|mo||10|Vándor utca 31|2475||144|1cr|o
+Major Vendégház|mh||3|Rózsa utca 17|2475||121|18t|o
+Hotel Holdfény|h|||Tó utca 10|2475||112|1br|o

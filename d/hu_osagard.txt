@@ -1,0 +1,4 @@
+@hu_osagard|47.7|19.0|hu|Ősagárd
+Faluház|mh|||Rákóczi utca 93|2610||18k|1gv|o
+Körtefa vendégház|mh||||||1cx|1w7|o
+Levendula vendégház|mh||||||1ct|1w0|o

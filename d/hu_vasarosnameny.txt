@@ -1,0 +1,15 @@
+@hu_vasarosnameny|48.0|22.2|hu|Vásárosnamény
+Babus Jolán Középiskolai Kollégium|mh|||Kossuth Lajos utca 21|4800||10e|va|o
+Baráth Vendégház és Vendégasztal|mh||||||166|1s1|o
+Hotel Kovács|h|3||Bereg köz 1-4|4800||10a|vu|o
+Hunor Hotel|h||||||10k|wx|o
+Kósa Vendégház|mh||||||yz|13q|o
+Meggyesi Panzió|mh||||||yw|13g|o
+Mosolygós Vendégház Gelénes|mh||||||1ju|1w2|o
+Turiház|mh|||Gulácsi út|||ya|13r|o
+Turistaszálló|mh||||||10g|wm|o
+Vendégház|mh||||||yd|13p|o
+Zölddió vendégház|mh||||||x7|vt|o
+Chalet (nom non renseigné)|ch||||||yx|148|mo
+Chalet (nom non renseigné)|ch||||||xw|145|mo
+Csapó Vendégház|ch||||||x6|14w|mo

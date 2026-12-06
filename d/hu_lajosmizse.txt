@@ -1,0 +1,14 @@
+@hu_lajosmizse|46.8|19.3|hu|Lajosmizse
+Pagony Fogadó|mh||6|Bene tanya 356|6050||1i3|1fv|o
+Akácliget Vendégház|mh||5|Mizse tanya 543/B|6050||2cz|255|o
+Füstifecske Vendégház|mh||3|5|6050||1w6|1sb|o
+Tanya Szálló|mh||2|Bene tanya 83/a|6050||1os|1th|o
+Bujdosó tanya|mh||||||1i2|2j3|o
+Geréby-kúria|h|||Alsólajos tanya 224|6050||1td|2at|o
+Idilli pihenőpark|mh||||||1w9|1lk|o
+Kiadó szoba|mh||||||1zv|27k|o
+Mizse Motel|mh||||||1vc|215|o
+Mizsei Lovastanya|mh|||Alsólajos tanya 430|6050||25s|2dv|o
+Ricsovári Major|mh|||Mizse tanya 491|6050||2dd|251|o
+Tanya Kellemes|mh||||||2a6|2fs|o
+Virág Tanya|mh||||||2d9|1zq|o

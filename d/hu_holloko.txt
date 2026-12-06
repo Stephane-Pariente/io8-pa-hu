@@ -1,0 +1,23 @@
+@hu_holloko|47.8|19.4|hu|Hollókő
+Castellum Hotel Hollókő|h|4|68|Sport utca 14|3176||1i1|1gx|o
+Hollóvár Vendégház|mh||5|Szállások utca 38|3176||1iq|1jq|o
+Hexadon Vendégház|mh|||Kossuth út 96|3176||1jc|1fr|o
+Hollóköves Vendégházak - Potla Turistaszálló|ah|||Petőfi Sándor utca 30|3176||1jg|1fv|o
+Héhely Vendégház|mh|||Május 1. utca 12|3176||1ih|1hg|o
+Hétlámpás Vendégház|mh|||Dózsa György út 8|3176||1j3|1hk|o
+Ispán Vendégház|mh||||||1j5|1i7|o
+Kaláris vendégház|mh||||||1pm|1h5|o
+Karaván Vendégház|mh|||Kossuth út 32|3176||1it|1hr|o
+Kemencés Vendégház|mh|||Kossuth út 58|3176||1j1|1gq|o
+Lankás Vendégház|mh|||Kossuth út 35|3176||1it|1i6|o
+Nefelejcs Vendégház|mh|||Petőfi Sándor utca 2|3176||1jb|1gd|o
+Panoráma Kemping és Panzió|mo||||||1ht|1h5|o
+Panoráma Vendégház|mh|||Kossuth út|3176||1if|1je|o
+Pipás vendégház|mh|||Kossuth út 116|3176||1jg|1f7|o
+Rákóczi 12 Vendégház|mh|||Rákóczi utca 12|3176||1j7|1i2|o
+Tugari Vendégház|mh|||Rákóczi utca 13|3176||1j5|1i6|o
+Vegyesbolt és magánszállás|mh||||||1t3|1dx|o
+Várlak Hollókőn Vendégház|mh|||Béke utca 8|3176||1j8|1hx|o
+K-103 Apartman|ap|||Kossuth út 103|3176||1jf|1fm|mo
+K-105 Apartman|ap|||Kossuth út 105|3176||1jf|1fj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kossuth út 107|3176||1jg|1fh|mo

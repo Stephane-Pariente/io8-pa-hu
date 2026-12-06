@@ -1,0 +1,55 @@
+@hu_pecs|45.9|18.0|hu|Pécs
+Hotel Árkádia|h|4|31|Hunyadi János utca 1|7621||1de|1ra|o
+Boutique Hotel Sopianae|h|3|24|Felsőmalom utca 24|7621||1cf|1t2|o
+Szinbád Panzió|h|3|20|Klimó György utca 9|7624||1d0|1pb|o
+Főnix Hotel|h|2|13|Hunyadi János utca 2|7621||1df|1re|o
+Joker Hostel|ah||10|Mártírok útja 14|7623||1ah|1ps|o
+Szabadság Apartman Pécs|mh||6|Szabadság út 13|7623||1bg|1qk|o
+35 Vendégház|mh|||Böck János utca 35|7625||1fr|1tp|o
+Abraham|h||||||1ct|1t1|o
+Adele Boutique Hotel|h|||Mária utca 15|7621||1db|1s0|o
+Angelica Apartman|mh||||||1cs|1t8|o
+Anna Szálló|mh||||||1e9|1qw|o
+Apáca Apartman|mh||||||1d1|1qy|o
+Avar|mo||||||1gn|1r6|o
+Bagolyvár fogadó|mh||||||1g3|1ut|o
+Barbakán Hotel|h|||Bartók Béla utca 10|7624||1dy|1p8|o
+Bavaria Panzió, vendéglő|mh||||||1gl|1kr|o
+Centrum apartmanházak|mh||||||1e0|1ok|o
+Collegium Seraphicum|ah||||||1cl|1pw|o
+Corso Hotel|h||||||1cu|1uc|o
+Delanta panzió|mh||||||1gf|22y|o
+Diana Hotel|h||||||1cb|1s9|o
+Fordan Hotel|h|||Bajcsy-Zsilinszky utca 14-16|7622||1b2|1rv|o
+Gilice Panzió és Étterem|mo|||Melegmányi út 32|7628||1sl|1s4|o
+Hotel Fenyves Panoráma|h||||||1g1|1rd|o
+Hotel Mediterrán|h||||||1jl|1sm|o
+Hotel Millennium|h||||||1e3|1rk|o
+Hotel Márvány|h||||||1dn|1uw|o
+Hotel Therapia Pécs|h|3||Málics Ottó utca 1/3|7635||1gq|1qz|o
+Hungária apartmanház|mh||||||1cm|1ot|o
+Hunyor Vendégház és Diákszálló|h|||Jurisics Miklós utca 16|7624||1er|1o0|o
+Kálvária Hotel|h||||||1e3|1t1|o
+Kényelem apartman|mh|||Csekey István utca 1|7629||1hc|21g|o
+König Hotel|h|3|||||1de|1ta|o
+Laterum Konferencia & Wellness Hotel|h||||||19q|1h5|o
+Liszt Hostel|mh||||||1bs|1t8|o
+Marci Villa|mh||||||1ep|1oa|o
+Napraforgó Wellness Ház és Panzió|mh||||||1bh|1q5|o
+Palatinus Boutique Hotel|h|||Király utca 3|7621||1d0|1rn|o
+Palatinus Grand Hotel|h||||||1d2|1rp|o
+Pécsi gyermek klinika - Anya szálló|h|||Mártírok útja 3|7623||1aj|1qd|o
+Retro motel|h||||||1dn|1w5|o
+STM3 Apartman|mh||||||1dd|1sg|o
+Szamárkút Panzió|mh|||Wass Albert út 104|7627||1he|1w7|o
+Teca Mama Panzió|mo||||||1g2|1ew|o
+Valcsics Villa Panzió|mh|||Tettye tér 2|7625||1g9|1tq|o
+Zarándokszállás|mh||||||1cx|1nv|o
+Zarándokszállás|mh||||||1dc|1r2|o
+Zirci apátság szálláshelye|mh||||||1cv|1ps|o
+Ágoston Hotel|h||||||1e0|1tq|o
+Levendula Apartman|ap||1|Szabadság út 13|7623||1bf|1qj|mo
+Appartement touristique (nom non renseigné)|ap||||||1is|1d5|mo
+Garden Apartman|ap||||||1d3|1tv|mo
+Grey Suites Pécs|ap|||Hőgyes Endre utca 15-17|7623||1bz|1oq|mo
+Premium Housing Ingatlanközvetítő|ap||||||1cy|1oo|mo

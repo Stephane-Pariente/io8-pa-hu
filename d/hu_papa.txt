@@ -1,0 +1,16 @@
+@hu_papa|47.2|17.2|hu|Pápa
+Hotel Arany Griff|h|3|24|Fő tér 15|8500||109|221|o
+Ditlin|h||8|Eszterházy Károly utca 19|8500||12k|20j|o
+Belvárosi Panzió|mh|3||Anna tér 6|8500||yr|22r|o
+Deluxe Thermal Resort|h|||Fenyves utca 2|8500||11v|251|o
+Erkel Panzió|mh|||Somlai út 69|8500||x2|21o|o
+Főnix panzió|mo||||||zj|233|o
+Rózsi Vendégház|mh||||||tc|12w|o
+Viktória Panzió|mh|||Vízmű utca 7|8500||w8|26h|o
+Villa Classica|h|||Bástya utca 1|8500||zc|21g|o
+Corte Apartman|ap|||Zimmermann utca 5|8500||z9|22i|mo
+Hôtel (nom non renseigné)|h||||||10v|21s|mo
+Hôtel (nom non renseigné)|h||||||x2|21n|mo
+Peter's Apartman|ap|||Tisza Kálmán utca 31/A|8500||wx|23k|mo
+Szofi Apartman|ap|||Fenyves utca 19|8500||11i|25j|mo
+Séd Apartments|ap||||||uv|1t6|mo

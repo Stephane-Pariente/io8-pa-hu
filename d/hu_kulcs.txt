@@ -1,0 +1,5 @@
+@hu_kulcs|46.9|18.7|hu|Kulcs
+Zöld Tulipán Udvarház|mh||6|Arany János utca 122|2458||18a|1li|o
+Czigler horgászpanzió|mh||||||1ca|1ax|o
+Nosztalgia Panzió|mh|||Felső Deák Ferenc utca 1|2458||166|1s4|o
+Chalet (nom non renseigné)|ch||||||155|1oe|mo

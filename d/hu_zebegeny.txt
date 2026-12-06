@@ -1,0 +1,24 @@
+@hu_zebegeny|47.6|18.7|hu|Zebegény
+Almáskert fogadó|mh|||Almáskert utca 13|2627||1mk|1p0|o
+Bonne Vie Cottage Zebegény|mh||||||1k5|1mk|o
+Cédrus Vendégház|mh|||Szarvas út 120|2627||1ot|1jg|o
+Dunakavics vendégház|mh|||Dózsa György út 40|2627||1gm|1m7|o
+Hotel Hubertus vendégház|mh|||Jánoshegy 7|2627||1i1|1mt|o
+Kuha Tanya|mh||||||1rd|1iu|o
+Malomkerék Vendégház|mh||||||1lk|1nt|o
+Malomkerék Vendégház II.|mh|||Kossuth Lajos út 28|2627||1kl|1ng|o
+Mandragóra Vendégház|mh|||Szarvas út 9|2627||1md|1l8|o
+Naphegy Vendégház|mh||||||1fm|1ms|o
+Naptanya Szellemi Központ|mh||||||1t0|1hw|o
+Romantic Rose Viewhouse|mh|||Szarvas út 93/2|2627||1og|1jm|o
+Schotti Vendégház|mh|||Almáskert utca 2|2627||1m8|1pa|o
+Sunset Hill Vendégház|mh|||Szarvas út 24|2627||1mq|1l5|o
+Szuterén Apartman|mh||||||1it|1mv|o
+Völgy Villa Zebegény|mh||||||1lz|1o7|o
+DunaKanyar Ház|ap||3|Rózsa utca 25|2627||1kx|1ll|mo
+Chalet (nom non renseigné)|ch||||||1rq|1vj|mo
+Kikerics|ch||||||1ny|1o5|mo
+Magház Zebegény|ap|||Bajcsy-Zsilinszky Endre út 4|2627||1jz|1m8|mo
+Malom kulcsosház|ch||||||1rw|1sr|mo
+Napraforgó Apartmanház|ch|||Napraforgó utca 12|2627||1iq|1m6|mo
+Rózsák Háza Apartman|ch|||Napraforgó utca 10|2627||1is|1m6|mo

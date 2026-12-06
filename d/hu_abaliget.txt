@@ -1,0 +1,19 @@
+@hu_abaliget|46.0|18.0|hu|Abaliget
+Várhegy turistaszálló|ah||5|Várhegy utca 2|7678||13u|wd|o
+Aba Vendégház|mh|||Pertelek utca 55|7678||13b|w9|o
+Abaliget Panzió|mh||||||12e|vy|o
+Abaligeti Tó Vendégház|mh|||Pertelek utca 28|7678||13d|w4|o
+Beppe Vendégház|mh|||Széchenyi utca|||162|tc|o
+Béldi Vendégház|mh|||Várhegy utca 1|7678||13w|w6|o
+Credo Apartman|mh|||Kossuth utca|7678||128|vw|o
+Cseppkő Panzió|mh|||Kossuth utca 107/a|7678||12s|ws|o
+Erdei Házikó|mh|||Akácdomb utca 9|7678||12g|un|o
+Király Vendégház|mh|||Kölesy Vince utca 28|7678||12f|wr|o
+Liget Vendégház|mh|||Pertelek utca 25|7678||13a|w6|o
+Pápai Vendégház|mh|||Kossuth utca 92|7678||13c|wk|o
+Rózsa vendégház|mh|||Rózsadomb utca 39|7678||136|v0|o
+Sophie Vendégház Abaliget|mh|||Rózsadomb utca 68|7678||12p|uw|o
+Viola Vendégház|mh|||Pertelek utca 57|7678||13d|w7|o
+Virág Apartmanház|mh|||Kossuth utca 15|7678||157|v4|o
+Virág apartman|mh||||||156|v5|o
+Várlak|mh|||Kölesy Vince utca 21|7678||12d|x4|o

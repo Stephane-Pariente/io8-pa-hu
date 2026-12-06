@@ -1,0 +1,9 @@
+@hu_szogliget|48.4|20.5|hu|Szögliget
+Ménesparti Vendégház|mh||2|Kossuth Lajos utca|3762||zd|1b5|o
+Holló vendégház|mh|||Kossuth utca 71|3762||xj|1d0|o
+Magdolnahaz.hu|mh|||Kossuth Lajos utca 54|3762||yf|1c2|o
+Nyárádi Major|ah|||Arany János utca 28|3762||xb|1f9|o
+Pihenő Vendégház|mh||||||xx|1cs|o
+Szalamandra-ház|ah||||||12o|1a8|o
+Váralja vendégház|mh||||||yo|1bl|o
+Zöldike Vendégház|mh||||||xy|1co|o

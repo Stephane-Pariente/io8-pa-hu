@@ -1,0 +1,5 @@
+@hu_paloznak|46.8|17.8|hu|Paloznak
+Ady Vendégház|mh|||Ady Endre utca 20|8229||1fk|13a|o
+Balaton Apartman|mh|||Zrínyi utca 39|8229||1f8|13y|o
+Fűzfa Apartman|mh|||Fűzfa utca 2|8229||1fg|13s|o
+Villa Irina|ap|||Vörösparti sor 5|8229||1dd|15b|mo

@@ -1,0 +1,5 @@
+@hu_tekenye|46.8|17.0|hu|Tekenye
+Döbröcei turistaház|mh||||||11y|1g0|o
+Tolnay-kúria és vendégház|mh||||||100|1dq|o
+Vadlány vendégház|mh||||||zh|1cp|o
+Traditionelles Bauernhaus Flieder|ch||2|Köztársaság út 11|8793||186|z6|mo

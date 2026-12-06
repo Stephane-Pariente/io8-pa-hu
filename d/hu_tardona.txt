@@ -1,0 +1,5 @@
+@hu_tardona|48.0|20.4|hu|Tardona
+Bujdosó vendégház|h||||||1bm|11f|o
+Fedák Sári vendégház|h||||||1a7|yo|o
+Gétót vendégház|mh|||Kossuth Lajos utca 6|3644||1bb|10d|o
+Motel (nom non renseigné)|mo||||||1dp|14j|mo

@@ -1,0 +1,9 @@
+@hu_cserhatszentivan|47.8|19.4|hu|Cserhátszentiván
+Angyalkert Tábor|mh||||||12m|1fl|o
+Madaras házak|mh|||Vörösmarty utca 20|3066||12q|1dz|o
+Madaras házak - Ház a pataknál|mh|||Vörösmarty utca|3066||12t|1e2|o
+Patakpart Vendégház|mh||||||12g|1fc|o
+Szentiványi Vendégházak - Búzavirág Ház|mh|||Vörösmarty utca 8|3066||12t|1dx|o
+Szentiványi Vendégházak - Cseres Ház|mh|||Vörösmarty utca 8|3066||12u|1dw|o
+Szentiványi Vendégházak - Tölgy Ház|mh|||Vörösmarty utca 2|3066||12z|1dq|o
+Százados-udvar Vendégház|mh||||||12j|1ff|o

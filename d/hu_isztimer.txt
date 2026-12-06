@@ -1,0 +1,6 @@
+@hu_isztimer|47.1|18.0|hu|Isztimér
+Bedők Vendégház|mh||1|Köztársaság út 2|8045||1cq|1k4|o
+Anna Turistaház|mh|||Köztársaság út 85|8045||1dt|1ia|o
+Bányász TE kulcsosház|mh||||||1kn|wp|o
+Zseri vadászház|mh||||||1k3|1ms|o
+Kisgyón Természetbarát Telep|ch||||||1k8|x1|mo

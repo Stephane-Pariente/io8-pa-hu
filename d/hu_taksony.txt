@@ -1,0 +1,3 @@
+@hu_taksony|47.2|18.9|hu|Taksony
+M0 Motel Taksony|mo||14|Forrás sor 1|2335||w8|13e|o
+Erős Motel|mh||||||tl|175|o

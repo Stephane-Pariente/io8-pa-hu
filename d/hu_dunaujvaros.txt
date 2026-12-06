@@ -1,0 +1,13 @@
+@hu_dunaujvaros|46.8|18.7|hu|Dunaújváros
+Klub Hotel|h|3|50|Építők útja 2|2400||184|1vp|o
+Corner Hotel|h|||Vasmű út 39|2400||19h|1uu|o
+Dunaferr Hotel|h||||||183|1vx|o
+Dunaferr vendégház|mh||||||17u|1qv|o
+Hotel Kerpely|h|||Dózsa György út 35|2400||18o|1s5|o
+Piac Téri Túrista és Munkásszállás|ah||||||18a|1tc|o
+Turistaszálló|mh||||||1eb|1wi|o
+Varga fogadó|mh||||||17s|19t|o
+Viktória Panzió|mh|||Kenyérgyári út 5|2400||17o|1sr|o
+Álom Vendégház|mo|||Erdő sor 1/a|2400||18c|1qr|o
+Motel 1|ap|||Erdő sor 31/a|2400||189|1q2|mo
+haz|ap||||||1ij|1t7|mo

@@ -1,0 +1,13 @@
+@hu_csesznek|47.2|17.7|hu|Csesznek
+Várkapitány-Lak Vendégház|mh||3|Vár út 9|8419||17g|1ga|o
+Aranyos Porta Vendégház|mh|||Aranyos köz 6|8419||17h|1eb|o
+Betérő a Kéktúrázóhoz (szoba és sátorhely)|mh||||||16t|1co|o
+Erdő Szíve Vendégház|mh||||||12j|15z|o
+Fearrata Vendégház|mh|||Wathay Ferenc utca 55|8419||163|1fx|o
+Ferrata Vár Vendégház|mh|||Vár út 13|8419||17g|1g5|o
+Hubertus fogadó|mh||||||y3|1ev|o
+Kisbükk Major és Turistaszálló|mh|||Sarok köz 18|8419||16e|1gv|o
+Kiskuckó|mh||||||13t|1r1|o
+Szilvás-ház, szoba|mh||||||16u|1ci|o
+Vár-völgye vendégház|mh|||Vár út 10|8419||17k|1g2|o
+Zörög Porta|mh||||||161|1fk|o

@@ -1,0 +1,3 @@
+@hu_oroszlany|47.3|18.2|hu|Oroszlány
+Mindszenti turistaház|mh||5|Bokodi utca|||y4|12e|o
+Chalet (nom non renseigné)|ch||||||142|s2|mo

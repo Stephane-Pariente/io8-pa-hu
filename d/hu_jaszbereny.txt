@@ -1,0 +1,7 @@
+@hu_jaszbereny|47.3|19.7|hu|Jászberény
+Szatmári Hotel|h|3|24|Szabadság tér 17|5100||1jm|1nj|o
+Erdei Vendégház|mh||4|Tőtevény tanya 17|5100||13p|162|o
+Hotel Sólyom|h|||Sólyom utca 8|5100||1ku|1p7|o
+Mizse Motel|mo||||||196|2dq|o
+Mizse Motel fürdő|mo||||||194|2dm|o
+River Apartmanház|ap|||Lehel vezér tér 15|5100||1kg|1nb|mo

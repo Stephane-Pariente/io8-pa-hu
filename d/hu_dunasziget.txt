@@ -1,0 +1,18 @@
+@hu_dunasziget|47.8|17.1|hu|Dunasziget
+Maywald|mh||5|Sérfenyő utca 137|9226||zz|1yq|o
+Zalka vendégház|mh||4||||19t|1s7|o
+Abigél Apartman|mh|||Cikola utca 79|9226||10u|23x|o
+Búroki vendégház|mh||||||18g|1x4|o
+Diamant Wellness Hotel|h||||||1cq|1ib|o
+Dunaszigeti Erdei Iskola és Kulcsosház|ah|||Sérfenyő utca 2|9226||14e|1xo|o
+Háromcsillag Apartman|mh|||Cikola utca 81|9226||10t|23y|o
+Princess Palace|h|5|||||197|1kq|o
+Villa Hedi Panzió|mh||||||1br|1k0|o
+Auberge de jeunesse (nom non renseigné)|ah||4||||11v|252|mo
+Víz-Party Vedégház|ap||2|Galambos utca 40|9226||10b|20v|mo
+Aranyász lésza|ap||||||12y|20l|mo
+Halász kunyhó|ap||||||12w|20j|mo
+Pásztorszállás|ap||||||12x|20h|mo
+Tündérsziget Ökopark Kulcsosházak|ch|||Fő utca 65|9226||12x|20j|mo
+Vadász lak|ap||||||12x|20k|mo
+Zátonyi Csárda|ap|||Zátonyi tér 2|9226||15k|1wx|mo

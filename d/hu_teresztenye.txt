@@ -1,0 +1,7 @@
+@hu_teresztenye|48.3|20.4|hu|Teresztenye
+Dió vendégház|mh|||Rákóczi Ferenc utca 26|3757||14u|1ki|o
+Galyasági vendégház|mh||||||14m|1l8|o
+Panoráma vendégház|mh||||||14j|1lm|o
+Sas-vár villa|mh||||||191|1nt|o
+Éger turistaszálló|ah||||||170|1bc|o
+Malomház|ch||||||14u|1k1|mo

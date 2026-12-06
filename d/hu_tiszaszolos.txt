@@ -1,0 +1,5 @@
+@hu_tiszaszolos|47.4|20.6|hu|Tiszaszőlős
+Tisza-Tavirózsa Vendégház|mh||4|Jókai út 11|5244||173|yj|o
+Lovasudvar turistaszálló|mh||||||wt|1qs|o
+Vasmacska vendégház (volt Hársfa Söröző)|mh|||Fő út 22|5244||18k|xh|o
+Maison d'hôtes (nom non renseigné)|mh||||||16e|x6|mo

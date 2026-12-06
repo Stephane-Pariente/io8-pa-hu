@@ -1,0 +1,4 @@
+@hu_viszak|46.7|16.3|hu|Viszák
+Tündérkert Vendégház|h|||Fő út 125|9932||1eq|1hy|o
+Őrségi Lak-Tanya|mh|||Fő út 9|9932||1dd|1j9|o
+Tobzos-patak Vendégház|ap|||Fő út 25|9932||1dq|1j4|mo

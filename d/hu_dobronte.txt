@@ -1,0 +1,8 @@
+@hu_dobronte|47.1|17.4|hu|Döbrönte
+Balló vendégház|mh||||||zp|150|o
+Hasik Hotel|h|4||Fő utca 4|8597||105|14f|o
+Pápa Város turistaháza|mh||||||xz|17f|o
+Szarvasház|mh||||||zv|14w|o
+Vadrózsa vendégház|mh||||||12a|11w|o
+Váralja vendégház|mh||||||za|15k|o
+Chalet (nom non renseigné)|ch||||||ul|195|mo

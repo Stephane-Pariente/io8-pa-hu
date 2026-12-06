@@ -1,0 +1,48 @@
+@hu_balatonfoldvar|46.7|17.7|hu|Balatonföldvár
+Hotel Solaris|h||59|Liszt Ferenc utca 6|8623||16o|1f6|o
+Magaspart Panzió|h|3|25|József Attila utca 35|8623||14v|1az|o
+Anna-Mária Villa Hotel|h|||Rákóczi Ferenc utca 9|8623||16k|1dk|o
+Aqua Hotel|h|||Petőfi Sándor utca 10|8623||158|1cx|o
+Aszfalt panzió|mh|||Spur István utca 29|8623||16b|1f9|o
+Bagira Panzió|mh|||Szigetvári utca 9-11|8623||17u|1hl|o
+Bagyarik Apartman|mh|||Jókai Mór utca 5|8623||179|1gx|o
+Balaton Panzió|h|||Rákóczi Ferenc utca 27|8623||15o|1bp|o
+Balaton panzió|mh|||Bethlen Gábor utca 25|8623||179|1gq|o
+Bendegúz Villa Panzió|h|||Spur István utca 3-5|8623||15p|1dy|o
+Berta Apartmanház|mh|||Budapesti út 68|8623||177|1h4|o
+Bf Hotel|h|||Rákóczi Ferenc utca 15-17|8623||165|1cn|o
+Family|mh|||Szigligeti utca 2|8623||16d|1g4|o
+Gyöngyi Vendégház|mh|||Táncsics Mihály utca 16|8623||189|1hz|o
+Hotel Főnix|h|4||Spur István utca 27|8623||167|1ez|o
+Hotel Három Hattyú|h|3||Rákóczi Ferenc utca 37|8623||14z|19v|o
+Hotel Jogar|h|3||Spur István utca 18|8623||16a|1er|o
+Hársfa Vendégház|mh|||Bethlen Gábor utca 14|8623||16z|1fs|o
+Jade Panzió|mh|3||Tó utca 11|8623||15e|1ea|o
+Levendula Vendégház|mh|||Rét utca 2/b|8623||14g|1ey|o
+Levendula Vendégház|mh|||Balatonszentgyörgyi út 62|8623||14i|1bu|o
+PSZ Hotel Beach Földvár|h|3||Báthori István utca 40|8623||17v|1h2|o
+Pauzo Balaton|h|||József Attila utca 6|8623||150|1cq|o
+Pergola Panzió|mh|3||József Attila utca 31|8623||14v|1b5|o
+Randevú Vendégház|mh|||Spur István utca 25|8623||164|1et|o
+Riviéra Park Hotel|h|3||Somogyi Béla utca 5-7|8623||17j|1fo|o
+Rózsakert Panzió|mo|||Balatonszentgyörgyi út 2|8623||156|1dp|o
+Rózsakert Panzió és Étterem|mh|||Báthori István utca 11-13|8623||171|1fq|o
+Strand Apartmanház|mh|||Táncsics Mihály utca 12|8623||184|1i4|o
+Villa Dorottya|mh|3||Bajcsy-Zsilinszky utca 13|8623||16o|1ev|o
+Villa Port Resort|h|||Rákóczi Ferenc utca 5|8623||16r|1dz|o
+Villa Rubin|mh|||Kőröshegyi út 8|8623||156|1e6|o
+Appartement touristique (nom non renseigné)|ap|||Kőröshegyi út 39|8623||141|1ep|mo
+Appartement touristique (nom non renseigné)|ap|||Kiss János altábornagy utca 3|8623||17n|1im|mo
+Appartement touristique (nom non renseigné)|ap|||Mátyás király utca 16|8623||16r|1hf|mo
+Balatoni Apartman|ap|||Budapesti út 29|8623||15u|1en|mo
+City Apartman|ap|||Ady Endre utca 2/a|8623||14m|1dd|mo
+Emilia Apartment|ap|||Berzsenyi Dániel utca 87/b|8623||17k|1ix|mo
+Halastó Nyaralóház|ap|||Tó utca 1/2|8623||15s|1er|mo
+Holp Panzió|ap|||Kossuth Lajos utca 17|8623||12k|1ez|mo
+Kilátó Apartmanház|ap|||Balatonszentgyörgyi út 45|8623||14b|1am|mo
+Kiss Villa|ap|||Petőfi Sándor utca 14|8623||156|1ck|mo
+Maison d'hôtes (nom non renseigné)|mh|||Budapesti út 66|8623||176|1h1|mo
+See Haus Panzió|ap|||Ady Endre utca 12|8623||14j|1d1|mo
+Sommer Panzió|ap|||Berzsenyi Dániel utca 12|8623||16a|1g2|mo
+Tamás Apartmanház|ap|||Budapesti út 27|8623||15s|1el|mo
+Villa Negra Retró Panzió|ap|2||Kismartoni utca 8|8623||16f|1gp|mo

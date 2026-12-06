@@ -1,0 +1,532 @@
+@hu_budapest|47.2|18.8|hu|Budapest
+Hotel Hungaria|h|4|437|Rákóczi út 88-90|1074||2ba|25c|o
+Hilton Budapest|h|5|323|Hess András tér 1-3|1014||2c4|1sx|o
+Crowne Plaza|h|4|230|Váci út 1-3|1062||2ey|1zq|o
+Mövenpick Hotel Budapest Centre|h|4|227||||2am|23m|o
+Hampton by Hilton Budapest City Centre|h|3|219|Dessewffy utca 7-11|1066||2ch|1z4|o
+Hilton Garden Inn Budapest City Centre|h|4|214|Lázár utca 11-13|1065||2c0|1zb|o
+Park Inn By Radisson|h||205|Szekszárdi utca 16-18|1138||2q6|25d|o
+Anantara New York Palace Budapest|h|5|185|Erzsébet körút 9-11|1073||2ay|238|o
+Novotel Budapest Danube|h|4|175|Bem rakpart 33-34|1027||2do|1ub|o
+TRIBE Budapest Airport Hotel|h|4|167|Airport Terminal 2|1185||1s3|3ki|o
+Maverick Budapest Soho|ah||166|Kazinczy utca 24-26|1075||2aq|210|o
+TRIBE Budapest Stadium|h|4|166|Könyves Kálmán körút 34|1097||23x|2a7|o
+ibis Budapest Stadium|h|3|166|Könyves Kálmán körút 34|1097||23y|2a4|o
+Expo Tower|h|4|160|Expo tér 2|1101||29j|2he|o
+Up Hotel|h||156|Csengery utca 31|1067||2cs|22b|o
+W Budapest|h||151|Andrássy út 25|1061||2bw|201|o
+Wombat's City Hostel|h||150|Király utca 20|1061||2b3|1zo|o
+Heroes' Square Hotel|h||139|Dózsa György út 106|1068||2fr|24b|o
+Ibis Budapest Citysouth Hotel|h|3|139|Ferde utca 1|1091||21g|2ik|o
+Ibis Styles Budapest City|h|3|130|Soroksári út 12|1095||25j|22l|o
+Matild Palace, a Luxury Collection Hotel, Budapest|h|5|130|Váci utca 36|1056||298|1yl|o
+Kimpton BEM Budapest|h||127|Bem József tér 3|1027||2ep|1u3|o
+Hotel Oktogon Haggenmacher|h||121||||2d0|21b|o
+a&o Budapest City|ah||114|Csengery utca 11|1074||2c6|22x|o
+ibis Styles Budapest Citywest Hotel|h|3|114|Budaörsi út 88|1118||229|1oo|o
+Párizsi udvar|h|5|110|Petőfi Sándor utca 2-4|1052||29i|1ys|o
+Lion’s Garden Hotel|h|4|107|Cházár András utca 4|1146||2cy|28n|o
+St. Regis|h||102|Váci utca 34|1052||29c|1yj|o
+Eurostars Danube Budapest|h|4|101|Asbóth utca 9|1075||2al|1zn|o
+Hotel Moments Budapest|h|4|99|Andrássy út 8|1061||2bn|1z8|o
+Roombach Hotel|h||99|Rumbach Sebestyén utca 14|1075||2ap|1zp|o
+You Hotel|h||99|Szentkirályi utca 8|1088||29o|21o|o
+Hotel Vision Budapest|h|4|91||||28n|1yb|o
+Mystery Hotel Budapest|h||82|Podmaniczky utca 45|1064||2ec|20q|o
+Vitta Hotel Superior Budapest|h|3|81|Váci út 27-29|1047||2ts|25r|o
+Bestline Hotel|h||80|Ócsai út 4|1239||1f8|2io|o
+Canada Hotel Budapest|h|3|80|Soroksári út 132|1095||1zb|27f|o
+Eurostars Palazzo Zichy|h|4|80||||28l|22p|o
+Hotel Clark|h|5|79|Clark Ádám tér 1|1013||2ay|1uo|o
+Hotel Pest inn|h|3|78|Zágrábi utca 1|1107||23g|2f0|o
+Leonardo Boutique Hotel Budapest M-SQUARE|h||71|Madách Imre tér 2|1075||2al|1zh|o
+Mamaison Hotel Andrássy|h||68|Andrássy út 111|1062||2eo|24a|o
+Pázmány Péter Kollégium|ah||65|Bihari utca 8|1107||247|2fs|o
+Florin Apart Hotel|h|3|63|Károly körút 9|1075||2ae|1zo|o
+Actor Hotel|h|4|54||||25l|247|o
+Mamaison Hotel Chain Bridge Budapest|h|4|54|Mérleg utca 6|1051||2b9|1x5|o
+Ramada by Wyndham Budapest City Center|h||52|Petőfi Sándor utca 14|1052||29r|1yf|o
+Carat Boutique Hotel|h|4|51||||2av|1z7|o
+Hotel Regnum Residence|h|4|50|Ganz utca 8|1027||2ec|1tw|o
+Monastery Boutique Hotel Budapest|h|4|47|Fő utca 30|1011||2bu|1u8|o
+Hotel Anna Superior|h|3|44|Gyulai Pál utca 14|1085||29n|22e|o
+Alfa Art Hotel|h|3|42|Királyok útja 205|1039||30h|22k|o
+Kálvin House|h||36|Gönczy Pál utca 6|1093||27z|20c|o
+Bliss Hotel & Wellness|h||34|Ó utca 43-49|1066||2ct|209|o
+Easy Star Hotel|h|3|33|Szív utca 13|1063||2dl|235|o
+Orion Hotel|h|3|30|Döbrentei utca 13|1013||298|1vu|o
+Jagello Hotel|h|3|26|Jagelló út 38|1124||28i|1oc|o
+Centrooms Budapest|h||24||||2ak|230|o
+Hotel Omnibusz|h|3|23|Üllői út 108|1101||23o|2dk|o
+RES City Residence Budapest|h|3|20|Szív utca 7|1063||2di|23c|o
+Népszigeti Ifjúsági és Sporttábor|mh||18|Népsziget út 6|1138||2r3|22m|o
+AnVa|h||17|Kazinczy utca 53|1075||2ba|20c|o
+Boutique Residence|h||16|Hercegprímás utca 11|1051||2bu|1ya|o
+Le Rose Hotel|h||15|Felső Duna sor 1|1238||1mb|2ea|o
+Adagio|ah||14||||2cv|21g|o
+Hotel Molnár "B" épület|h||12|Ágnes út 19|1121||281|1hg|o
+Villa Rosa Boutique Hotel & Restaurant|h||11|Ördögárok utca 174|1029||2r0|146|o
+Apolló Hotel|h|3|10|Jászberényi út 81|1106||27g|32z|o
+Brody House|mh||10|Bródy Sándor utca 10|1088||297|213|o
+Uhu Villa|h|4|10|Keselyű út 1/a|1025||2l3|1ft|o
+Hotel Vadvirág Panzió|mh||9|Nagybányai út 18|1025||2jj|1hk|o
+Park Panzió|mh||8|II. Rákóczi Ferenc út 195-197|1214||1mz|1z6|o
+Dojo Motel|mo||5|Farkastorki út 21|1037||2pc|1qr|o
+Micó Fogadó|mh||5|II. Rákóczi Ferenc út 394|1214||1gr|1so|o
+Konvoj Szálló|mh||4||||2rc|2i5|o
+Kárpáti Motel|mo||3|Tartsay utca 50|1237||1pz|2ju|o
+11th Hour Cinema Hostel|ah|||Magyar utca 11|1053||29d|206|o
+12 Revay Hotel|h|3||Révay utca 12|1065||2bs|1z8|o
+2B Hostel & Rooms|ah||||||2a7|1y1|o
+7x24 Central Hostel|ah|||Király utca 14|1061||2b0|1zh|o
+A Villa|h||||||1u5|1oc|o
+AMISTAT Hub Hostel Budapest|ah|||Nefelejcs utca 6|1078||2bu|26k|o
+Absolut City Hostel|ah||||||2aj|1ze|o
+Activity Hostel|ah|||Andrássy út 1|1061||2b8|1yw|o
+Adagio 2.0 Basilica|ah|||Andrássy út 2|1061||2be|1yx|o
+Adina Apartment Hotel Budapest|h|||Hegedűs Gyula utca 52/b-54|1133||2gq|1za|o
+Age Budapest Youth Centre|ah|||Ráday utca 16|1092||27w|215|o
+Al Habtoor Palace, Budapest|h|||Erzsébet tér 9-10|1051||2al|1yd|o
+Alice Hotel|h||||||2ex|243|o
+Allesandro Air Bnk|ah|||Lónyay utca 22|1093||27e|20u|o
+Alta Moda Hotel|h|4||Váci utca 77|1056||286|1za|o
+Amazing Hostel|ah||||||2a4|213|o
+Anabelle B&B|h||||||2co|1wg|o
+Andante Hostel|ah|||Kertész utca 35|1073||2bt|21t|o
+Aranyeső vendégház|mh|||Csorbai utca 3/h|1119||1z1|1s9|o
+Aria Hotel Budapest|h|||Hercegprímás utca 5|1051||2bb|1yg|o
+Arpad Bridge Apartments|h|||Teve utca 1d|1139||2ka|22y|o
+Arr Pure City Home|mh|||Jókai utca 28|1066||2dl|1zn|o
+Art Hostel Gallery|ah|||Döbrentei utca 2-4|1013||29h|1vq|o
+Art Photography Hostel|ah||||||298|23r|o
+Art Vendégház|mh|||Batsányi János út 28-32|1163||2et|2w8|o
+Aréna Camping Vendégház|mh|||Pilisi utca 7|1106||2cf|2rd|o
+Atlantic Hotel|h|3|||||29l|263|o
+Attila Hotel|h|||Attila utca 18-20|1039||2y6|1xd|o
+Avenue Hostel|ah|||Oktogon 4|1067||2cx|217|o
+B&B Hotel Budapest City|h|||Angyal utca 1-3|1094||25v|22k|o
+B3 Hostel|ah||||||2aw|1yw|o
+BCE Tarkaréti kollégium|ah|||Tarkarét utca 6|1106||26m|313|o
+BKV Zrt. Méta Munkásszálló|h|||Méta utca 39|1194||1r8|2sb|o
+BMSzKI Gyáli úti átmeneti szálló és munkásszálló|h|||Gyáli út 33-35|1097||20r|2d4|o
+BPArt|ah|||Üllői út 11-13|1091||283|21e|o
+Bai Panzió|mh|||Wesselényi utca 87|1201||1r8|2gj|o
+Baltazár|h|||Országház utca 31|1014||2cm|1rm|o
+Barceló Budapest|h|||Király utca 16|1061||2b1|1zj|o
+Baroque hostel|ah||||||2e4|269|o
+Baross Hotel|h|3||Baross tér 15|1077||2bj|264|o
+BasiliQ Hotel|h|||Sas utca 10-12|1051||2bl|1xx|o
+Basilica Friends Apartment|h|||Károly körút 25|1075||2ao|1z1|o
+Beatrix Panzió|mo|||Széher út 3|1021||2h7|1fz|o
+Bed-Breakfast Hotel Budapest|h|||Rozália utca 76-78|1031||2wz|1wj|o
+Belami Hotel|mo|||Csömöri út 94|1147||2ir|2h5|o
+Belle Fleur Panzió|mh|||Bencés utca 32|1221||1w5|1n9|o
+Berlin|h||||||1wt|1wk|o
+Bi & Bi Panzió|h|||Retek utca 16|1024||2dl|1q9|o
+BiPi Villa|ah||||||2w3|218|o
+Big Fish Hostel|ah|||Erzsébet körút 33|1073||2bp|22i|o
+Bo18 Hotel Superior|h||||||27y|243|o
+Bo33 Hotel Family & Suites****|h|4||Szövetség utca 33|1074||2bs|23w|o
+BoHo|h|||Mikszáth Kálmán tér 2-3|1088||28m|222|o
+Bocskai Panzió|mh|||Bocskai István utca 26|1174||1za|3c3|o
+Bohem Art Hotel|h|4||Molnár utca 35|1056||285|1yy|o
+Boomerang Hostel|ah|||Bank utca 7|1054||2c9|1yh|o
+Boszi Pansió és Bár|mo||||||2hk|2ys|o
+Boutiq hotel|h||||||2bt|26m|o
+Boutique Hotel Budapest|h|4||Só utca 6|1056||282|1zm|o
+Boutique Hotel Victoria Budapest ****|h|4||Bem rakpart 11|1011||2br|1um|o
+Broadway Apartments and Hostel|h|||Ó utca 24-26|1066||2ci|1zo|o
+Broadway City Guest House|mh||||||2bx|20q|o
+Bruda Panzió|mo||||||1qh|2gp|o
+Buda Castle Fashion Hotel|h|||Úri utca 39|1014||2bx|1s8|o
+Budafok Panzió|h|||Lőcsei utca 5|1222||1pr|1q7|o
+Budapest Bubble|ah|||Bródy Sándor utca 2|1088||295|20p|o
+Budapest Calling Hostel|ah|||Teréz körút 45|1067||2dp|201|o
+Budapest GuestRooms|mh|3||Kőfaragó utca 7|1085||29j|22e|o
+Budapest Holidays Harmony|h||||||29k|1z6|o
+Budapest Hostel|ah||||||265|2c0|o
+Budapest Museum Central|mh|||Múzeum körút 39|1053||28q|20l|o
+Budapest Panorama Central|h|3||Károly körút 10|1052||29y|200|o
+Butterfly Home|mh|||Képíró utca 3|1053||28g|207|o
+Carmen|h||||||2f6|2cd|o
+Carpe Noctem Original|ah|||Szobi utca 5|1067||2dt|203|o
+Carpe Noctem Vitae|ah|||Erzsébet körút 50|1073||2bz|21z|o
+Casa de la Musica|ah|||Vas utca 16|1088||29i|226|o
+Celine|mh||||||29e|244|o
+Center Hostel|ah||||||2b4|23c|o
+Central Hotel 21|h|3||Mária utca 10|1085||292|22s|o
+Central Market Hall Zen Hostel|ah||||||27v|1zx|o
+Chesscom|h|3|||||20k|2p7|o
+Cinkota Residence|h|3||Veres Péter út 79|1163||2e2|2z0|o
+Citadella Guesthouse|mh|||Rezeda utca 9|1118||26w|1wg|o
+City Centre Apartments|mh|||Szentkirályi utca 5|1088||29r|21i|o
+City Hotel Budapest (társasház)|h|||Hársfa utca 51|1074||2c4|22h|o
+City Hotel Mátyás|h|||Március 15. tér 7-8|1056||28y|1y7|o
+City Hotel Pilvax|h|||Pilvax köz 1-3|1052||29q|1yy|o
+City Hotel Unio|h|||Dob utca 73|1077||2c0|22l|o
+Citystay Apartments|ah|||Somogyi Béla utca 12|1085||29z|230|o
+Classic Hotel|h|3|||||25p|1qi|o
+Color Panzió|h|||József Attila utca 11b|1158||2lv|2hd|o
+Connection Guesthouse|h||||||2bp|20q|o
+Continental Hotel Budapest|h|4||Dohány utca 42-44|1074||2aj|226|o
+Corinthia Grand Hotel Royal|h|5|||||2c3|224|o
+Cortile Hotel|h|||Dessewffy utca 14|1066||2cr|1z8|o
+Corvin|h|3||Angyal utca 31|1094||26o|234|o
+Corvin Plaza Apartments|mh||||||28a|23j|o
+CorvinLux Aparthotel|h||||1083||27j|259|o
+Cotton House Budapest|h|||Jókai utca 26|1066||2di|1zr|o
+Courtyard Budapest City Center|h|4||József körút 5|1088||2a7|232|o
+Császár Hotel|h|||Frankel Leó út 35|1023||2gt|1tr|o
+Csúcshegyi Vendégház|mh||||||2ut|1h0|o
+D52|h|||Dohány utca 52|1074||2ao|22g|o
+D8 Hotel|h|||Dorottya utca 8|1051||2ap|1x3|o
+Danubius Hotel 4*|h||||||2bj|2ch|o
+Danubius Hotel Arena|h|||Ifjúság útja 1-3|1148||2bj|2ch|o
+Danubius Hotel Astoria|h|4||Kossuth Lajos utca 19-21|1053||29m|204|o
+Danubius Hotel Erzsébet|h|3||Károlyi utca 11-15|1053||291|1zg|o
+Danubius Hotel Hélia|h|||Kárpát utca 62-64|1133||2ig|1z1|o
+Das Nest Budapest|ah|||Akácfa utca 10|1072||2as|22i|o
+Dean's Home|h|||Tűzoltó utca 50-56|1094||268|25d|o
+Deep Guest House|ah||||||2dg|21d|o
+Deák Hostel|ah|||Anker köz 1-3|1061||2as|1yw|o
+Diamond Hill|h|||Városmajor utca 88|1122||2do|1m8|o
+Diákszálló|h||||||2rt|1ya|o
+Dominik Panzió|h|1||Cházár András utca 3|1146||2d2|28n|o
+Dormero|h||||||2d3|1zs|o
+Dorothea Hotel, Budapest, Autograph Collection|h|5||Dorottya utca 2|1051||2af|1x9|o
+Duna Garden|h|||Vízisport utca 12-18|1203||1su|28o|o
+EST Grand Hotel Savoy Budapest|h|4||József körút 16|1085||29x|23f|o
+East Hostel|h||||||2b5|25q|o
+East West Boutique Hotel|h|3||Vajdahunyad utca 30|1082||27r|241|o
+Equity point|ah||||||2aw|21f|o
+Escala Hotel & Suites|h|4||Nagy Templom utca 31|1082||273|24l|o
+Esprit Hotel|h|||Rákóczi út 51|1088||2am|23v|o
+Estilo Fashion Hotel|h|4||Váci utca 83|1056||280|1zf|o
+Exe Budapest Center|h|4||Kossuth Lajos utca 7-9|1053||29j|1zr|o
+Factory Hostel Budapest|ah||||||1wf|29m|o
+Fashion City Hotel|h|||Nyugati tér 7|1055||2e7|1ys|o
+Ferenc Hotel|h|||Hungária körút 5|1101||293|2dy|o
+Fifteen Boutique Hostel Budapest|ah||||||2dg|1pl|o
+Fifth Hostel|ah|||Rákóczi út 38|1072||2ag|22l|o
+Fig Tree Houser Minihotel|ap|||Hungária körút 61|1143||2cx|2cy|o
+Five Season's Apartment|mh|||Bartók Béla út 4|1111||26k|1yc|o
+Flandria hotel|h|||Szegedi út 27|1135||2j9|26j|o
+Flow Hostel|ah|||Gönczy Pál utca 2|1093||27s|208|o
+Flórián turistaszálló|ah|||Bíró Lajos utca 49|1089||26a|2ba|o
+Fortuna|h|||Albert Flórián út 3/B|1097||24t|28w|o
+Four Points by Sheraton Budapest Danube|h|||Garam utca 4/a|1133||2hi|1yn|o
+Four Seasons Gresham Palace|h|||Széchenyi István tér 5-6|1051||2ba|1ww|o
+Friends Hostel & Apartments|ah|||Teréz körút 4|1066||2cc|21l|o
+Full Moon|ah|||Szent István körút 11|1055||2ep|1xi|o
+Gaia Hostel|ah|||Kossuth Lajos utca 17|1053||29n|1zy|o
+Garden Inn Budapest|h|||Argentína tér 10|1147||2i9|2f0|o
+Gartner Hotel|h|||Kertész utca 34|1073||2bm|21x|o
+Gastland M0|h|3|||||1e9|1yl|o
+Gerlóczy Boutique Hotel|h|||Gerlóczy utca 1|1052||29y|1z5|o
+Getaway|ah||||||27c|21o|o
+Goat Hostel|ah||||||2ah|22p|o
+Gold Hotel Buda|h|||Hegyalja út 14|1016||288|1t5|o
+Golden Park Hotel|h|4|||||2b5|26f|o
+Goodmo House|ah||||||28t|23u|o
+Grand Jules Boat Hotel|h||||||2f4|1ut|o
+Grand Margaret Island|h|4|||||2kc|1y7|o
+Grand Park Hotel|h|||Pillangó utca 22|1149||2ci|2fs|o
+Grand Slam Panzió|ah|||Kapolcs utca 2/a|1112||1w7|1ll|o
+Green Hotel|h|4||Kerepesi út 34|1148||2bk|2e9|o
+Groove Hostel|ah|||Szent István körút 16|1137||2ep|1xz|o
+Gárdonyi Vendégház|mh|||Bimbó út 25/B|1022||2fa|1r4|o
+H2 Hotel Budapest|h|||Sas utca 24|1051||2bx|1xu|o
+HBC Hostel|ah||||||2d6|1z3|o
+Hapimag Resort Budapest|h|||Fortuna utca 18|1014||2ch|1s2|o
+Harmat Szálló|ah|||Harmat utca 18|1105||283|2m3|o
+Helios Apartman Hotel|ch|||Lidérc utca 5|1121||25w|1gu|o
+HoBar|ah|||Erkel utca 16|1092||27w|219|o
+HomePluse Cube Hostel|ah|||Balassi Bálint utca 25|1055||2en|1wt|o
+Hostel Bánki|ah||||||2di|1z5|o
+Hostel GoodMo|ah|||Mikszáth Kálmán tér 1|1088||28l|21u|o
+Hostel Marco Polo|ah|2||Nyár utca 6|1072||2ah|21z|o
+Hostel Relax|ah|||Láncszem utca|||1ze|2zn|o
+Hotal Nap|h|3||Vaspálya utca 17-21|1105||258|2k7|o
+Hotel Allora|h|||Kossuth tér 23|1191||1zr|2nj|o
+Hotel Amadeus|h|||Vezér utca 81|1141||2f5|2lp|o
+Hotel Anna|h|||Kelenföldi út 1-13|1115||23c|1q4|o
+Hotel Bara Budapest|h|||Hegyalja út 34-36|1118||27z|1ru|o
+Hotel Belvedere Budapest|h|||Szilágyi Erzsébet fasor 11/a|1024||2dt|1ow|o
+Hotel Benczúr|h|3||Benczúr utca 35|1068||2ef|24r|o
+Hotel Bobbio|h||||||2e2|1dx|o
+Hotel Bristol Budapest|h|||Kenyérmező utca 4|1081||2ax|252|o
+Hotel California|ah||||||2a8|21m|o
+Hotel Carlton|h|4||Apor Péter utca 3|1011||2b6|1uh|o
+Hotel Casati|h||||||2bo|1zy|o
+Hotel Castle Garden|h|4||Lovas út 41|1012||2cx|1rk|o
+Hotel Central Basilica|h|4||Hercegprímás utca 8|1051||2bc|1y9|o
+Hotel Charles|h|3||Hegyalja út 23|1016||288|1sb|o
+Hotel City Inn|h|4||Futó utca 55|1082||276|246|o
+Hotel Collect|h|4|||||29b|204|o
+Hotel Foldana|h|4||Szent László út 5|1135||2hy|26y|o
+Hotel Fortuna|h||||||2gk|1xa|o
+Hotel Glória|h|||Bláthy Ottó utca 22|1089||262|2as|o
+Hotel Griff Junior|h|1||Bartók Béla út 152/b|1115||22p|1qz|o
+Hotel Kristal|h|||Társ utca 9|1118||27t|1r5|o
+Hotel Luna ***|h|3||Vegyész utca 17|1116||1vo|1vd|o
+Hotel Mediterran|h|||Budaörsi út 20/A|1118||27g|1ql|o
+Hotel Memories Budapest|h|||Wesselényi utca 4|1077||2ae|20c|o
+Hotel Memories Oldtown|h|||Bástya utca 33|1056||28g|20e|o
+Hotel Metro|h|3||Kresz Géza utca 1|1132||2en|1yw|o
+Hotel Mika Downtown|h|||Kazinczy utca 47|1075||2b6|20h|o
+Hotel Museum Budapest|h|4|||||29m|215|o
+Hotel Noé|h|||Királyok útja 301|1039||341|23a|o
+Hotel Oswaldo|h|||Vörösmarty utca 44|1201||1sq|2d0|o
+Hotel Ottofiori|h|||Bástya utca 20|1056||28g|20a|o
+Hotel Palota City|h|3||Régi Fóti út 59|1152||2su|2ia|o
+Hotel President|h|4||Hold utca 3-5|1054||2ce|1y9|o
+Hotel Rose City|h|||Rózsahegy utca 3/b|1024||2f5|1s4|o
+Hotel Rubin|h|||Dayka Gábor utca 3|1118||23l|1p5|o
+Hotel Rum|h|||Királyi Pál utca 4|1053||28o|1zz|o
+Hotel Swing|h|3|||||26i|22q|o
+Hotel Tanne|h||||||2h6|11f|o
+Hotel Thomas|h|3||Liliom utca 44|1094||26i|23d|o
+Hotel Tiliana|h|4||Hárshegyi út 1-3|1021||2h9|1c6|o
+Hotel Ventura|ah|3||Fehérvári út 179|1119||1yl|1uc|o
+Hotel Veritas|h|||Mogyoródi út 8|1143||2cb|2dt|o
+Hotel Zenit Budapest Palace|h|||Apáczai Csere János utca 7|1051||29w|1xh|o
+Hotel Zugló|h|||Nagy Lajos király útja 204|1149||2hb|2cd|o
+Hotel di Verdi|h|||Thaly Kálmán utca 43|1096||26f|25b|o
+House Beletage|mh|||Mária utca 8|1085||295|22s|o
+Hunguest Hotel Platánus|h|3|||||25h|2bh|o
+Híd Szálló|h|||Szobránc utca 10-12|1143||2cn|2ch|o
+Ibis Budapest Castle Hill|h|3||Krisztina körút 41-43|1013||2ay|1r5|o
+Ida Panzió|h|||Bod Péter utca 20|1112||25f|1p1|o
+Ikonik Parlament|h|4||Kálmán Imre utca 19|1054||2d8|1yc|o
+Infinity Budapest Hotel|h||||||24g|22r|o
+Inner City hostel|ah||||||2bj|1zy|o
+InterContinental|h|||Apáczai Csere János utca 12-14|1051||2al|1wv|o
+IntercityHotel Budapest|h|||Baross tér 7-8|1087||2b4|267|o
+Interflat Youth Hostel|ah|||Podmaniczky utca 27|1067||2du|1zv|o
+Island Hostel Budapest|ah||||1007||2gz|1wj|o
+Jet Setter Appartment|mh||||||2dj|1u1|o
+Jimi Hendrix Guesthouse|ah|||Mikszáth Kálmán tér 4|1088||28i|226|o
+Jo&joe|h|||Dohány utca 35|1074||2aj|22h|o
+K+K Opera Hotel|h|||Révay utca 24|1065||2c0|1zk|o
+K4 Apartments|h||||||29l|1za|o
+K46 Residence Budapest|h||||||2bp|20n|o
+KM Saga Guest Residence|mh|||Lónyay utca 17|1093||27g|20o|o
+Kalocsa Panzió|ah|||Kalocsai utca 85|1141||2hj|2mi|o
+Karla Hotel|h|||Péterfy Sándor utca 19|1076||2bz|25x|o
+Katalin Panzió|mo|||Gyepű utca 4-6|1224||1nw|18p|o
+Kempinski Hotel Corvinus Budapest|h|||Erzsébet tér 7-8|1051||2ai|1y3|o
+Kerekes Pension|h||||||2im|26r|o
+Kerékpár szerviz|mo|||Köztemető utca 71|1201||1qh|2gp|o
+Kispesti szálló|ah||||||1xi|2r9|o
+Klebelsberg Kastély|h|4||Templom utca 12|1028||2tr|18w|o
+Kocsis Szálló|ah|||Kocsis utca 5|1119||21u|1ug|o
+Kozmo Hotel Suites & Spa|h|||Horváth Mihály tér 17|1082||28n|249|o
+La Prima Fashion Hotel|h|||Piarista utca 6|1052||29j|1y3|o
+La Rouge|h|4||Semmelweis utca 25|1052||2a4|1zf|o
+Lavender Circus Hostel|ah|||Múzeum körút 37|1053||28r|20l|o
+Leo Boutique Rooms|h|||Kossuth Lajos utca 2/a|1053||29i|1z1|o
+Leonardo Hotel Budapest|h|||Tompa utca 30-34|1094||269|23s|o
+Liechtenstein Apartments|mh||||||2ai|21s|o
+Live Hostel|ah|||Rákóczi út 27/b|1088||2a4|220|o
+Lánchíd 19 Design Hotel|h|||Lánchíd utca 19|1013||2ac|1v3|o
+Maison Bistro & Hotel|h|||Országház utca 17|1014||2cc|1rz|o
+Mamaison Residence Izabella|h||||||2dn|223|o
+Manzard panzió - hotel|h|||Bláthy Ottó utca 21|1089||267|2b0|o
+Marbles Residence|h||||||27l|235|o
+Mariposa Boutique Apartments|h|||Pillangó utca 22|1149||2cg|2fr|o
+Marmara Hotel|h|||Nagy Ignác utca 21|1055||2ea|1yd|o
+Marriott|h|5||Apáczai Csere János utca 4|1051||29x|1xb|o
+Maverick Downtown|ah|||Ferenciek tere 2|1053||299|1yv|o
+Maverick Student Lodge|ah||||||26y|211|o
+Meander Hostel|ah|||Ó utca 37|1066||2cp|201|o
+Meat Heaven|h||||||2cj|213|o
+Mediterranean Oasis|mh||||||2aw|25q|o
+Medosz Hotel|h||||||2cu|20k|o
+Meininger Budapest Great Market Hall|h|||Csarnok tér 2|1093||27f|20a|o
+Mera|h||||||2ck|1yw|o
+Mercedes Garden|mh|||Meggyvágó utca 8|1223||1rj|1ik|o
+Mercure Budapest Castle Hill|h|4||Krisztina körút 41-43|1013||2az|1r4|o
+Mercure Budapest City Center|h|||Váci utca 20|1052||29q|1ya|o
+Mercure Korona Hotel|h|||Kecskeméti utca 14|1053||28k|20j|o
+Miceklak|ah|||Fogaras utca 26|1202||1th|2n7|o
+Milford Suites Budapest|h||||||2c8|1tk|o
+Millennium Court|h|||Piarista utca 4|1052||29h|1y2|o
+Mini Panzió|h|||Toldi sor 5|1152||2s8|2hv|o
+Mirage Medic Hotel|h|||Dózsa György út 88|1068||2f1|257|o
+Mogyoródi Hostel|h|||Mogyoródi út 17|1149||2cm|2en|o
+Mohácsi vendégház|mh|||Bimbó út 25/A|1022||2fa|1r5|o
+Moment Lodge|mh|||Zagyva utca 6|1224||1k8|1jz|o
+Munkásszálló|ah|||Kunigunda útja 25|1037||2pr|1td|o
+Mustache Hostel|ah|||Krúdy Gyula utca 12|1088||28o|22p|o
+Mátyás Hotel|h||||||2ec|30s|o
+NETIZEN Budapest Centre|ah||||||2ap|23h|o
+NH Budapest City|h|4|||||2ey|1y1|o
+NH Collection Budapest City Center|h|||Osvát utca 2-8|1073||2at|23f|o
+Nemzeti Budapest - Mgallery|h||||||2af|23b|o
+Nexto|h|3||Dessewffy utca 36|1066||2d5|1zu|o
+Njoy Budapest Hostel|ah|||Rákóczi út 9|1088||29u|20v|o
+Noble Hotel|h||||||29l|1za|o
+Nova City Aparthotel|mh|||Szövetség utca 27|1074||2bm|23x|o
+Novotel|h|||Alkotás utca 63-67|1123||285|1q2|o
+Onefam Budapest Hostel|ah|||Rumbach Sebestyén utca 6|1075||2aj|203|o
+Opera Garden Hotel & Apartments|h|4||Hajós utca 24|1065||2ck|1zc|o
+Opera Hostel|ah|||Ó utca 13|1066||2c7|1zb|o
+Otthon Szálló|h|||Miskolci utca 36|1147||2iy|2gv|o
+Pal's Hostel|ah|||Szent István tér 3|1051||2be|1ya|o
+Panna Panzió|h|||Mártírok útja 156-158|1202||1ud|2iu|o
+Panzió|mo||||||2c2|2gc|o
+Park Plaza Budapest|h|||Bem rakpart 16-19|1011||2c4|1ui|o
+Park Residence Budapest|h|||Paulay Ede utca 3|1061||2b1|1z0|o
+Passzió Panzió|h|||Zoborhegy utca 34/b|1141||2im|2k7|o
+Peregrinus Hotel|h|3||Szerb utca 3|1056||28a|1zh|o
+Petite Maison|h||||||2ch|1ru|o
+Premium APTS|h|||Országbíró utca 44-46|1139||2jz|26m|o
+Prestige Hotel|h|||Vigyázó Ferenc utca 5|1051||2bl|1x1|o
+Professzor Vendégház|mh|3|||||25d|1z1|o
+Promenade City Hotel|h|||Váci utca 22|1052||29n|1y8|o
+Pullman|h||||||2ck|1zr|o
+Queen's Court Hotel & Residence|h|5||Dob utca 63|1074||2br|224|o
+Radisson Blu Béke Hotel|h|4||Teréz körút 43|1067||2do|207|o
+Radisson Collection Hotel|h|||Szent István tér 13-14|1051||2br|1yg|o
+Radisson Hotel Budapest BudaPart|h|||Dombóvári út 25/a|1117||22k|1yv|o
+Ramada|h|||Íves út 16|1044||33f|2eq|o
+Rastel Hostel|ah|||Vajdahunyad utca 4|1082||289|23x|o
+Residence Baron|h|4||Só utca 4|1056||280|1zm|o
+Retro|h|||Záhony utca 10|1031||2sg|1xv|o
+Richter Hotel Pansio|h|||Columbus utca 20|1145||2ez|2bu|o
+Rooftop City Residence|h||||||2ce|278|o
+Ráday Panzió|mh||||||1xp|31k|o
+Róna Hotel|ah||||||2gv|2cf|o
+Salesianum Kollégium|ah|||Bécsi út 173|1032||2m7|1se|o
+Sas Club Hotel|h|||Törökbálinti út 51-53|1121||259|1gh|o
+Season Hostel 2|ah|||Bakfark Bálint utca 1-3|1027||2dv|1rk|o
+Shantee House|ah|||Takács Menyhért utca 33|1113||242|1s1|o
+Silk Road Hotel|h|||Pillangó utca 22|1149||2ci|2ft|o
+Silver Hotel Budapest City Center|h|||Hunyadi tér 11|1067||2d4|229|o
+Sissi|h|3||Angyal utca 33|1094||26p|235|o
+Six Inn Hotel|h|3||Rózsa utca 85|1064||2e3|21y|o
+Smart Hotel Budapest|h|4||Lövölde tér 4|1068||2dg|23j|o
+Soho Boutique Hotel|h|4||Dohány utca 64|1074||2au|22s|o
+St. George Residence|h|||Fortuna utca 4|1014||2c9|1se|o
+Staff House|ah|||Görgey Artúr út 24/b|1042||2tg|2ai|o
+Star City Hotel|h|||István utca 14|1078||2co|263|o
+Stunning View near Synagogue AIRBNB|mh||||||2a1|214|o
+Sun Resort|h||||||27g|24z|o
+Szentmihályi Apartman|h|||Szentmihályi út 22|1154||2rm|2hq|o
+Szőnyi Garden Hotel|h|||Szőnyi út 38-40|1142||2j9|2ae|o
+T62 Hotel|h|||Teréz körút 62|1066||2e0|1zd|o
+The Amberlyn Suite Hotel|h|||Rökk Szilárd utca 4|1085||296|232|o
+The Loft Budapest|h|3|||||2a6|1y0|o
+The Loft Hostel|ah|||Veres Pálné utca 19|1053||28j|1zc|o
+The Magazine Hotel & Apartments|h|||Szent István tér 4-5|1051||2bg|1y8|o
+The Three Corners Hotel & Resort|h|||Október 6. utca 20|1051||2br|1xn|o
+The Three Corners Hotel Art|h|3||Királyi Pál utca 12|1053||28i|204|o
+The Three Corners Lifestyle Hotel|h|||Hőgyes Endre utca 4|1092||276|228|o
+Thermal Margaret Island|h|4||Margitsziget|1007||2kp|1y4|o
+Three Corners Avenue|h||||||2c7|20m|o
+Tiger Tims Place|ah|||Teréz körút 58|1066||2dx|1ze|o
+Timon|h|3||Üllői út 329|1184||1xb|2su|o
+Trafic|ah|||Rákóczi út 8/a|1072||29y|20p|o
+Treestyle Hostel Budapest|ah|||Wesselényi utca 32|1077||2b0|21v|o
+Triplem Hotel|h|4||Baross utca 108|1082||28b|26c|o
+Tulip Inn|h|3||Üllői út 94-98|1089||252|29u|o
+Udvarrom|ah|||Klauzál utca 21|1072||2aw|21z|o
+Urban Nest Private Hostel|ah|||Tavaszmező utca 7-15|1084||28p|24y|o
+Verdi Budapest Aquincum|h|5||Árpád fejedelem útja 94|1036||2lt|1wd|o
+Verno House|h||||||2c2|1xk|o
+Viktória Hotel|h|||Csömöri út 198|1161||2k2|2vn|o
+Villa Aqua|mh||||||2uw|1wh|o
+Villa Júlia|mh||||||2fc|1l9|o
+Villa Korall|mh|||Radóc utca 19|1118||233|1kl|o
+Villa Korda Hotel|h|3||Szikla utca 9|1025||2k7|1nb|o
+Viola kollégium|ah|||Viola utca 23-25|1094||25v|24i|o
+Visit Kollégium|ah|||Vásárhelyi Pál utca 2|1114||24r|1wh|o
+Vitae Hostel|ah|||Erzsébet körút 50|1073||2bz|221|o
+Walking Bed Budapest Hostel|ah|||Gönczy Pál utca 1|1093||27s|20a|o
+West Side Hostel|ah||||||2dv|1zh|o
+Westend Hostel|ah||||||2fm|1zz|o
+Williams Guesthouse|h||||||2bw|224|o
+Wonder|h|||Király utca 36|1061||2bi|20a|o
+Z|ah||||||2cd|21e|o
+Zarándokszállás|mh|||Mátyás király út 53/b|1125||2dd|1a5|o
+Zen House|h||||||2ir|1sp|o
+Zsofi's House|ah|||Szent István körút 15|1055||2ek|1xw|o
+easyHotel Budapest Oktogon|h|||Eötvös utca 25/A|1067||2de|213|o
+ibis Budapest Centrum|h|||Ráday utca 6|1092||287|20w|o
+ibis Budapest City|h|||Akácfa utca 1-3|1072||2al|22v|o
+ibis Styles Budapest Center|h|||Rákóczi út 58|1074||2at|23o|o
+pop-up hostels Citadella|ah|||Szüret utca 18|1118||26k|1un|o
+Árbi Apartman Hotel|ap|||Rigó utca 3|1085||28m|23s|o
+Áurea Ana Palace Hotel|h|5||Akadémia utca 15-17|1054||2ce|1wh|o
+Írisz Panzió|mo||||||2zm|1we|o
+Óbudai Diák Hotel|ah|||Kunigunda útja 25|1037||2pn|1t3|o
+SmartApart Óbuda|ap||12|Kunigunda útja 14|1037||2or|1t3|mo
+57 apartment|ap||||||2bv|213|mo
+7Seasons Apartments|ap|||Király utca 8|1061||2b2|1z9|mo
+Aboriginal Budapest Apartments|ap|||Székely Mihály utca 3|1061||2bh|204|mo
+Agape Apartments|ap|||Akácfa utca 12-14|1072||2at|22g|mo
+Alma Apartment|ap|||Almássy utca 3|1077||2bj|23m|mo
+Amber Terrace Studios|ap||||||28u|1z4|mo
+Apartman 4 you|ap||||||29o|1zh|mo
+Apartment Rouge|ap||||||2f7|1yw|mo
+Apartment St. Michael|ap|||Béla utca 108|1162||2i7|2v1|mo
+Appartement touristique (nom non renseigné)|ap||||||2b8|202|mo
+Appartement touristique (nom non renseigné)|ap||||||2e5|215|mo
+Appartement touristique (nom non renseigné)|ap||||||2bq|21e|mo
+Appartement touristique (nom non renseigné)|ap||||||27j|214|mo
+Appartement touristique (nom non renseigné)|ap||||||284|22p|mo
+Appartement touristique (nom non renseigné)|ap||||||28p|207|mo
+Aster Budapest|ap|||Ráday utca 18|1092||27r|21e|mo
+Budai Zöldövezet Apartmanház és Rendezvény Központ|ap|||Rácz Aladár út 45|1121||270|1gl|mo
+Carolina Apartman|ap||||||263|1s4|mo
+Central European University Residence Center|ap||||||2ct|2ry|mo
+Chalet (nom non renseigné)|ch||||||36z|25f|mo
+Christoph’s Central Apartment|ap||||1056||28b|1yz|mo
+City Rooms|ap||||||28w|1z2|mo
+Dream Destination Apartment Budapest|ap|||József utca 45|1084||290|24w|mo
+Elisabeth Suite Budapest|ch|||Erzsébet körút 35|1073||2br|22g|mo
+Erkel 18 Apartman|ap|||Erkel utca 18|1092||27z|21b|mo
+Erkel Apartment|ap|||Erkel utca 14/a|1092||27r|20w|mo
+Feel Different Budapest Apartments|ap|||Arany János utca 7|1051||2bu|1ww|mo
+Ferencvárosi Víztorony|ap|||Víztorony köz 8|1097||22g|2as|mo
+Hi5 Apartments Budapest|ap|||Fehér Hajó utca 8-10|1052||2aa|1y9|mo
+HotTub Comfy Apartment|ap|||Weiner Leó utca 18|1066||2dh|1zj|mo
+Hôtel (nom non renseigné)|h|||Kőbányai út 19|1087||28a|29d|mo
+Hôtel (nom non renseigné)|h||||||289|23i|mo
+Hôtel (nom non renseigné)|h||||||2al|21l|mo
+Hôtel (nom non renseigné)|h||||||1x0|2xs|mo
+Hôtel (nom non renseigné)|h|||Kerepesi út 87|1106||2cs|2rv|mo
+Hôtel (nom non renseigné)|h||||||23c|1q3|mo
+Hôtel (nom non renseigné)|h||||||28r|1vc|mo
+Ili apartment|ap|||Mikszáth Kálmán tér 4|1088||28j|225|mo
+Imagine Budapest Loft Apartments|ap||||||2b7|24m|mo
+International Train Station WiFi|ap||||||2ci|26h|mo
+Judit Apartmanok|ap|||Victor Hugo utca 25-27|1132||2gg|1z4|mo
+Kaz 28|ap||||||2at|20y|mo
+Kiss Budapest Center|ap|||Katona József utca 4/B|1137||2ex|1yl|mo
+Kornélia Residence|ap|||Fehérvári út 54-56/b|1117||22p|1w3|mo
+Krisco Apartments Downtown|ap|||Rákóczi út 26|1072||2a8|21s|mo
+Károly Corner Residences|ap||||||2a1|205|mo
+Lavender Circus Apartments|ap|||Lovag utca 22|1066||2df|1zu|mo
+Loft Astoria|ap||||||29n|207|mo
+Loft House Budapest|ap||||||2a5|21l|mo
+M&M Apartment Budapest House|ap|||Csengery utca 15|1074||2cb|22r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2ak|212|mo
+Maison d'hôtes (nom non renseigné)|mh|||Weiner Leó utca 6|1066||2d9|1z9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2cr|20s|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2aq|200|mo
+Maria's Apartment|ap|||Kapás utca 44|1027||2ea|1sy|mo
+Marone Suites|ap|||Horváth Mihály tér 15|1082||28n|24h|mo
+Naturistland|ap|||Datolya utca 33|1163||2fg|2ws|mo
+Niké Ház|ap|||Szentendrei út 275/d|1039||2yb|1wf|mo
+Oasis Apartments|ap|||Liszt Ferenc tér 9|1061||2cc|21b|mo
+Omega Guesthouse Budapest|ap|||Rákóczi út 48-50|1074||2ao|23c|mo
+Ottila guest house|ap|||Bajnok utca 11|1063||2ed|22a|mo
+Paulay Downtown Apartments|ap||||||2ba|1zd|mo
+Prince Apartments|ap|||Kisfaludy utca 18-20|1082||282|23n|mo
+Rumor Apartments|ap||||||2bg|1y8|mo
+Római parti vendégház|ch|||Rozgonyi Piroska utca 36|1031||2vv|21c|mo
+The Little Pearl|ap||||||2fp|1yb|mo
+Vagabond Gozsdu|ap|||Holló utca 12-14|1075||2b1|205|mo
+Walk Inn Vaci 42|ap||||||28v|1yr|mo
+axel nyil oft|ap||||||2cu|1zt|mo

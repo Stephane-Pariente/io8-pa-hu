@@ -1,0 +1,6 @@
+@hu_bukkszek|47.8|19.9|hu|Bükkszék
+Ház a tónál vendégház|mh||5||||1kg|1ip|o
+Diófa vendégház|mh||||||1g2|24c|o
+Forrás fogadó és étterem|mh||||||1gb|248|o
+Tequila Panzió|mh|||Fürdő út 12|3335||1hu|23q|o
+Vincze-villa|mh||||||1hg|24a|o

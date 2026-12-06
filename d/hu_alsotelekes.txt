@@ -1,0 +1,5 @@
+@hu_alsotelekes|48.2|20.5|hu|Alsótelekes
+Rigópohár Vendégház|mh|||Béke utca 16|3735||1m8|179|o
+Rigópohár Vendégház - Pihenőház|mh||||||1ma|17c|o
+Ruda Hotel|h||||||1cn|xm|o
+Aranyló Vendégház|ap|||Petőfi Sándor utca 12|3735||1n9|15s|mo

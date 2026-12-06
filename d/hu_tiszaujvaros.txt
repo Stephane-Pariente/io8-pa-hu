@@ -1,0 +1,10 @@
+@hu_tiszaujvaros|47.8|20.9|hu|Tiszaújváros
+Tisia Hotel & Spa|h|4|112|Teleki Blanka út 4|3580||103|159|o
+Centrum Apartman|h|||Bocskai István utca 1|3580||10w|1bp|o
+Garden Panzió|mh|||Tompa Mihály utca 44|3580||11f|13x|o
+Kolozsi Vendégház|mh||||||1nb|22y|o
+Panzió|ah|||Mátyás király út 11|3580||107|10i|o
+Phőnix Hotel|h|3|||||10i|128|o
+Tisza Panzió és Apartman|h|||Szederkényi út 53|3580||110|16c|o
+Veronika Hotel|h|4|||3580||z2|13k|o
+Appartement touristique (nom non renseigné)|ap||||||118|167|mo

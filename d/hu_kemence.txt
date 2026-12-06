@@ -1,0 +1,9 @@
+@hu_kemence|47.8|18.7|hu|Kemence
+Aranytölgy szálló|h|||Nagyvölgy utca|2638||1l4|1hq|o
+Feketevölgy Panzió és Étterem|h||||||1es|1il|o
+Királyháza vendégház|mh||||||1gt|225|o
+Királyháza-alsó vadászház|mh||||||1fz|22u|o
+Kőrózsa Panzió|h|||Nagyvölgy utca|2638||1k3|1ix|o
+MOL kulcsosház|mh||||||1g2|22o|o
+Mathias lovasudvar|h||||||1fw|22x|o
+Öcsi bácsi kulcsosháza|ah||||||1k3|1ir|o

@@ -1,0 +1,4 @@
+@hu_tar|47.8|19.6|hu|Tar
+Júlia Vendégház|mh|||Táncsics utca 47|3073||170|153|o
+Mária mosolya kulcsosház|mh||||||14v|14d|o
+Süni vendégház|mh|||Szondy György utca 136|3073||16d|149|o

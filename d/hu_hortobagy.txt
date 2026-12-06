@@ -1,0 +1,6 @@
+@hu_hortobagy|47.4|21.0|hu|Hortobágy
+Sóvirág Vendégház|mh||6|Czinege János utca 52-53|4071||1eh|1c0|o
+Sasfészek|mh||3|Petőfi tér 4|4071||1ea|16l|o
+Hortobágyi Kemencés Vendégház|mh||||||1ez|16z|o
+Ökotúra Vendégház|mh|2|||||1ed|1cv|o
+Auberge de jeunesse (nom non renseigné)|ah||11||4071||1hx|148|mo

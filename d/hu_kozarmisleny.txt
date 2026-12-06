@@ -1,0 +1,7 @@
+@hu_kozarmisleny|45.9|18.1|hu|Kozármisleny
+Piroska vendégház|mh||2||||153|1gm|o
+Center Grill|mh||||||15z|1fb|o
+SEVA Panzió|mh||||||15x|1f1|o
+Toldi Rendezvényház|h||||||18c|1el|o
+Toldy söröző panzió és étterem|h|||Toldi utca 53|7761||155|1fz|o
+Üszögi Batthyány Kastély|ah||||||18w|1cy|o

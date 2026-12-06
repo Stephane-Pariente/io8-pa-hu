@@ -1,0 +1,13 @@
+@hu_oroshaza|46.3|20.3|hu|Orosháza
+Brill Hotel Orosháza|h|3|24|Kossuth Lajos utca 24|5900||20k|2tu|o
+Alföld Gyöngye|h||||||218|2lw|o
+Békés Megyei Rendőr-főkapitányság Pihenőháza|mh||||||22v|2ia|o
+Corvus Aqua|h|3||Hűvös utca 1|5904||22i|2j2|o
+Fehér Hattyú Étterem & Panzió|h||||||220|2jc|o
+Fortuna Panzió|mh||||||21d|2i5|o
+Föld-Vár-Lak|mh||||||1s1|3vy|o
+Hotel Flóra**|h|2||Hűvös utca 8|5904||234|2iw|o
+Hotel Napsugár|h|||Hűvös utca 2-4|5904||22b|2jb|o
+Nagymágocs turistaszálló|ah||||||27s|1b6|o
+Pepe Club Panzió|mh||||||20r|2sd|o
+Vörös Kakas Vendégház|mh||||||1he|34k|o

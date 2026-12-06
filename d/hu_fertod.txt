@@ -1,0 +1,8 @@
+@hu_fertod|47.5|16.7|hu|Fertőd
+Hotel - Patonai Panzió|h|||Fő út 4|9431||xa|19r|o
+Kúria vendégház|mh|||Szent István utca 61|9431||w9|1dr|o
+Nóra Vendégház|mh|||Kertész köz 2|9431||x5|1ck|o
+Rábensteiner Panzió|mh|||Fő út 10|9431||x8|19h|o
+Appartement touristique (nom non renseigné)|ap|||Mikes Kelemen utca 2/B|9431||vb|194|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kertész köz 1|9431||x5|1ck|mo
+Maison d'hôtes (nom non renseigné)|mh|||Szent István utca 61|9431||wa|1dp|mo

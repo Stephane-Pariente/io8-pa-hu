@@ -1,0 +1,10 @@
+@hu_tapolca|46.7|17.3|hu|Tapolca
+Hunguest Hotel Pelion|h||228|Köztársaság tér 10|8300||1fs|13i|o
+Hotel Gabriella|h|3|15||||1ed|138|o
+Bauxit hostel|ah||||||1eq|11o|o
+Betty vendégház|mh||||||1d6|x3|o
+Lovász apartman|mh||||||1e5|za|o
+Merengő pihenőház|mh||||||1pg|17m|o
+Szent György Panzió és Étterem|h|||Kisfaludy Sándor utca 1|8300||1eu|13u|o
+T&T Bor és vendégház|mh||||||1ou|17w|o
+Maison d'hôtes (nom non renseigné)|mh||||||1n3|177|mo

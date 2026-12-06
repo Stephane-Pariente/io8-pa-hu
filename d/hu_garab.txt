@@ -1,0 +1,7 @@
+@hu_garab|47.8|19.5|hu|Garáb
+Főnix Apartmanház|mh|||Petőfi Sándor utca 41|3067||1db|13q|o
+Gesztenyés Vendégház|mh|||Petőfi Sándor utca 3/2|3067||1dr|12u|o
+Grabensia Fogadó|mh|||Petőfi Sándor utca 41|3067||1df|13k|o
+Iskolamester Apartmanház|mh|||Petőfi Sándor utca 29|3067||1dg|13h|o
+Pajta Villa|mh|||Klátyik tanya 1|3067||1bp|11x|o
+Vadvirág Apartmanház|mh|||Petőfi Sándor utca 35|3067||1dd|13i|o

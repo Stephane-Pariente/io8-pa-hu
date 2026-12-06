@@ -1,0 +1,9 @@
+@hu_pilismarot|47.6|18.7|hu|Pilismarót
+Alexandra Vendégház (Bezárt)|mh|||Akácos út|2028||1iq|1je|o
+Duna-liget üdülő|h|||Akácos út|2028||1j0|1is|o
+Hamvaskői Vadászház|mh|||Hamvaskői út 1|2028||188|126|o
+Hoffmann Kunyhó-Vadászház|mh|||Hoffmann út 2|2028||11q|186|o
+Kishíd Vendégház Pilismarót|mh|||Kishíd utca 4|2028||1ew|1c8|o
+Kék Lámpás Vendégház|mh|||Dobozi Mihály utca 47|2028||1dp|1c4|o
+Patakparti Vendégház (Benkovics Ház) Pilismarót|mh|||Esztergomi út 2|2028||1fd|1cf|o
+Vár-Lak Vendégház|mh|||Vár utca 1|2028||1e7|1cw|o

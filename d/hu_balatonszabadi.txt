@@ -1,0 +1,4 @@
+@hu_balatonszabadi|46.7|18.0|hu|Balatonszabadi
+A Grund Apartman|ap|||Vak Bottyán utca|||1h0|119|mo
+Balaton Apartman|ap|||Rákóczi Ferenc utca|||1jc|144|mo
+Koppány Vendégház|ap||||||189|19u|mo

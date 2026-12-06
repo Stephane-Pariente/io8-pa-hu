@@ -1,0 +1,11 @@
+@hu_palkonya|45.7|18.2|hu|Palkonya
+Bella Vendégház|mh|||Fő utca 63/a|7771||1i0|1hi|o
+Borostyán Vendégház|mh|||Fő utca 98|7771||1jh|1gc|o
+Borvirág vendégház|mh|||Pincesor 23|7771||1hq|1hw|o
+Fecskeház fogadó|mh||||||1ih|1gw|o
+Parázs Vendégház|mh|||Fő utca 49|7771||1hv|1hl|o
+Pertu Porta|mh|||Fő utca 110|7771||1k2|1fw|o
+Rózsa Vendégház|mh|||Fő utca 102|7771||1jn|1g7|o
+Vadvirág Vendégház|mh|||Fő utca 9/1|7771||1ji|1g5|o
+Vaj Bisztró és Vendégház|mh|||Fő utca 42|7771||1i2|1h9|o
+Éva|mh||||||17u|19a|o

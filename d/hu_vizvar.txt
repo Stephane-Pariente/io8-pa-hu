@@ -1,0 +1,5 @@
+@hu_vizvar|45.9|17.1|hu|Vízvár
+Dráva vendégház|mh||||||16o|1ef|o
+Faházak|mh||||||1gw|zh|o
+Vízvári vízház|mh||||||1lv|xi|o
+Édenpark|mh|||Dráva utca 31|7588||1g9|z5|o

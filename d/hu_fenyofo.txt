@@ -1,0 +1,7 @@
+@hu_fenyofo|47.2|17.6|hu|Fenyőfő
+Fehér Akác Pihenőház - Vendégház|mh|||Petőfi Sándor utca 4|8432||15m|19y|o
+Hoffmann Vendégház 1|mh|||Petőfi Sándor utca 1|8432||15q|19s|o
+Hoffmann Vendégház 2|mh|||Dózsa György utca|8432||15h|1ak|o
+Homoktövis Vendégház|mh|||Kossuth utca 27|8432||167|1b2|o
+Naprózsa Vendégház|mh|||Boróka utca 5|8432||14y|197|o
+Szikla vendégház|mh||||||15c|1ap|o

@@ -1,0 +1,7 @@
+@hu_becske|47.7|19.2|hu|Becske
+Plébánia (szállás)|mh||||||1bu|1kr|o
+Sárga Ház A Kék Úton|mh|||Kossuth Lajos út 16|2693||1mi|1e1|o
+TeleKék Vendégház|mh||||||1n2|1dj|o
+Appartement touristique (nom non renseigné)|ap||||||1d7|1kj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Fő út 21|2693||1mk|1d4|mo
+Plébánia (szállás)|ch||||||1mm|1dd|mo

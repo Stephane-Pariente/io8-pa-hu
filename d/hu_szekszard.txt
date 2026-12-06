@@ -1,0 +1,52 @@
+@hu_szekszard|46.2|18.5|hu|Szekszárd
+Sió Motel|mo||55||||1dg|1l9|o
+Hotel Zodiaco|h|3|27|Szent László utca 19|7100||164|1jb|o
+Hotel Merops Mészáros|h|4|22|Kossuth Lajos utca 19|7100||16k|1k6|o
+Diófa Étterem és Panzió|mh||14|Külterület|7100||1cv|1d9|o
+Nádasdi ház|mh||10|Rákóczi utca 10|7100||16c|1k8|o
+Keselyűsi vendégház|mh||9||||yt|2r4|o
+Elysium Estate|mh||7|Borzsák Endre utca 7|7100||169|1ff|o
+Ezerjó vendégház|mh||7|Ezerjó köz 6|7100||18f|1jj|o
+Megacentrum panzió|mh||7|Tartsay Vilmos utca 8|7100||134|1ml|o
+Petra vendégház|mh||7|Kerámia utca 64|7100||yr|1io|o
+Lótuszvirág vendégház|mh||6|Hosszúvölgy utca 41|7100||16o|1cp|o
+Strázsa vendégház|mh||6||||uz|1d0|o
+Belvárosi vendégház|mh||4|Garay tér 18|7100||15d|1jg|o
+Munkácsy Villa|mh||4|Munkácsy Mihály utca 39|7100||14b|1iq|o
+Cinti vendégház|mh||3||||13a|1km|o
+Gyűszű birtok vendégház|mh||3|Sárköz utca 11-14|7100||zl|1gx|o
+Kőrózsa vendégház|mh||3|Esze Tamás utca 17|7100||17q|1jm|o
+Lehel vendégház|mh||3|Lehel utca 11|7100||14v|1io|o
+Tornácos a Cinkában vendégház|mh||3|Cinka utca 114|7100||w5|1hk|o
+Vadász apartman|mh||3||||11y|170|o
+Zoenik Panzió|mh||3|Béri Balogh Ádám utca 36/A|7100||13e|1jy|o
+Gesztenyés vendégház|mh||2||||107|1dm|o
+Horváth Vendégház|mh||2||||17w|1lh|o
+Kerékhegy Vendégház|mh||2|Kerékhegy utca 18|7100||16k|1cg|o
+Klapka Vendégház|mh||2||||17i|1ix|o
+Ég & Föld Borvendégház|mh||2||||136|1ga|o
+Baranya vendégház|mh||||||zb|19u|o
+Cseligevi vendégház|mh||||||136|1fh|o
+Csötönyi vendégház|mh||||||zh|1a6|o
+Fogadó a Patkolókovácshoz|mh||||||15c|1en|o
+Gyógygödör Panzió|mh||||||zs|1id|o
+LeVadászLak|mh|||Ezerfürtű utca 2|7100||19p|1h5|o
+Szekszárd Szálló|h|||Garay tér 1|7100||15d|1jz|o
+Szépkert vendégház|mh|||Rákóczi utca 158|7100||1cf|1lo|o
+Tó meletti vendégház|mh||||||zr|1ae|o
+Vasmacska vendégház|mh||||||13o|31a|o
+Vass-Villa|mh|||Nagybödő|||159|1ed|o
+Zarándokszállás|mh||||||1e0|1q9|o
+Zsófi vendégház|mh||||||15y|1dn|o
+Édes álom vendégház|mh|||3/1|7100||13m|24c|o
+Feketególya fogadó|ap||2||||zj|2pf|mo
+Belvárosi Nemes Apartmanház|ap|||Munkácsy Mihály utca 43|7100||148|1ir|mo
+Csatári ház|ap|4||Csatári utca 56|7100||zt|1i9|mo
+Gárdi apartmanház|ap|||Parászta utca 7|7100||18w|1kj|mo
+Intstud Apartman|ap||||||158|1iy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||141|27t|mo
+Sxrd|ap||||||13h|1eh|mo
+Szatmári Apartman|ap|||Pásztor utca 2|7100||1c0|1lx|mo
+Sötétvölgyi erdészház|ch||||||12j|x1|mo
+Sötétvölgyi gyermektábor|ch||||||13f|zd|mo
+Zarándokszállás|ch||||||15y|1km|mo

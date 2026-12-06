@@ -1,0 +1,7 @@
+@hu_zalalovo|46.7|16.4|hu|Zalalövő
+Dedesi vendégház|mh||||||117|1h5|o
+Gólyafészek vendégház|mh||||||14v|1c2|o
+Salla DSE Ifjúsági Tábor|ah|||Borostyán utca 18|8999||16r|1bj|o
+Tavirózsa Vendégház|mh|||Borostyán utca 16|8999||16e|1b8|o
+Pihenő apartman|ap||||||15h|1b2|mo
+Tavi Kedvenc Apartman|ap||||||168|1b7|mo

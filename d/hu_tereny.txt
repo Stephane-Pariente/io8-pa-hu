@@ -1,0 +1,5 @@
+@hu_tereny|47.8|19.3|hu|Terény
+Johannita Ifjúsági tábor|h||||||14t|12b|o
+Kiskérpusztai turistaház|mh||||||10g|182|o
+Szandavári Diáktábor|mh||||||zg|12y|o
+Árdai vendégház|mh||||||14o|12t|o

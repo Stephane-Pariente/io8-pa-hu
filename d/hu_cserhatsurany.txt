@@ -1,0 +1,4 @@
+@hu_cserhatsurany|47.8|19.3|hu|Cserhátsurány
+Aranybakancs vendégház és bisztró|mo|||Rákóczi út 26|2676||1cv|z0|o
+Dézsafürdő Vendégház|mh|||Rákóczi út 41|2676||1d1|zi|o
+Jópalócok Vendégház|mh||||||1gq|v8|o

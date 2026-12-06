@@ -1,0 +1,19 @@
+@hu_balatonkenese|46.9|17.9|hu|Balatonkenese
+Marina Port|h|4|74|Kikötő utca 2-4|8174||10h|1lk|o
+Baglyoska Vendégház|mh|||Sport utca 26|8174||zd|1r2|o
+Dolce Vita Hotel & Apartman|ap||||||12q|1kp|o
+Délceg Réce|h||||||10x|1l3|o
+Hajnalka Nyaralóház|mh|||Óvoda utca 18|8174||120|1l4|o
+Hotel Kenese Port|h|||Parti sétány 87|8174||yg|1rx|o
+Katica Szállás|mh|||Nefelejcs utca 6|8174||126|1m4|o
+Kenese Bay Garden|h|||Parti sétány 51|8174||zg|1qa|o
+Kenese-Völgye Villapark|h||||||12u|1fg|o
+Kenessey Vendégház|mh|||Óvoda utca 6|8174||11z|1lg|o
+Mayer Apartman|mh|2|||||119|1pb|o
+Panorama Home Apartman|mh|||Part utca 12|8174||13c|1ih|o
+Parti Sétány Vendégház|mh|||Parti sétány 36|8174||103|1ow|o
+R & R vendégház|mh|||Óvoda utca 40|8174||129|1k9|o
+Sorompó Vendégház|mh|||Kikötő utca 1|8174||10t|1lx|o
+Villa Hegyalja|mh|||Hegyalja utca 4|8174||124|1o3|o
+Vörös Patak Apartmanház|mh|||Balaton körút 247|8174||150|181|o
+Leila apartman|ap|||Blaha Lujza utca 2|8174||130|1jv|mo

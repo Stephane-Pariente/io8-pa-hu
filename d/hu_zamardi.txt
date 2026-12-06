@@ -1,0 +1,35 @@
+@hu_zamardi|46.7|17.8|hu|Zamárdi
+Viktória Panzió|mh||8|Kossuth Lajos utca 1|8621||1ec|147|o
+Szabó Vendégház Zamárdi|mh||4|Rétföldi utca 51|8621||1co|152|o
+Csecsi Üdülö|mh|||Vécsey Károly utca 80|8621||1g7|1bl|o
+Familia|h|3||Endrédi út 1/a|8621||1ed|16t|o
+Galopp Lovas Üdülőfalu|mh|||Siófoki út 10|8621||1fj|1bu|o
+Hotel Amigo|h|2||Petőfi Sándor utca 16|8621||1er|150|o
+Hotel Napsugár|h||||||1eg|111|o
+Hotel Wellamarin|h|4||Eötvös utca 15/1|8621||1ff|133|o
+Ildikó apartmanház|mh|||Jegenye tér 4|8621||1ge|1c3|o
+Krisztina vendégház|mh|||Panoráma utca 4/6|8621||1f2|127|o
+Lantos Apartmanház|mh|||Zöldfa utca 16|8621||1el|zz|o
+Nikolett apartman|mh|||Rózsa utca 13|8621||1h8|1ep|o
+Platán Hotel Zamárdi|h|2||Damjanich utca 2|8621||1f8|14a|o
+Platánfa Vendégház|mh|||Vécsey Károly utca 1/B|8621||1fe|182|o
+Rácz Vendégház|mh|||Eötvös utca 3|8621||1ee|13k|o
+Rózsa panzió|mh|||Rózsa utca 54|8621||1hm|1gt|o
+Szent Jupát ház|h|||Tulipán utca 5|8621||1h7|1gc|o
+Szép-lak apartman|mh||||||1ge|1go|o
+Villa Bea|mh|||Orgona utca 1|8621||1hh|1hg|o
+Villa Klapka|mh|||Klapka György utca 38|8621||1gh|17h|o
+Zenit Magánszálláshely|mh|||Aradi utca 48|8621||1fa|167|o
+1000 jó villa|ap|||Siófoki út 53|8621||1gv|1gl|mo
+Bóna Vendégház|ap|||Batthyány utca 22|8621||1eg|14t|mo
+Chalet (nom non renseigné)|ch|||Vasvári Pál utca 15|8621||1fm|18f|mo
+Happy Sun Panzió és Apartman|ap|||Orgona utca 8|8621||1hv|1h8|mo
+Hôtel (nom non renseigné)|h||||||1eg|110|mo
+Középkelet-magyarországi Közlekedési Központ Zrt. Üdülője|ch||||||1h0|1cj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rózsa utca 4|8621||1h2|1eg|mo
+Művészeti Szakszervezetek Üdülője|ch|||Vécsey Károly utca 16|8621||1fi|18z|mo
+R-home apartman|ap|||Siófoki út 45|8621||1gr|1g5|mo
+SZGYF Üdülő|ch||||||1h0|1de|mo
+Szentlőrinci Önkormányzat üdülője|ap||||||1hl|1ij|mo
+Tieff Apartmanház|ap||||||1f3|142|mo
+Zephyr Apartman|ap|||Gáspár András utca 58|8621||1gm|19b|mo

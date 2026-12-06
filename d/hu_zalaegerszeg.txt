@@ -1,0 +1,24 @@
+@hu_zalaegerszeg|46.7|16.7|hu|Zalaegerszeg
+Arany Bárány Hotel|h||||||14b|14h|o
+Arielle panzió|mh|||Egerszeghegyi út 83|8900||11k|ua|o
+Beck´s corner motel|mo||||||13o|14y|o
+Betli Panzió|mh|||Pitypang utca 2|8900||1ak|zl|o
+Betli panzió|mo|||Ságodi út 94|8900||1ce|yb|o
+Béres vendégház|mh||||||1uc|13u|o
+Claudia vendégház|mh|||Körmendi út 16|8904||199|ru|o
+Fáraó vendégház|mh||||||17q|z9|o
+Hotel Göcsej|h|||Kaszaházi út 2|8900||165|146|o
+Jánkahegyi Gyuri Csárda|mh||||||zc|12q|o
+Kiskondás Étterem|h|||Hock János utca 53|8900||15u|x7|o
+Kántor vendégház|mh||||||14t|11m|o
+Levendulás Vendégház|mh|||Lejtős utca 2|8900||tn|103|o
+Leánykollégium|mh||||||14y|t0|o
+Szent Kristóf Apartmanhotel|h||||||147|140|o
+Viktória vendégház|mh||||||17n|zo|o
+Vándor Vigadó|mh|||Egerszeghegyi út|||11g|u9|o
+Willis Hotel|h|||Balatoni út 2/A|8900||14l|151|o
+Zöld elefānt vendégáz|mh||||||1gl|1k1|o
+Dózsaház Apartman|ap||5|Dózsa György utca 27|8900||140|11h|mo
+Hegyalja Apartman|ap||2||||yq|10q|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12u|1gh|mo
+Pater apartman|ap|||Dózsa György utca 21|8900||147|11k|mo

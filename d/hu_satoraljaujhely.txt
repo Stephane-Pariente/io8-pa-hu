@@ -1,0 +1,20 @@
+@hu_satoraljaujhely|48.2|21.5|hu|Sátoraljaújhely
+Vöröskő vendégház|mh||2|Lőtér utca 17|3945||1kl|ti|o
+Anita vendégház|mh||||||1fa|18j|o
+Berg panzió|mh||||||1in|152|o
+Csigaház vendégház|mh||||||1mh|un|o
+Csillagfény Panzió|h||||||1ju|15w|o
+Hotel Hunor|h||||||1n5|135|o
+Hotel Princeps|h|||V. István király útja 123|3980||1fk|114|o
+Múzeumkert panzió|mo||||||1th|ym|o
+Napsugár vendégház|mh||||||1mg|tn|o
+Rózsakert vendégház|mh||||||1i4|16e|o
+Smaragdvölgy Vendégház II.|mh||||||1ms|vi|o
+Szinyei Merse Kastély|mo||||||1hn|17s|o
+Turistaszálló|ah|||Torzsás utca 25|3980||1n3|12f|o
+Tündérvirág vendégház|mh||||||1n6|v3|o
+Várhegy Üdülő|h||||||1fx|11q|o
+Hegyi nyaraló|ap||2|Oremus utca|3980||1ep|13p|mo
+Kazinczy-szállás|ch||2|Kazinczy Ferenc utca 2|3980||1j0|171|mo
+Family Apartment|ch|||Stuller Antal utca 38|3980||1gb|14y|mo
+Szökőkút Vendégszállás|ap||||||1hs|17e|mo

@@ -1,0 +1,4 @@
+@hu_vertestolna|47.5|18.3|hu|Vértestolna
+Csillavirág vendégház|mh|||Petőfi Sándor utca 59|2833||zc|171|o
+Szent Antal Zarándokszállás|mh|||Petőfi Sándor utca 55|2833||zg|16w|o
+Vendégház|mh||||||119|14x|o

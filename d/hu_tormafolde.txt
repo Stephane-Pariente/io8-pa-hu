@@ -1,0 +1,7 @@
+@hu_tormafolde|46.4|16.4|hu|Tormafölde
+Mura Regnum Panzió|mh||8|Petőfi Sándor utca 133|8876||12r|1hf|o
+Artemisz vendégház|mh||||||11b|1ga|o
+Kalmár Vendégház-Vadászház|mh||||||un|14o|o
+Korona panzió|mh||||||w5|17k|o
+Turistaszálló|mh||||||172|16j|o
+Böjti Pince|ap||||||16r|1i8|mo

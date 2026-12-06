@@ -1,0 +1,26 @@
+@hu_kaposvar|46.2|17.6|hu|Kaposvár
+Kapos Hotel|h|3|80|Ady Endre utca 2|7400||17j|1g5|o
+Pannon Mentő Kft.|mo||40|Füredi út 53|7400||1bp|1el|o
+Csalogány Panzió|mh||||||141|1m2|o
+Csodaszarvas Panzió|mh||||||15h|2pq|o
+Daru Panzió|mh||||||1hh|1r1|o
+Deseda Panzió|mh|||Kemping utca 47|7400||1hb|1pj|o
+Fogadó a Bárányhoz|mh|||Városház utca 4|7400||177|1gn|o
+Golf Panzió és Étterem|mh|||Dr. Kaposváry György utca 2|7400||186|1dy|o
+Gyöngyvirág-kulcsosház|ah||||||zu|1ip|o
+Hotel Dorottya|h|4||Széchenyi tér 8|7400||17m|1i2|o
+Kaffka Margit Kollégium|ah|||Bajcsy-Zsilinszky utca 6|7400||17y|1ge|o
+Kastélyszálló Szarkavár|h||||||19c|127|o
+Lagom bistro&café (Vörös Fogadó)|mh||||||1k5|1dw|o
+Négyfenyő panzió|mh||||||1h9|1r8|o
+Pálma Panzió|mh|||Széchenyi tér 6|7400||17u|1i2|o
+volt magtár|mh||||||1pw|2wb|o
+Árnyas fűz apartman|mh||||||1zb|19c|o
+Appartement touristique (nom non renseigné)|ap||||||2dk|128|mo
+Centrum Lux 2 Apartmanok Kaposvár|ap||||||179|1gt|mo
+Hôtel (nom non renseigné)|h||||||169|1ev|mo
+Hôtel (nom non renseigné)|h||||||1wo|1k2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15o|1ij|mo
+Tópart Bogart|ap||||||2dg|128|mo
+Vackor tanya|ch||||||100|1dp|mo
+Wiener apartman|ap|||Tisza utca 21|7400||13u|1fq|mo

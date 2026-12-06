@@ -1,0 +1,13 @@
+@hu_lovasbereny|47.1|18.4|hu|Lovasberény
+Dióliget|mh|||Diós utca HRSZ.4021|8093||1jf|1e8|o
+Erzsébet Szálloda|h|||Erdősor üdülő 1|8093||1bs|1gt|o
+Hilltop Guesthouse|mh||||||14x|1g6|o
+Lovasberényi Kis Levendulás SóHázikó|mh||||||1ji|1cw|o
+MCSE észlelőház|mh|1|||||1jd|1dk|o
+Rovákja Vendégház Pátka|mh|||Szűzvári Liget 1|8093||1bg|115|o
+Üdülőszálló és Oktatási Központ|h||||||1c3|1gm|o
+1|ap||||||1cr|12h|mo
+2|ap||||||1ct|12i|mo
+3|ap||||||1cw|12j|mo
+4|ap||||||1cy|12j|mo
+5|ap||||||1d0|12k|mo

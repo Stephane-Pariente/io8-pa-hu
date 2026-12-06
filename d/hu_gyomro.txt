@@ -1,0 +1,5 @@
+@hu_gyomro|47.2|19.2|hu|Gyömrő
+Bagoly fogadó|h|||Munkás utca 18|2230||1p4|1ht|o
+Katalin-kúria|ap||3|Gumi út 4/a|2230||1ot|1ik|mo
+Alex Panzió|ap|||Üllői út 24|2230||1my|1gg|mo
+Appartement touristique (nom non renseigné)|ap||||||1df|164|mo

@@ -1,0 +1,8 @@
+@hu_mindszent|46.4|20.0|hu|Mindszent
+Apor vendégház|mh||||||yq|1er|o
+Bárka Szálló|ah||||||16s|uk|o
+Maison d'hôtes (nom non renseigné)|mh|||Kápolna utca 2/A|6630||xl|1da|mo
+Víziszony Szálláshelyek "A"|ch|||Nyárfa utca 3|6630||xg|1a4|mo
+Víziszony Szálláshelyek "C"|ch|||Fűzfa utca 1|6630||xi|1a9|mo
+Víziszony Szálláshelyek "E"|ch||||||xu|1aj|mo
+Víziszony Szálláshelyek "F"|ch|||Szőlő sor 19|6630||xe|1aq|mo

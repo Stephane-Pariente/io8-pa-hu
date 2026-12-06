@@ -1,0 +1,94 @@
+@hu_gyula|46.5|21.1|hu|Gyula
+Wellness Hotel Gyula****superior|h||68|Part utca 5|5700||13v|1ed|o
+Vica Apartman|mh||2|Régitemető utca 6/B|5700||167|1do|o
+Aba Apartman|mh||||||14t|1f5|o
+Anno Apartman|mh|||Tomcsányi utca 36|5700||15y|1dn|o
+Apartman Centrum|mh||||||14q|1f4|o
+Apartman a Várnál|mh||||||14l|1h2|o
+Aqua Hotel|h|||Part utca 7/c|5700||13k|1fm|o
+Aranykereszt Hotel|h|||Eszperantó tér 2|5700||142|1ca|o
+Babilon De Lux Apartman|mh|||Horváth Ferenc utca 6|5700||14i|1e5|o
+Balázs Szálló Apartman|mh|||Munkácsy Mihály utca 28|5700||150|1dv|o
+Belvárosi Apartmanház|mh|||Horváth Ferenc utca 3|5700||14c|1e4|o
+Beáta Panzió|mh||||||14y|1f4|o
+Bodza Apartman|mh|||Kenyérsütő utca 26/b|5700||163|1e5|o
+Burg Apartman|mh||||||14w|1ff|o
+Centrál Panzió és Apartman|mh|||Jókai Mór utca 20|5700||14o|1be|o
+Corso Hotel|h|||Megyeház utca 1|5700||14j|1d1|o
+Corvin Hotel|h|3|||||14m|1c1|o
+Drótszamár vendégház|mh||||||17t|1dy|o
+Elizabet hotel|h|||Vár utca 1|5700||14t|1fe|o
+Erika Apartmanház|mo||||||14w|1en|o
+Erzsébet Apartman|mh|||Horváth Ferenc utca 10|5700||14l|1e6|o
+Erzsébet Panzió|mh|||Kenyérsütő utca 16|5700||15v|1ef|o
+Family Apartmanház|mh|||Kossuth Lajos utca 13/2|5700||148|1e0|o
+Gellény Lux Apartman|mh|||Munkácsy Mihály utca 30|5700||154|1dz|o
+Gyula panzió|mh|||Megyeház utca 10|5700||14g|1de|o
+Gyulai Fürdő Apartman|mh|||Vár utca|||14x|1g1|o
+Görbe Panzió|mh||||||157|1h4|o
+Halászcsárda étterem és szálloda|mh||||||13w|1e7|o
+Holiday Apartmanház|mh||||||14m|1h8|o
+Hotel Hőforrás és Üdülőpark|h|||Rábai Miklós utca 2|5711||13d|1i3|o
+Hunguest Hotel Gyula|h|||Maróthy tér 1|5700||149|1gd|o
+Jánk Apartman|mh|||Zsinór utca 12|5700||15b|1e7|o
+Karaván Hotel|h|||Temesvári út 236|5711||12a|1nx|o
+Komló Hotel|h|||Béke sugárút 8|5700||14h|1bw|o
+Körös Apartman|mh|||Bodoky utca 11|5700||149|1bm|o
+Leila Apartman|mh||||||14i|1ej|o
+Liget Apartman|mh|||Horváth Ferenc utca 13|5700||14o|1dy|o
+Liliom Apartman|mh|||Tomcsányi utca 35|5700||161|1df|o
+Marschal Szálló|mh|||Munkácsy Mihály utca 18/B|5700||14t|1dr|o
+Napsugár Panzió|mh||||||16f|129|o
+Nelly apartmanház|mh||||||15e|1et|o
+Oázis panzió|mh|||Híd utca 7|5700||13s|1gc|o
+Park Hotel|h|||Part utca 15|5700||13m|1f7|o
+Pláza Hotel|h|||Dózsa György utca 4-6|5700||13x|1dx|o
+Romantika Panzió|mh|||Kossuth Lajos utca 3|5700||148|1dg|o
+Rondella Apartman|mh||||||14o|1f3|o
+Székely panzió|mh||||||14j|1gu|o
+Trend Deluxe Apartman|mh|||Damjanich utca 33|5700||13k|1dw|o
+Vali panzió|mh||||||14i|1ex|o
+Várkonyi Panzió|mh|||Kossuth Lajos utca 14|5700||14b|1dw|o
+Végvárapartman|mh||||||150|1fx|o
+Wellness Vendégház|mh|||Attila utca 5|5700||12i|1h7|o
+á-b apartman|mh|||Damjanich utca 31|5700||13l|1ds|o
+Családi Kikötő Apartmanház|ap||5|Halász sor 16|5700||13u|1gw|mo
+Agod Apartman|ap||||||15i|1g3|mo
+Almásy Apartmanház|ap||||||14b|1eb|mo
+Amália apartman|ch|||Szép utca 13/b|5700||14k|1hv|mo
+Angel Apartman|ap||||||159|1g1|mo
+Anova apartman|ap||||||13s|1e0|mo
+Boglárka Apartman|ap||||||14m|1h3|mo
+Estike Apartman|ap||||||15f|1h3|mo
+Fokuszpont Apartman|ap||||||14m|1gr|mo
+Fortuna Apartman|ap||||||156|1gm|mo
+Gála apartman|ap||||||150|1gf|mo
+Hanna Apartman|ap|||Szélső utca 5|5700||140|1i5|mo
+Happy Apartmanház|ap||||||14y|1em|mo
+Happy Moments|ap||||||159|1fy|mo
+Hellász Apartman|ap||||||14m|1h2|mo
+Hídfő Apartman|ap|||Híd utca 9|5700||13u|1gb|mo
+Kavics Apartman|ap|||Gábor Áron utca 38|5700||14d|1hq|mo
+Lilien|ap||||||154|1gf|mo
+Lovagvár apartmanok|ap||||||14x|1gf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14e|1c1|mo
+Marcsi Apartman|ap||||||15a|1f1|mo
+Mediterrán Apartman|ap||||||157|1gf|mo
+Mediterrán Szállás Gyula|ap||||||14b|1cz|mo
+Napfény Apartman|ap||||||152|1gh|mo
+Niki apartman|ap||||||159|1f6|mo
+Nóra Apartman|ap||||||15d|1gz|mo
+Roxanna Apartman|ap||||||13t|1df|mo
+Rozmaring Apartmanok|ap|||Szarvas utca 6|5700||13z|1ha|mo
+Rozália Apartman|ap||||||158|1fe|mo
+Rubint Apartman|ap||||||14o|1gy|mo
+Spirit Apartman|ap|||Jókai Mór utca 19/2|5700||14m|1bi|mo
+Sziget Apartman|ap||||||14y|1gf|mo
+Szigeterőd Apartman|ap||||||14w|1g9|mo
+Szt. László|ap||||||13x|1e2|mo
+Szín-Ház Apartman|ap|||Gábor Áron utca 44|5700||14a|1hv|mo
+Szőke Apartman|ap||||||14e|1hp|mo
+Villa Apartman|ap||||||14l|1ha|mo
+Villa Viola|ap||||||159|1dh|mo
+Várkert Apartman|ap||||||14s|1gl|mo
+Várárok Apartman|ap||||||14y|1g4|mo

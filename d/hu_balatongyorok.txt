@@ -1,0 +1,7 @@
+@hu_balatongyorok|46.6|17.2|hu|Balatongyörök
+Panzió|h|||Eötvös Károly utca 32|8313||17y|16j|o
+András Apartman|ap|||Szent István utca 37/a|8313||196|16z|mo
+Eifert Panzió|ap|||Kossuth Lajos utca 39|8313||174|166|mo
+Hôtel (nom non renseigné)|h||||||16w|17b|mo
+Kathy Panzió|ap||||||172|167|mo
+Zöldveréb Vendégház|ch||||8313||1b7|12x|mo

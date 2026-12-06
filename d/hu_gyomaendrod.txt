@@ -1,0 +1,18 @@
+@hu_gyomaendrod|46.8|20.6|hu|Gyomaendrőd
+Fészek Panzió|h||||||12u|1sg|o
+Hárs Hotel|mh||||||11w|1sx|o
+Körös Szálloda|h||||||12v|1sp|o
+Roszik nyaralóház panzió|mh||||||154|1bk|o
+Sarokház apartman|mh||||||11t|1sg|o
+Szivia Panzió|h||||5500||123|1uc|o
+Sörkert Fogadó|h|||Erzsébet liget|5500||11x|1u8|o
+Sörkert Fogadó - Apartmanok|h||||5500||11y|1uf|o
+Sörkert Fogadó - Vendégház|h||||5500||11y|1uc|o
+Tímár Panzió|mh||||||11m|1pc|o
+Hantos-Lak üdülőház|ap||5|Dr. Szilágyi Ferenc üdülőtelep 70|5500||11l|1ux|mo
+Franca Vendégház|ap||||||11i|1ul|mo
+Hidasháti Panzió|ap|||Dr. Szilágyi Ferenc üdülőtelep 38|5500||11m|1ts|mo
+Móricz Vendégház|ap||||||11p|1uu|mo
+Színes Nyaralóház|ap||||||11k|1ty|mo
+Teknős Nyaraló|ap||||||125|1w6|mo
+Tégla Nyaralóház|ap||||||11s|1vh|mo

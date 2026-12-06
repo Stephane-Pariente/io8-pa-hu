@@ -1,0 +1,5 @@
+@hu_labatlan|47.6|18.3|hu|Lábatlan
+Forest vendégház|mh|||Rákóczi Ferenc út 104-106|2541||15j|1gr|o
+Kvint Vendégház|mh||||||13o|1k6|o
+Piszke Papír Vendégház|mh|||Rákóczi Ferenc út 268|2541||16j|1be|o
+Kilátó vendégház|ap|||Cementgyári lakótelep 36|2541||153|1in|mo

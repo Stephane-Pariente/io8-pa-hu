@@ -1,0 +1,4 @@
+@hu_dedestapolcsany|48.0|20.3|hu|Dédestapolcsány
+Borostyán kulcsosház|mh||||||1ga|1dp|o
+Piroska vendégház|mh|||Kossuth Lajos utca 7|3643||1g5|1e9|o
+Rácz vendégház|mh||||||1ge|1dl|o

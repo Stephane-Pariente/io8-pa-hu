@@ -1,0 +1,4 @@
+@hu_perkupa|48.3|20.5|hu|Perkupa
+Őrhegy Vendégház|mh||9|Kossuth Lajos út 1|3756||1bq|1gq|o
+Patakparti Vendégház|mh|||Petőfi út|||16c|1ui|o
+Tópart Vendégház|h||||||15k|1zu|o

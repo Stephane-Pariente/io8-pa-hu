@@ -1,0 +1,42 @@
+@hu_esztergom|47.6|18.6|hu|Esztergom
+Lovasliget Panzió|mh||8||||18q|14t|o
+Adalbert Hotel Szent Tamás ház|h|||Batthyány Lajos utca 6|2500||1j3|12t|o
+Alabárdos Panzió|h|||Bajcsy-Zsilinszky út 49|2500||1im|12p|o
+Arany Elefánt Panzió|mo|||Petőfi Sándor utca 15|2500||1hh|13u|o
+Decsi család vendégháza|mh|||Babits Mihály út 8|2500||1h7|154|o
+Egom Medhotel|h|||Verseghy Ferenc utca 2|2500||1e9|112|o
+Galagonyás Vendégház|mh||||||1ds|17g|o
+Grand Hotel Esztergom|h|4||Táncsics Mihály utca 6|2500||1hu|126|o
+Grante Hotel|h|||Dorogi út 5-7|2509||16r|10n|o
+Hotel Adalbert - Boldog Meszlényi Zoltán Ház|h|3||Dózsa György tér 1|2500||1jy|11y|o
+Hotel Bellevue|h|||Őrtorony utca 49|2500||1ng|1lb|o
+Hotel Esztergom|h|||Serédi Jusztinián sétány 1|2500||1ic|11f|o
+Kaleidoszkóp ház|ah|||Pázmány Péter utca 7|2500||1ir|127|o
+Kerektó Vadászház és Vendégház|mh|||Fárikúti út 15|2500||1ke|1la|o
+Levendula vendégház|mh|||Vadvirág utca 2|2500||1l8|18v|o
+Lila Akác Panzió|mo|||Visegrádi út 25|2500||1kt|171|o
+Medúza Ház|mh|||Balassa Bálint utca 2|2500||1k7|11y|o
+Oktáv Hotel|h|||Wesselényi Miklós utca 35-39|2509||13i|xa|o
+Rugby Clubhotel|h|||Nagy-Duna sétány 1|2500||1hn|10y|o
+Róza Hotel|h|||Táti út 28/A|2500||1ec|11q|o
+Santál Vendégház|mh|||Külső Bánomi út|2500||1ks|19f|o
+Sasi Panzió 1.|mh|||Vécsey Károly utca 1|2500||1ke|12q|o
+Schweidel Szálló|h|||Schweidel József utca 6|2500||1ck|14a|o
+Szalma Panzió|mh|||Nagy-Duna sétány 2/A|2500||1hd|10t|o
+Szent Anna Panzió|mh|||Erzsébet királyné utca 2|2500||1f5|130|o
+Szent István Fogadó|h|||Magyary László utca 2|2500||1ib|14m|o
+Szent Kristóf Panzió|mh|||Kőrösy László utca 2|2500||1k1|144|o
+Szállás Semper Serviens|mh|||Petőfi Sándor utca 26|2508||10i|1vk|o
+Átrium House Panzió|h|||Bajcsy-Zsilinszky út 29|2500||1id|137|o
+Apartmanház Dorog|ap||||||vd|13b|mo
+Appartement touristique (nom non renseigné)|ap|||Batthyány Lajos utca 7|2500||1iu|12u|mo
+Boszitanya|ap|||Temesvári utca 41|2509||135|10q|mo
+Mediterraneo Luxury Room Panzió|ap|||Táncsics Mihály utca 1|2500||1i2|11m|mo
+Márta Panzió|ap|||Bocskoroskúti út 1|2500||1jz|168|mo
+Panoráma Apartmanház|ap|||Babits Mihály út 42|2500||1hi|166|mo
+Panoráma apartman|ap|||Bartikúti út 4/B|2500||1ii|19j|mo
+Ria Panzio|ap|||Batthyány Lajos utca 13|2500||1ix|12x|mo
+Rózsa Söröző & Panzió|ap|||Tópart utca 16|2509||10r|11x|mo
+SASI Panzió 2.|ap|||Kiss János vezérezredes út 50|2500||1dr|12q|mo
+Strigónia Apartman|ap|||Budapesti utca 7/A|2500||1e4|13b|mo
+Waller Apartman|ap|||Petz testvérek utca 6|2500||1ef|123|mo

@@ -1,0 +1,4 @@
+@hu_arka|48.2|21.1|hu|Arka
+Tulipanzió vendégház|mh|||Hunyadi János utca 69|3885||17u|176|o
+Tóhegy Vendégház|mh|||Hunyadi János utca 5|3885||16u|15l|o
+Vendégház|mh||||||17d|16d|o

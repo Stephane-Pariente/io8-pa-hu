@@ -1,0 +1,9 @@
+@hu_nemesvita|46.7|17.2|hu|Nemesvita
+Equital Lovasudvar és Wellness Panzió|h||14||||z1|1d0|o
+Nádas Vendégház|mh||4|Szenbékü utca 3|8311||xr|19v|o
+Apartman|mh||||||z1|19x|o
+Büdöskúti turistaház|mh||||||ux|yo|o
+Eke Vendégház és Pince|mh||||||yh|1bw|o
+Fogadó|h||||||z7|1ck|o
+Turistaszállás|ah|||Dózsa utca 8|8311||yq|1ag|o
+Almakert Nyaraló|ch|||Kaszaháza utca 12|8311||z0|19t|mo

@@ -1,0 +1,7 @@
+@hu_sarud|47.4|20.4|hu|Sarud
+Annushka Apartman|mh||3|Szabadság út 58|3386||1gx|1g4|o
+Anna Vendégház|mh|||Petőfi út 5|3386||1hw|1g1|o
+Demeter vendégház|mh|||Füzes út 11|3386||1e3|1lg|o
+Kiadó szoba|mh||||||18k|zi|o
+Viki Apartmanok|mh||||||1gn|1ib|o
+Csillik Vendégház|ap||||||17z|10s|mo

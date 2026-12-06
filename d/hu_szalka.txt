@@ -1,0 +1,20 @@
+@hu_szalka|46.1|18.4|hu|Szálka
+Forrás Vendégház (eredeti)|mh||5|Petőfi utca 93|7121||1f2|1s9|o
+Júlia Vendégház|mh||4|Kossuth Lajos utca 4|7121||1fa|1vs|o
+Rózsa vendégház|mh||4|Kossuth Lajos utca 28|7121||1ei|1vp|o
+Matievics Vendégház|mh||3|Pincehegy utca 1|7121||1fs|1wr|o
+Aranykulacs Vendégház|mh||||||1f5|1tu|o
+Augustine's Vendégház|mh|||Kossuth Lajos utca 17|7121||1f1|1w7|o
+Decsi-hegyi apartman|mo||||||1gx|26w|o
+Fenyő Vendégház|mh|||Táncsics Mihály utca 50|7121||1cz|1t8|o
+Gemenc üdülőház|mh|||Petőfi utca 37|7121||1ec|1sz|o
+Hotel Rittinger|h||||||1iv|12j|o
+Lizi Vendégház|mh|||Petőfi utca 87|7121||1fa|1s5|o
+Noresa Panzió és étterem|mh|||Kossuth Lajos utca 68|7121||1d1|1uo|o
+Panzió a Fehér Tehénhez|mh||||||1f8|26h|o
+Szintai Vendégház|mh|||Táncsics Mihály utca 32|7121||1dj|1st|o
+Szálka glamping|h||||||1fx|1r5|o
+Várfy Panzió|mh|||Kossuth Lajos utca 71|7121||1cw|1ur|o
+Maison d'hôtes (nom non renseigné)|mh||||||1d0|1ut|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kossuth Lajos utca 5|7121||1f8|1vt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Petőfi utca 40|7121||1ee|1sx|mo

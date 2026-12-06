@@ -1,0 +1,14 @@
+@hu_bukkszentkereszt|47.9|20.5|hu|Bükkszentkereszt
+Betlehem ház|mh|||Napsugár utca 21|3557||1bf|12f|o
+Borostyán Étterem Panzió|h||||3557||19t|zp|o
+Bükk fogadó|mo||||3557||19c|zv|o
+Dudás Panzió|mh||||||1ar|10k|o
+Gabona Hotel|mh||||||1an|121|o
+Kékfestő Vendégház|mh||||||1au|10w|o
+Ódon panzió|mh||||||1al|115|o
+Bükkszentkereszti ház|ch||||||18d|10l|mo
+Ifjúsági tábor|ch||||||18j|10p|mo
+Kakukkfű vendégház|ap|||Hunyadi utca 23|3557||1aa|119|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ag|119|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19k|11b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ax|10g|mo

@@ -1,0 +1,11 @@
+@hu_szigetvar|45.9|17.5|hu|Szigetvár
+Lenzl's Panzió|mo||15|József Attila utca 63|7900||153|2da|o
+City Inn Szigetvár|mh|||Zrínyi tér 6|7900||14t|2ax|o
+Domolosi Kastélyszálló - Zárva!|h||||||1c6|2tq|o
+Hotel Oroszlán|h|||Zrínyi tér 2|7900||152|2b1|o
+Lumina Thermal Panzió|h|||Olay Lajos utca 6|7900||15g|2b9|o
+Szeráj panzió étterem|mh||||||14x|2bw|o
+Vilmos császár apartman|mh|||Szabadság utca 1|7900||153|2c0|o
+Novák Panzió|ap|||Margaréta dűlő 1|7900||1ds|2nq|mo
+Turista szállás|ch||||||1ql|1az|mo
+Éva Apartman|ap||||||16o|27g|mo

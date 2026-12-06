@@ -1,0 +1,4 @@
+@hu_bag|47.5|19.3|hu|Bag
+Apostolszállás|ah|||Szent András utca 125|2191||11i|1he|o
+BKV Fürst Közlekedési Szakszervezet Üdülő és Továbbképző Központja|mh||||||x4|1ru|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ah|1rf|mo

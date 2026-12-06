@@ -1,0 +1,10 @@
+@hu_domos|47.6|18.8|hu|Dömös
+Dunakanyar Panzió|mo|||Hősök tere 1-2|2027||19f|ur|o
+Héder vendégház|mh|||Királykúti utca 6|2027||18t|vf|o
+Moha és Páfrány kabinház a Rámnál|mh||||||16w|te|o
+Panoráma vendégház|mh|||Dobogókői út 3|2027||19t|tk|o
+Dunazug Apartmanház Dömös|ap|||Alsórét utca 10|2027||18z|wt|mo
+Dunazug Plusz Luxus Apartman Dömös|ap|||Alsórét utca 8|2027||190|wr|mo
+Malom vendégház|ch|||Királykúti utca 62|2027||17r|v2|mo
+Mandala Apartman Dömös|ap|||Álmos herceg útja 1|2027||1a2|sl|mo
+Szállás a plébánián|ch|||Kossuth Lajos út 51|2027||19k|ur|mo

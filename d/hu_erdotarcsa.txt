@@ -1,0 +1,3 @@
+@hu_erdotarcsa|47.6|19.3|hu|Erdőtarcsa
+MTA Kastélyhotel|h|||Petőfi utca 1|2177||18w|1tu|o
+Vendégház|mh||||||15c|1gt|o

@@ -1,0 +1,5 @@
+@hu_tardos|47.5|18.3|hu|Tardos
+Alsóvadácsi vadászház|mh||11||||1l2|14x|o
+Vitéz vendégház|mh|||Rákóczi köz 7|2834||19r|15y|o
+Önkormányzat Vendégháza|mh|||Arany János utca 23|2834||19z|14o|o
+Maison d'hôtes (nom non renseigné)|mh|||Rákóczi Ferenc utca 10|2834||1bz|12r|mo

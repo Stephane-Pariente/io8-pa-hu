@@ -1,0 +1,15 @@
+@hu_magyarhertelend|46.0|18.0|hu|Magyarhertelend
+Mathias ház|mh||7|Bokréta utca 1/A|7394||1hb|138|o
+Vadrózsa vendégház|mh||3|Vadrózsa utca 8|7394||1gs|130|o
+20-5702723|mh||||||1pm|xm|o
+Birsalma nyaraló|mh|||Nefelejcs utca 8|7394||1gl|133|o
+Borostyán Vendégház|mh|||Viola utca 12|7394||1gl|13f|o
+Cuky nyaraló|mh|||Páfrány utca 10/A|7394||1gg|13h|o
+Heart-a-land Vendégház|mh|||Páfrány utca 12|7394||1gf|13k|o
+Hertelendi vendégház|mh||||||1gp|16j|o
+Mazso vendégház|mh|||Viola utca 24|7394||1gn|13x|o
+P 2 nyaraló|mh|||Páfrány utca 2|7394||1gi|13t|o
+Picúr nyaraló|mh|||Viola utca 17|7394||1go|13k|o
+Viola Vendégház|mh|||Viola utca 11|7394||1gl|13j|o
+Zsuzsi nyaraló|mh|||Viola utca 25|7394||1gn|13y|o
+Zsuzsi nyaraló 2|mh|||Páfrány utca 1/A|7394||1gk|13y|o

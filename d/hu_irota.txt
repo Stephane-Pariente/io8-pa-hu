@@ -1,0 +1,7 @@
+@hu_irota|48.2|20.7|hu|Irota
+Arany Fácán vendégház|mh||||||10f|1e4|o
+Talentum|mh|||Petőfi Sándor út 57|3786||1jd|1d1|o
+Talentum Erdei Iskola és Turistaház|ah|||Kossuth Lajos út 4|3786||1j4|1cz|o
+Talentum vendégház|mh||||||1j1|1cy|o
+Tölgyfa vendégház|mh|||Petőfi Sándor út 98|3786||1j2|1cr|o
+Túl az Óperencián vendégház|mh||||||1in|1ch|o

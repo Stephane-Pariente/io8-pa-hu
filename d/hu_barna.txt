@@ -1,0 +1,11 @@
+@hu_barna|47.9|19.8|hu|Bárna
+4 Tó Panzió|mh||||||1wd|19d|o
+Almádi vendégház|mh||||||zd|180|o
+Bagira SE táborhely|mh||||||zv|16m|o
+Berek Fogadó|mh||||||12m|1ed|o
+BárnaVad|h|||Vadaskert dűlő 19/5|3126||1fn|15t|o
+Cered Panzió|mh||||||1w8|19e|o
+Csengettyűs vendégház|mh||||||1vf|1a8|o
+Miklós Fogadó és Étterem|mh||||||12r|144|o
+Sántanyúl|mh||||||1tc|1v7|o
+Maison d'hôtes (nom non renseigné)|mh||||||130|1gi|mo

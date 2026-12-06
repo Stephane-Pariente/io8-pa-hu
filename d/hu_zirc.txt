@@ -1,0 +1,10 @@
+@hu_zirc|47.1|17.7|hu|Zirc
+Bagolyvár|h||||||17z|1cs|o
+Bakony apartman|mh||||||18x|1c3|o
+Bakonyszíve|mh|||Kőris utca 28|8420||10p|115|o
+DéjáVu Szállás & Rendezvény|h|||Pintérhegyi erdősor|8420||1ar|19i|o
+Horváth Kert Vendégház|mh|||Pápay József utca 15|8420||18m|1ca|o
+Jeskó Panzió|mh|||Kossuth Lajos utca 28|8420||183|1ci|o
+Jeskó ifjúsági szálló|ah||||||183|1cd|o
+Rézkakas Fogadó|mh|||Béke utca 8|8420||18m|19y|o
+Maison d'hôtes (nom non renseigné)|mh|||Vak Bottyán utca 8|8420||197|1b2|mo

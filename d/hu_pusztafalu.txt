@@ -1,0 +1,6 @@
+@hu_pusztafalu|48.4|21.3|hu|Pusztafalu
+Amália|mh||||||14s|1g8|o
+Hegyköz Vendégház|mh|||Fő utca 43|3995||14w|1gq|o
+Vendégház|mh||||||14j|1fs|o
+Öreg Bence turistaház|mh||||||14f|1fq|o
+Hatos váró|ch||||||11x|1m8|mo

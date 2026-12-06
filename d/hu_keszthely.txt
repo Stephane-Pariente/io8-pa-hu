@@ -1,0 +1,39 @@
+@hu_keszthely|46.6|17.1|hu|Keszthely
+Kristály Hotel|h|3|40|Lovassy Sándor utca 20|8360||19d|164|o
+Tokajer Wellness Hotel|mh||32||||19x|174|o
+Tokajer Wellness Hotel A épület|mh||14|Apát utca 21|8360||19w|175|o
+Melinda Villa|mh||6|Római út 33|8360||15t|13i|o
+ART Apartman|mh||||||19g|15m|o
+Abbázia Club Hotel Fehér|h|||Vörösmarty utca 2|8360||19g|14r|o
+Abbázia Club Hotel Kék|h|||Erzsébet királyné útja 23|8360||19i|14s|o
+Abbázia Club Hotel Piros I|h|||Vörösmarty utca 3|8360||19g|14n|o
+Abbázia Club Hotel Piros II|h|||Vörösmarty utca 5|8360||19f|14n|o
+Abbázia Club Hotel Sárga|h||||||19v|14r|o
+Abbázia Club Hotel Zöld|h|||Petőfi utca 2|8360||19b|156|o
+Bacchus Hotel és Étterem|h|||Erzsébet királyné útja 18|8360||19y|14j|o
+Balaton vendégház|mh|||Apát utca 3|8360||19e|16h|o
+Barbara vendégház|mh||||||1aw|18x|o
+City Hotel Éden|h|||Kisfaludy utca 11|8360||1as|146|o
+Forrás Panzió|mh|||Római út 1|8360||171|13i|o
+Gizella-ház|mh||||||1be|18u|o
+Helikon Hotel|h||||||18t|16z|o
+Hotel Ovit|h||||||19q|x2|o
+Muschel Panzió|mh|||Nádas köz 5|8360||1ac|17z|o
+Móritz Vendégház|mh|||Móra Ferenc utca 5|8360||19q|16i|o
+Múzeum Panzió|mo|||Múzeum utca 3|8360||180|13q|o
+Nussbaum Panzió|mh|||Móra Ferenc utca 15|8360||1a1|16y|o
+Nádas Apartmanház|mh|||Nádas köz 2|8360||1ai|17w|o
+Sirius Hotel|h|||Mikus Gyula sétány 8|8360||19a|17j|o
+Steinhaus Bed & Breakfast|mh|||Rezgő utca 3|8360||19u|171|o
+Süllőfészek Vendégház|mh|||Entz Géza sétány 9|8360||14x|145|o
+Tarr Apartmanok|mh||||||19c|16f|o
+Villa Peonia|mh|||Nádas köz 3|8360||1ag|17w|o
+Violetta Vendégház|mh|||Bajcsy-Zsilinszky utca 54|8360||1ao|1ao|o
+Wellness Hotel KAKADU|h|||Pázmány Péter utca 14|8360||1b6|198|o
+Ambient|ap||||||1c4|137|mo
+Dóra Holiday House|ap|||Asbóth utca 3/b|8360||194|15n|mo
+Erika Panzió|ap|||Ady Endre utca 16|8360||19r|169|mo
+M&G Apartmanok|ap||||||195|13j|mo
+Melanie Appartman|ap|||Ady Endre utca 18|8360||19q|168|mo
+Rebeka Apartman|ap||||||19n|145|mo
+Strand Apartman Keszthely|ch|||Bajcsy-Zsilinszky utca 61/B|8360||1ak|1b8|mo

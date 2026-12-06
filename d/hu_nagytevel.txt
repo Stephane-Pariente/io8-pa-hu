@@ -1,0 +1,6 @@
+@hu_nagytevel|47.1|17.4|hu|Nagytevel
+Forrás vendégház|mh|||Jókai utca 10|8562||1gx|1c5|o
+Hasprai Vendégház|mh||||||1ky|1nf|o
+Katica vendégház|mh|||Jókai utca|8562||16f|2ro|o
+Natura Panzió|mh||||||1hh|1jr|o
+Árnyaserdő vendégház|mh||||||1oo|1jf|o

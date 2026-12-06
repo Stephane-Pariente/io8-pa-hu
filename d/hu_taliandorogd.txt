@@ -1,0 +1,9 @@
+@hu_taliandorogd|46.8|17.4|hu|Taliándörögd
+Kövér Egér Tanya|mh||4||||1jn|ys|o
+Dörögdi Durmoló|h|||Kossuth utca 26|8295||1dl|1b3|o
+Ezüstfenyő turistaszálló|mh||||||1ss|zr|o
+Lőke-kúria Vendégház|mh|||Kossuth utca 8|8295||1d6|1bb|o
+Pegazus Panzió|mh||||8295||1d3|1ap|o
+Vers Vendégház|mh|||Kiss János utca 13|8295||1cc|1b4|o
+Apartman|ch|||Somogyi Béla utca 7|8295||1cz|1bu|mo
+Bondorói kulcsosház|ch||||||164|195|mo

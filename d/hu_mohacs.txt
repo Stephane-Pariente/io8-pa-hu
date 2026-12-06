@@ -1,0 +1,15 @@
+@hu_mohacs|45.8|18.5|hu|Mohács
+Centrum Panzió Hotel & Café|h||||||1h6|1h7|o
+Duna vendégház|mh||||||1iy|1gk|o
+Kovács Panzió és Étterem|mh|||Vörösmarty Mihály utca 20|7700||1hs|1gc|o
+KultúrKikötő Hostel Mohács|ah|||Szentháromság utca 13|7700||1hk|1h6|o
+Mohácz|h|||Szent István utca|||1gl|1ft|o
+Pannon Hotel|h||||||1h3|1eg|o
+Pegazus Lovaspanzió|mh||||||1ez|1cn|o
+Rajczi Apartman Mohács|ah|||Farkas utca 55|7700||1eo|1ie|o
+Révkapu Panzió|h||||||1hk|1hw|o
+Sissi|mh||||||1wv|1n0|o
+Szent János Hotel|h||||||1hp|1hu|o
+Turistaszállás|ah||||||23w|14j|o
+Zöld Orom Apartman|mh|||Cselepart üdülőtelep 233|7700||1te|1im|o
+Hôtel (nom non renseigné)|h||||||1i6|1bx|mo

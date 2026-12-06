@@ -1,0 +1,5 @@
+@hu_hajos|46.2|19.0|hu|Hajós
+Kellermotel|h||20|Kút tér 1|6344||1g5|144|o
+Hajósszentgyörgyi Vadászház|mh||5||||ya|10m|o
+Hepp Borház|mh||||||1fm|15j|o
+Judit Panzió|mh|3|||||1fe|15s|o

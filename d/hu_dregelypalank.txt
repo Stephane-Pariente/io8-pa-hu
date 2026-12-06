@@ -1,0 +1,4 @@
+@hu_dregelypalank|47.9|18.9|hu|Drégelypalánk
+Ipoly Vendégház|mh|||Vasút út 11|2646||176|14u|o
+Kövirózsa Vendégház|mh|||Kossuth utca 9|2646||154|162|o
+Nepomuki Szent János Vendégház|mh|||Fő utca 77|2646||165|154|o

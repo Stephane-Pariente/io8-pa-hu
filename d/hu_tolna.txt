@@ -1,0 +1,7 @@
+@hu_tolna|46.3|18.6|hu|Tolna
+Thelena Hotel|h|3|32|Kaszárnya utca 7|7130||10n|1eb|o
+Szilvia Panzió|mh||7|Fürdőház utca 8|7130||yk|1id|o
+Tolna vendégház|mh||3|Radnóti Miklós utca 2|7130||wd|18g|o
+Alta Ripa vendégház|mh|||Garay utca 18|7130||xc|1h4|o
+Vendégház|mh||||||uk|16l|o
+Thelena Apartman|ap|||Rákóczi utca 45|7130||yu|1ei|mo

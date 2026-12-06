@@ -1,0 +1,9 @@
+@hu_cserkut|45.9|18.0|hu|Cserkút
+Batvölgyi vendégház|mh||||||1c8|122|o
+Biobia Porta Pajta Szálló|mh|||Árpád köz 3|7673||1cm|11y|o
+Borbolya vendégház|mh||||||1cb|11o|o
+Canadomb vendégház|mh||||||1d3|11w|o
+Hegyalja vendégház|mh||||||1cc|11l|o
+Jakab-hegy Vendégház|mh||||||1d7|11p|o
+Vackor vendégház|mh||||||1do|11n|o
+Vörösdombi Vendégház|mh|||József Attila utca 5|7673||1d0|112|o

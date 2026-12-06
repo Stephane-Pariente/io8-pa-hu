@@ -1,0 +1,6 @@
+@hu_komloska|48.2|21.3|hu|Komlóska
+Sólyomvár Panzió és Étterem|mh||13|Rákóczi út 9|3937||11t|17u|o
+Veronika vendégház|mh||2|Solymos utca 4|3937||131|197|o
+Turistaház|mh||||||11x|183|o
+Éva vendégház|mh||||||11v|17g|o
+Szarka-kúti kulcsosház|ch||||||vd|1hv|mo

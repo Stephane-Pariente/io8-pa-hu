@@ -1,0 +1,6 @@
+@hu_hosszupalyi|47.2|21.6|hu|Hosszúpályi
+Katica Vendégház|mh||6|Borház utca 3|4274||1o8|ym|o
+Hajnalcsillag Panzió|h|||Szabadság tér 8|4274||1hh|10z|o
+Lilaakác Vendégház|h|||Nagy utca 41|4274||1ft|115|o
+Vadászház|mh||||||1mr|283|o
+Vekeri Forest Vendégház|mh|||Olgakert|4274||1o3|y0|o

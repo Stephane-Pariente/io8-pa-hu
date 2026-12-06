@@ -1,0 +1,11 @@
+@hu_geresdlak|45.9|18.3|hu|Geresdlak
+Bayer vendégház|mh||||||15x|1og|o
+Csendliget vendéghaz|h|||Kisgeresd utca 19|7733||1qy|1rg|o
+Falusi turistaszálló|mh||||||1rd|1ra|o
+Fekedi turistaszálló|mh||||||20f|203|o
+Gizi Néni vendégház|mh||||||153|1nt|o
+Jómadár Ifjúsági Szálló|h||||||14o|1o4|o
+Kiadó ház|mh||||||17f|1vz|o
+Markesz Ház|mh||||||152|1o6|o
+Petri György zarándokszállás|ah||||||12h|17m|o
+Rumszauer vendégház|mh||||||1r9|1r5|o

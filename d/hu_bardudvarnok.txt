@@ -1,0 +1,11 @@
+@hu_bardudvarnok|46.0|17.5|hu|Bárdudvarnok
+Bence vendégház|mh||||||2ja|1d5|o
+Bányai Turisztikai Centrum panzió|h||||7478||22t|19a|o
+Bányai Ökoturisztikai Központ és Panzió|mh||||||22w|199|o
+Gyöngyöstanya vendégház|mh||||||19q|si|o
+Patkószeg Vendégház|mh||||||2so|18s|o
+Szarkafészek vendégház|mh||||||2ko|1lw|o
+Őze Tó és Faház|mh||||||2m1|1jl|o
+Mag Tanya|ch|4|7|Olajhegy lakótelep 57|7478||2e6|1c3|mo
+Ló-Beálló Faház|ap|||Kaposdada lakótelep 18|7478||2ly|1ls|mo
+Maison d'hôtes (nom non renseigné)|mh||||||2nl|1jb|mo

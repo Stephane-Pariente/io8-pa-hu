@@ -1,0 +1,10 @@
+@hu_dunafoldvar|46.6|18.7|hu|Dunaföldvár
+Hídfő Panzió és Étterem|mh||||||1lp|1rj|o
+Jancsó Apartman|mh|||Templom utca 10|7020||1lx|1r0|o
+Kati Penzion|mh||||||1mf|27x|o
+Rozmaringos Udvarház|mh|||Templom utca 6|7020||1lu|1r3|o
+Turul kastély fogadó|mh||||||140|204|o
+Vendégház|mh||||||1ik|1j8|o
+Zarándokszállás|mh||||||1jo|22y|o
+Zarándokszállás|mh||||||1ot|23j|o
+Motel (nom non renseigné)|mo||||||1xg|1mm|mo

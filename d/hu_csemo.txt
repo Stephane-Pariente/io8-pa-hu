@@ -1,0 +1,5 @@
+@hu_csemo|46.9|19.5|hu|Csemő
+Fenyves Vendégház|mh|||Pesti út 1|2713||1f0|1ac|o
+Kárpát Panzió|mh||||||12b|212|o
+Platán Vendégház|mh|||Petőfi Sándor utca 4|2713||1o5|1i2|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ez|1af|mo

@@ -1,0 +1,5 @@
+@hu_korostarcsa|46.7|20.9|hu|Köröstarcsa
+Csendes Vendégház|mh||3|Arany János utca 27|5622||1ee|zq|o
+Vadászház|mh|||Kossuth Lajos utca 9|5622||1eu|ze|o
+Chalet (nom non renseigné)|ch||||||175|1e4|mo
+Chalet (nom non renseigné)|ch||||||180|199|mo

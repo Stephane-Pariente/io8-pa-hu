@@ -1,0 +1,3 @@
+@hu_hogyesz|46.3|18.3|hu|Hőgyész
+Öregprés-vendégház|mh||3|Rózsavölgy utca 59|7191||1jw|ui|o
+Gróf Apponyi Kastélyszálló|h||||||1j5|wn|o

@@ -1,0 +1,4 @@
+@hu_fertoendred|47.4|16.8|hu|Fertőendréd
+Felkelő Nap háza|mh|||Fő utca 174|9442||1k2|uo|o
+Tercia Étterem Panzió 5000/2fő|mh||||||1it|x4|o
+Hanytündér vendégház|ap||||||1m3|122|mo

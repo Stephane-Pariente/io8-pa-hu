@@ -1,0 +1,8 @@
+@hu_hedervar|47.7|17.3|hu|Hédervár
+Hédervári Kócsag tábor|mh||8|Kossuth Lajos utca 67|9178||12r|176|o
+Barokk vendégház|mh||||||zo|14p|o
+Bekő vendégház|mh|||Arany János utca 8|9178||108|183|o
+Hédervári Lovasklub panzió|mh||||||yw|15e|o
+Kont panzió|mh|||Kossuth Lajos utca 17|9178||11x|181|o
+Kék apartman|mh|||Kossuth Lajos utca 13|9178||11t|185|o
+Park panzió|mh|||Fő út 41|9178||10z|180|o

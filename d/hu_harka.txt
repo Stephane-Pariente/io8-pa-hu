@@ -1,0 +1,4 @@
+@hu_harka|47.5|16.4|hu|Harka
+Alpokalja|mh|||Sport utca 22|9422||10w|1j1|o
+Alpokalja Panzió Harka|mh|||Sport utca 22|9422||10w|1j2|o
+Harka|mh|||Sport utca 3|9422||11i|1jv|o

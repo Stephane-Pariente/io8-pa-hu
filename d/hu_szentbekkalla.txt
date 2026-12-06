@@ -1,0 +1,18 @@
+@hu_szentbekkalla|46.7|17.4|hu|Szentbékkálla
+Villa Kála|mh||5|Dózsa György utca 28|8281||1gn|1aa|o
+Kőtulipán Vendégház|mh||1||8281||1gd|1dw|o
+MCS Borház|mh||1||8281||1ht|1dv|o
+Ester’s panzió|h|||Jókai utca 4|8281||1fu|19b|o
+Ferenc Ház|mh||||||1gh|1ag|o
+Fruzsi Vendégház|mh|||Jókai utca 21|8281||1g2|18l|o
+Judit Vendégház|mh||||||1g6|1ak|o
+Kemencés Vendégház|mh|||Bem utca 3|8281||1g4|18v|o
+Káli vendégház|mh||||8281||1g6|18p|o
+Kőtenger Panzió|mh||||||1g9|192|o
+Magánszállás (Horváth Dezső)|mh||||||1g5|1ai|o
+Orsi Vendégház|mh||||||1fz|1an|o
+Szent Benedek turistaszálló|ah|||Kossuth utca 16|8281||1fr|19k|o
+Tünde Vendégház|mh|||Dózsa György utca 21|8281||1gj|1ag|o
+Valéria Vendégház|mh||||||1g3|1al|o
+Öreghegy fogadó|h|||Dózsa György utca 1|8281||1fx|1aq|o
+Káli Kő Apartman|ap|||Petőfi utca 27|8281||1g6|19w|mo

@@ -1,0 +1,7 @@
+@hu_matrahaza|47.7|19.8|hu|Mátraháza
+Alverna vendégház|mh||||||1av|1e1|o
+Hidasi erdész vendégház|mo||||||1f8|1de|o
+Honvéd Üdülő|h||||||1db|1f6|o
+Hotel Vak Bottyán|h||||||1d7|1f9|o
+Pagoda-panzió|mh||||3233||1b9|1e1|o
+Zarándokszállás|mh||||||1av|1e1|o

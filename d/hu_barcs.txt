@@ -1,0 +1,7 @@
+@hu_barcs|45.8|17.3|hu|Barcs
+Ili Mama|mh||||||162|19a|o
+Müller vendégház|mh||||||18v|1ak|o
+Fortuna Apartman|ap||5|Kossuth Lajos utca 13|7570||17q|15h|mo
+Colorado Apartmanház|ap|||Bajcsy-Zsilinszky utca 8|7570||181|16n|mo
+Regina Apartman|ap||||||1lm|181|mo
+Vank Apartmanház|ap||||||186|173|mo

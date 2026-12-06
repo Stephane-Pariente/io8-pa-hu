@@ -1,0 +1,6 @@
+@hu_encs|48.2|20.9|hu|Encs
+Holdfény Hotel|h||||||102|1it|o
+Lábatlan Vendégház|mh|||Kossuth utca 107|3860||141|1je|o
+Maison d'hôtes (nom non renseigné)|mh||||||189|19x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17f|199|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15x|1a6|mo

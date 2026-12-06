@@ -1,0 +1,13 @@
+@hu_obanya|46.1|18.2|hu|Óbánya
+Horváth Vendégház|mh||||||xf|1mo|o
+Illatosház - Odorárium|mh|||Fő utca 20|7695||xs|1m9|o
+Kicsi Patak Vendégház|mh|||Fő utca 67/A|7695||xk|1mi|o
+Kéktúra Vendégház|mh|||Fő utca 21|7695||xu|1m8|o
+Pisztrángos Vendégház|mh||||||xr|1k3|o
+Szakmár Község Ifjúsági Szállása|ah|||Fő utca|||xq|1k5|o
+Szent Vendel Vendégház|mh||||||xz|1lg|o
+Turistaház az Öreg Malomhoz|mh||||||xv|1ki|o
+Vörös-Cser vendégház|mh||||||12u|1mx|o
+Winterberg Vendégház|mh|||Fő utca 58|7695||xr|1kt|o
+Zölderdő Vendéglő és Panzió|mh||||||xf|1nm|o
+Dr. Pataki József Th.|ch||||||wa|1hn|mo

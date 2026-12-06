@@ -1,0 +1,4 @@
+@hu_dunabogdany|47.6|18.9|hu|Dunabogdány
+Bonifert Panzió|h|||Kossuth Lajos út 115|2023||1in|100|o
+Hegyi Menedék vendégház|mh|||Szarvas utca 14|2023||1is|ui|o
+Herold panzió|mh|||Kőkereszt dűlő 2|2023||1jb|wd|o

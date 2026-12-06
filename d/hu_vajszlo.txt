@@ -1,0 +1,4 @@
+@hu_vajszlo|45.6|17.8|hu|Vajszló
+Háromfa fogadó|mh||||||1ip|sk|o
+Lázár Vendégház|mh|||Kossuth Lajos utca 46|7838||1zm|1g6|o
+Dráva kulcsosház|ch||||||1g6|1wn|mo

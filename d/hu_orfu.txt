@@ -1,0 +1,33 @@
+@hu_orfu|46.0|18.0|hu|Orfű
+Orfű-Tekeresi Vendégház és Ifjúsági Szállás|ah||17|Petőfi Sándor utca 1|7677||19l|zf|o
+Levendula Porta és Pajtaszínház|mh||4|Petőfi Sándor utca 9|7677||1a5|zc|o
+Csorogó Vendégház|mh||3|Petőfi Sándor utca 15/A|7677||1ai|ze|o
+Harangláb Apartmanok|mh||2|Petőfi Sándor utca|7677||1aa|zf|o
+Anita Vendégház|mh|||Napfény utca 35|7677||136|154|o
+Barátság Kulcsosház|ah|||Dollár út 27|7677||16t|11h|o
+Forrás Panzió és Apartman|h|||Kossuth Lajos utca 40|7677||128|176|o
+Gabriella vendégház|mh||||||16n|169|o
+Magánház|mh||||||123|168|o
+Mecsek Háza|mh||||||12f|18r|o
+Mecseki Diákszállás|ah|||Petőfi Sándor utca 6|7677||19z|zd|o
+Molnár panzió|mo||||||15r|155|o
+Motel Laterum|mo|||Dollár út 38|7677||15m|128|o
+Natúra Panzió és Apartmanház|mh|||Petőfi Sándor utca 3|7677||19s|zd|o
+Négy Fenyőfa kulcsosház|ah||||||11n|16v|o
+OrfűFitt Jurtatábor|ah|||Dollár út 36|7677||15g|125|o
+Orsolya Appartman|mh||||||121|16a|o
+Poppe Vendégház|mh|||Kossuth Lajos utca 4|7677||114|16r|o
+Rácz Tanya|mh||||||113|137|o
+Sárkány kulcsosház|ah||||||115|179|o
+Varga Villa|mh|||Dollár út 2/2|7677||14e|15e|o
+Vaskakas vendégház|mh||||||15s|14d|o
+Átrium Panzió és Étterem|mh|||Széchenyi tér 17|7677||15o|14y|o
+Öreg Pajta Vendégház|mh|||Kossuth Lajos utca|||11z|16u|o
+Appartement touristique (nom non renseigné)|ap|||Béke utca 18/A|7677||16o|162|mo
+Hôtel (nom non renseigné)|h||||||127|179|mo
+Hôtel (nom non renseigné)|h|||Kossuth Lajos utca|||11n|16u|mo
+Lóri vadászház|ch||||||15y|1ec|mo
+Maison d'hôtes (nom non renseigné)|mh||||||193|148|mo
+Napkelte Vendégház|ap|||Dollár út 5|7677||14y|11z|mo
+Onix-Orfű Aqua Apartman|ap|||Dollár út 3|7677||14v|11z|mo
+Vízfő Turistaház|ap||||||13w|17i|mo

@@ -1,0 +1,11 @@
+@hu_komarom|47.5|17.9|hu|Komárom
+Aranytál Panzió|h||11|Szent László utca 1|2900||1w6|1ne|o
+Aqua|h||||||1vp|1rk|o
+Forrás|h|3|||||1vq|1re|o
+Hotel Carrier|h||||||1sp|2a7|o
+Hotel Corner|h||||||1w9|1n7|o
+Hotel Thermál|h|2|||||1ve|1sv|o
+Karát|h|||Czuczor Gergely utca 54|2900||1ve|1rk|o
+Laczházy Panzió Restaurant|h||||||1cb|1nj|o
+Ilona Apartmanház|ap|||Czuczor Gergely utca 47|2900||1vc|1rj|mo
+Maison d'hôtes (nom non renseigné)|mh|1||Vendéglő utca|2903||1xu|17x|mo

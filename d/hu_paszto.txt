@@ -1,0 +1,37 @@
+@hu_paszto|47.7|19.5|hu|Pásztó
+Boróka Vendégház|mh||5|Kékesi út 67|3082||1j8|2fw|o
+Al Rablo Vendégház|mh|||Kékesi út 126/A|3082||1iv|2gw|o
+Benkócs Haus Aranyszarvas Vendégház|mh|||Kékesi út 117|3082||1in|2hv|o
+Ezüstfenyő Vendégház|mh|||Dobó utca 9|3065||1s8|1ts|o
+Fenyvespusztai Erdészeti Erdei Iskola|mh||||||1ui|2ad|o
+Flowra Vendégház|mh|||Vadvirág utca 38|3060||1iv|1tx|o
+Háromvölgy Vendégház|mh|||Vadvirág utca 37|3060||1ip|1u6|o
+Kövicsesparti Vendégház|mh|||Alkotmány út 141|3065||1sb|1ss|o
+MyMátra Vendégház|mh|||Csalogány utca 4|3082||1m2|2dj|o
+Mátravölgye Apartmanház|mh|||Alkotmány út 187|3065||1sh|1u3|o
+Pataklak|mh|||Kékesi út 126|3082||1iu|2h3|o
+Pásztó Fogadó|mh|||Deák Ferenc utca 1|3060||1p0|1iw|o
+Saslás Vendégház|mh||||||1hs|2gl|o
+Skyhaven|mh|||Tóthegyesi utca 6|3082||1ir|2gh|o
+Sofia Szeretet Farm Vendégház|mh||||||1l0|1q7|o
+Templomvölgy Butik Hotel & Étterem|h|||Tóthegyesi utca 54|3082||1hi|2gq|o
+Verzsó Vendégház|mh|||Alkotmány út 99|3065||1s9|1rl|o
+Öregbánya panzió|mh|||Mágnes utca 18|3060||1s4|1j0|o
+Öregtölgy birtok|mh|||Muzslapuszta|3060||1h3|1tg|o
+Balassagyarmati Hegymászó Klub|ch||||||1lt|2f2|mo
+Báránykő Apartman|ap|||Kékesi út 34|3082||1km|2dy|mo
+Fakanalas Csárda és Fogadó|ap|||Kékesi út 9/A|3082||1kq|2dn|mo
+Fenyőhegy|ap|||Körtélyes utca 11|3082||1iu|2fy|mo
+Fenyővölgy|ap|||Tóthegyesi utca 53|3082||1hx|2gf|mo
+Hidegkúti kulcsosház|ch||||||1f9|2b9|mo
+Kabinka Bordó|ap|||Csalogány utca 12|3082||1m7|2dn|mo
+Kabinka Kék|ap|||Csalogány utca 10|3082||1m6|2dm|mo
+Kabinka Lila|ap|||Csalogány utca 9|3082||1m6|2dr|mo
+Kabinka Sárga|ap|||Csalogány utca 6|3082||1m3|2dl|mo
+Kabinka Zöld|ap|||Csalogány utca 5|3082||1m3|2dr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Harmat út 12|3082||1lp|2eb|mo
+Mátrázó|ap|||id. Mezővári István utca 66|3082||1j9|2ew|mo
+Panorámás Házikó|ap|||Vadvirág utca 21|3060||1iw|1tf|mo
+Perem|ap|||Hegyalja utca 26|3082||1ke|2dx|mo
+Redwood Resort|ap||||||1ih|2g4|mo
+Óvár Vendégház|ap|||Óvár utca 12|3082||1la|2ei|mo

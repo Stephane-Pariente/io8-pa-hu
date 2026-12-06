@@ -1,0 +1,5 @@
+@hu_tagyon|46.7|17.5|hu|Tagyon
+Tagyon Birtok Royal Apartmanház|mh||2||8272||1gp|18z|o
+Erdei iskola|mh||||||1kp|12j|o
+Horváth Borház|mh||||||1hj|1ae|o
+Vidéki Ház|mh|||Petőfi utca 9-13|8272||1kd|1eh|o

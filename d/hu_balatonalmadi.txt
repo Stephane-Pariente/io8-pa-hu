@@ -1,0 +1,86 @@
+@hu_balatonalmadi|46.9|17.8|hu|Balatonalmádi
+Tippula Vendégház|mh||5|Lozsántai út 1|8220||12l|1qr|o
+Panoráma Pihenőház|mh||3|Kisberényi út 56|8220||12j|1jb|o
+Balatonalmádi Akadémiai üdülő|mh|||Bajcsy-Zsilinszky út 1|8220||104|1pw|o
+Bunge Zrt. üdülője|ah||||||11m|1rm|o
+Ciszterci Rekreációs és Továbbképzési Központ|ah|||Verseny utca 3|8220||y5|1lm|o
+Csendes Apartman|mh|||Veszprémi út 135/a|8220||15q|1l1|o
+Csónakos Vendégház|mh|||Véghely Dezső utca 26|8220||wm|1lv|o
+Duplex Apartman|mh|||Attila utca 14|8220||108|1jz|o
+Dézsa Apartman|mh|||Építő utca 4|8220||132|1pe|o
+Előd Vendégház|mh|||Előd utca 20|8220||11k|1r3|o
+Excellent Vendégház|mh|||Radnóti utca 2|8220||101|1oc|o
+Familia Panzió|mh|||Dr. Óvári Ferenc utca 42|8220||yn|1lt|o
+Fügefa Apartman|mh|||Tóth Árpád utca 14|8220||yv|1kj|o
+Gyömrői Ifjúsági Tábor|ah|||Tábor utca 1|8220||uq|1ir|o
+Harmónia Vendégház, Apartmanház|mh|||Vörösmarty utca 10|8220||13b|1m7|o
+Hello Almádi Apartmanház|mh|||Balatonfűzfői út 12|8220||113|1qj|o
+Hotel Bál Resort|h|||Bajcsy-Zsilinszky út 14|8220||103|1ow|o
+Hotel Monopoly|h|||Neptun utca 15|8220||zz|1qs|o
+Hotel Viktória Vendégház|mh|||Bajcsy-Zsilinszky út 40|8220||10t|1o5|o
+Hotel Villa Pax|h|||Bajcsy-Zsilinszky út 8-10|8220||101|1pe|o
+Ifjúsági szállás|ah||||||ty|1i0|o
+Kola Vendégház|mh|||Szigeti József utca 21|8220||uz|1kf|o
+Krisztina Panzió Puszta Étterem|mh|||Bajcsy-Zsilinszky út 67|8220||11u|1nm|o
+Kutassy Vendégház|mh|||Dukai Takách Jenő utca 1|8220||10m|1qw|o
+Káptalan Vendégház|mh|||Petőfi tér 6|8220||ur|1jf|o
+Kövirózsa ház|mh|||Egry József utca 15|8220||yr|1kj|o
+Li-Villa|mh|||Álmos utca 3|8220||112|1r2|o
+Lia Apartman|mh||||||10m|1my|o
+Matróz aparman|mh|||Vasút utca 7|8220||uv|1ko|o
+My Balaton|mh|||Lehel utca 39|8220||135|1ns|o
+Nereus Park Hotel|h|||Lóczy Lajos tér 3|8220||10s|1ri|o
+Panoráma Vendégház|mh|||Szigeti József utca 23|8220||v1|1ki|o
+Panoráma Villa|mh|||Batthyány utca 7|8220||10j|1lh|o
+Partiszél Vendégház|mh|||Neptun utca 23|8220||107|1r3|o
+Patik Vendégház|mh|||Zichy Mihály utca 14|8220||xf|1ky|o
+Pinkóczi Apartman|mh|||Pinkóczi út 69|8220||12b|1ip|o
+Príma Porta vendégház és étterem|mh|||Móra Ferenc utca 14/a|8220||112|1mk|o
+Páfrány Panzió|mh||||||111|1mu|o
+Rege Apartman|mh|||Rege köz 3/a|8220||xv|1jb|o
+Sirály Apartmanház|mh|||Posta utca 3|8220||uo|1k2|o
+Stan és Panzió|mh|||József Attila út 67|8220||za|1me|o
+Vakáció Apartman|mh|||Kővirág utca 7/a|8220||13t|1lm|o
+Valéria Vendégáz|mh|||Kond utca 4|8220||11k|1q4|o
+Vasas Üdülő|ah|||Eötvös utca 34|8220||11h|1rn|o
+Villa Millennium|mh|||Mikszáth Kálmán utca 5|8220||10w|1mn|o
+Villa Veronika|mh|||Mikszáth Kálmán utca 9|8220||10y|1mh|o
+Ádám nyaralóház|mh|||Bartók Béla út 195|8220||18x|1ob|o
+Árnyas Park Panzió|mh|||Bajcsy-Zsilinszky út 50|8220||115|1nu|o
+Úton Balatoni Tábor|ah|||Tábor utca 6|8220||u6|1i7|o
+Almida Apartmanház|ap|||József Attila út 19|8220||107|1qg|mo
+Angyal Apartman|ap|||Levendula utca 5|8220||11w|1nr|mo
+Anikó Apartmanház|ap|||Dr. Lenkei Vilmos utca 1/b|8220||zy|1mq|mo
+Appartement touristique (nom non renseigné)|ap||||||10y|1o6|mo
+Appartement touristique (nom non renseigné)|ap|||József Attila út 87|8220||ys|1m5|mo
+Appartement touristique (nom non renseigné)|ap|||Vízmeder utca 7|8220||y6|1jn|mo
+Appartement touristique (nom non renseigné)|ap|||Mányoki Ádám utca 8|8220||wb|1kl|mo
+Attila apartman|ap||||||108|1qi|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Juhász Gyula köz 5|8220||10x|1mq|mo
+Budapest Kőbányai Önkormányzat Üdülője|ap|||Szent István sétány 3|8220||zj|1og|mo
+Csendeskert Apartmanok|ap||||||11o|1ld|mo
+Egzotikus Kert|ap|||Gólya utca 11|8220||xs|1ho|mo
+Gabi Apartmanház|ap|||Benczúr Gyula utca 8|8220||wf|1kr|mo
+Gyöngyöm Apartman|ap|||Deák Ferenc utca 13|8220||zf|1le|mo
+Helka Apartman|ap|||Rákóczi Ferenc utca 21|8220||120|1qy|mo
+Hikari Apartman|ap|||Dukai Takách Jenő utca 2/a|8220||108|1qb|mo
+Ilona Lodge|ap|||Hóvirág utca 12|8220||w2|1iz|mo
+Joy Apartman|ap|3||Katona József utca 8|8220||yf|1kw|mo
+Kata vendégház|ap||||||120|1nl|mo
+Kuckó Apartmanház|ap|||Mikszáth Kálmán utca 7|8220||10x|1mj|mo
+Liliom Apartman|ap|||Töhötöm utca 4|8220||126|1pf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||uk|1k4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Árnyas utca 2|8220||u1|1jb|mo
+Mikes Szálláshely Közvetítő|ap|||Baross Gábor út 66|8220||11n|1nc|mo
+Napfény Apartman|ap|||Rózsa utca 2/b|8220||y2|1kv|mo
+Napfény apartmanok|ap|||Lehel utca 27|8220||13c|1ne|mo
+Park panzió|ap||||||10l|1ni|mo
+Profi Kecó apartman|ap|4||Dr. Óvári Ferenc utca 17|8220||zs|1ml|mo
+Relax Apartman|ap|||Martinovics utca 12|8220||11g|1nb|mo
+Rozália Apartman|ap||||||11s|1ne|mo
+Rózsa Studió Apartman|ap|||Dr. Óvári Ferenc utca 77|8220||yc|1le|mo
+Sylvia Üdülőház Balatonalmádi|ap|||Rozmaring utca 44|8220||12a|1oh|mo
+Töreki Vendégház|ap|||Kurcz Rudolf utca 6|8220||11z|1ng|mo
+Töteki vendégház|ap|||Balatonfűzfői út 17|8220||11b|1qg|mo
+Villa Forest|ap|3|||||w9|1km|mo
+Zsófia Apartman|ap||||||10t|1pa|mo

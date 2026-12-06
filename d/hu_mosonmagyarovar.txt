@@ -1,0 +1,22 @@
+@hu_mosonmagyarovar|47.6|17.0|hu|Mosonmagyaróvár
+Halász Csárda és Motel Net.t|mo||24|Kölcsey Ferenc utca 4|9200||1z2|21k|o
+30-9367178|mh||||||1fj|14a|o
+AQUA Hotel Mosonmagyaróvár|h|3||Kígyó utca 1|9200||250|25g|o
+Corvina Hotel és Étterem|h|||Mosonyi Mihály utca 2|9200||20m|24g|o
+Empire|h||||||244|228|o
+Főherceg Vendégház|mh||||||25f|23g|o
+Gazdász Hotel|h|||Gazdász utca 10|9200||26o|25d|o
+Hotel Lajta Park|h|||Vízpart utca 6|9200||24a|234|o
+Hotel Solaris|h|||Lucsony utca|||251|252|o
+Motel Kis-Duna|mo||||||1vb|27b|o
+Munkásszálló|mo|||Gazdász utca 10|9200||26g|25h|o
+Mákos Guba|h||||||1z8|28i|o
+Nimród Hotel és Étterem|h|||Királyhidai utca 59|9200||253|209|o
+Panoráma Hotel|h|||Gulyás Lajos utca 21|9200||23l|25z|o
+Thermal Hotel|h|3||Kolbai Károly utca 10|9200||24k|24v|o
+Vitalitás Panzió|h|||Kereszt utca 5|9200||256|23l|o
+Mi Casa apartments|ap||5|Kert utca 21|9200||24g|24d|mo
+Appartement touristique (nom non renseigné)|ap||||||24q|22x|mo
+Appartement touristique (nom non renseigné)|ap||||||201|20z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dm|uz|mo
+Suri Bau Apartman|ap|||Pacsirta utca 1/A|9200||261|22e|mo

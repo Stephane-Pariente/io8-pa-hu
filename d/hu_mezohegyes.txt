@@ -1,0 +1,6 @@
+@hu_mezohegyes|46.2|20.6|hu|Mezőhegyes
+Vendégház|mh||4|Kozma Ferenc utca 10|5820||ty|1pp|o
+Babó major|mh||||||1ok|22b|o
+Komló Szálló|h||||||1mn|122|o
+Nonius|h|3|||||x2|1ob|o
+Zöld Béka|h||||||1bf|zs|o

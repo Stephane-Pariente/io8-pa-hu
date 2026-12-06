@@ -1,0 +1,16 @@
+@hu_szentgotthard|46.8|16.1|hu|Szentgotthárd
+Alpokalja Motel|mo||||||189|1cq|o
+Csaliti vendégház, Kemping és Jurtaszállás|mh|||Hegyi utca 25|9981||u3|1p7|o
+Csatár vendégház|mh|||Hegyi utca 24|9981||u5|1pc|o
+Dublin Fogadó|h|||Rákóczi Ferenc utca 4|9970||16s|1bx|o
+Gastland Hotel Átrium|h||||||1ei|1dz|o
+Gotth'Art Hotel|h||||||176|1de|o
+Hotel Ipari Park|h||||||18s|1dp|o
+Hotel Lipa|h|||Gárdonyi Géza utca 1|9970||17q|19z|o
+Hotel Melany|h|||Fő utca 1|9955||1e2|1p1|o
+III. Béla Kollégium|mh||||||16z|1aj|o
+Joker Panzió Vendégház|mh|||Eötvös utca 6|9970||15j|1c1|o
+Taviház|mh||||||13j|1oa|o
+Thermál Panzió|mh||||||12j|1fs|o
+Trainex vendégház|mh||||||t5|1of|o
+Villa Pergola|h|||Kossuth Lajos utca 56|9970||167|1ek|o

@@ -1,0 +1,9 @@
+@hu_tamasi|46.5|18.1|hu|Tamási
+TheCottageHu-Tuskós|mh||2|Tuskós 26/a|7090||uc|1lq|o
+TheCotageHU-Várhegy|mh||1|Várhegy utca 31/a|7090||wc|1fn|o
+Hotel|h||||||zr|1fi|o
+Hársfa termál panzió|mh||||||y2|1f1|o
+Káma vendégház|mh||||||y0|1em|o
+Parti apartmanház|mh||||||y7|1ee|o
+Tamási Termál Motel és Kemping|mo|||Hársfa utca 1|7090||yw|1fr|o
+Maison d'hôtes (nom non renseigné)|mh||||||ub|2hl|mo

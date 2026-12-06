@@ -1,0 +1,16 @@
+@hu_balatonszarszo|46.7|17.7|hu|Balatonszárszó
+Hotel Holiday|h|4|86||||11a|133|o
+Kid Familia Panzió|h|3|14|Ady Endre utca 24|8624||107|z5|o
+Jancsi és Juliska Vendégháza|mh||6|Gábor Áron utca 48|8624||z1|wt|o
+Csenge Panzió|mh|||Fő utca 30|8624||zx|10j|o
+Csillag Vendégház|mh|||Bartók Béla utca 42|8624||za|zc|o
+Dóra Nyaralóház|mh|||Mikes Kelemen utca 13|8624||yp|130|o
+Erika nyaralóház|mh|||Rózsa utca 2/B|8624||zy|119|o
+Gamauf Panzió|mh||||||13x|17v|o
+Kék Tó Hotel|h|||Ady Endre utca 3|8624||10g|103|o
+Két Korona Konferencia és Wellness Hotel|h|4|||||10y|13a|o
+LepkeHáz Ifjúsági üdülő|h|||József Attila utca 26|8624||11e|13b|o
+Pole Position Beach Hotel|h|||Jókai Mór utca 46|8624||12p|156|o
+Soli Deo Gloria Konferencia Központ|h|||Csárda utca 41|8624||110|12u|o
+Erika magánszálláshely|ap|||Vízpart utca 6|8624||10c|yf|mo
+Gránitvilla|ap|||Jókai Mór utca 79|8624||13t|17n|mo

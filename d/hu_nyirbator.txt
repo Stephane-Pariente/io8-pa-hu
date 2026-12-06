@@ -1,0 +1,7 @@
+@hu_nyirbator|47.6|21.9|hu|Nyírbátor
+Abszolút Hotel és Panzió|h|3||Kossuth Lajos utca 79|4300||1v7|1rq|o
+Bogát Hubertus vadászház|mh||||||1cx|18z|o
+Bástya Wellness Hotel|h|||Hunyadi utca 10|4300||1sk|1st|o
+Napsugár panzió|mo||||||1tf|1rv|o
+Pálma Wellness Hotel|h|||Árpád utca 5|4300||1sm|1td|o
+Ökocentrum|mh||||||182|2v0|o

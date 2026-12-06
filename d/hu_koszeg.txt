@@ -1,0 +1,26 @@
+@hu_koszeg|47.2|16.3|hu|Kőszeg
+Portré étterem és panzió|h||10||||1gd|1v8|o
+AACS Panzió és Pizzéria|mh|||Várkör 30|9730||1gv|1vf|o
+Andalgó Hold|mh||||||1fp|1ve|o
+Arany Strucc Szálloda|h||||||1g6|1v3|o
+Borostyán Vendégház|mh|||Rőti völgy utca 1|9730||1ji|1u8|o
+Ciklámen Üdülő|mh|||Ciklámen tér 1|9730||1ct|1qv|o
+Csikar Csárda és Panzió|mh|||Alsó körút 12|9730||1fs|1ym|o
+Fogadó A Kóbor Macskához|mh|||Várkör 100|9730||1g9|1u9|o
+Gyöngyvirág Panzió|h|||Bajcsy-Zsilinszky Endre utca 6|9730||1ho|1vf|o
+Hotel Írottkő|h||||||1gb|1vf|o
+Hársfa Panzió|mh||||||1d3|1s1|o
+Kasper Vendégház|mh|||Királyvölgyi utca 26|9730||1hj|1tq|o
+Keresztkúti Erdei Pihenőhely|mh||||||1k1|1ex|o
+Kiss vendégházak|mh||||||1i8|1u2|o
+Kóczián Pihenőház|mh|||Várkör 70/A|9730||1gs|1tz|o
+Kőszeg Panzió|mh||||||1gy|1vs|o
+Margaréta vendégház|mh||||||1ed|1yj|o
+Mohás vendégház|mh||||||1c5|1p0|o
+Református vendégház|mh|||Árpád tér 15|9730||1hi|1uc|o
+Rohonci Vendégház|mh|||Rohonci utca 24|9730||1eq|1wa|o
+Sziget vendégház|mh|||Sziget utca 3|9730||1ht|1u6|o
+Zsüliett vendégház|mh||||||1f6|1wg|o
+Akácos Vendégház - Kézműves rönkház|ap||||||1b2|1qg|mo
+Alpokalja Panzió|ap|||Szombathelyi út 10|9730||1d6|1zp|mo
+Garzon Apartman|ap|||Győry János utca 5|9730||1g0|1uv|mo

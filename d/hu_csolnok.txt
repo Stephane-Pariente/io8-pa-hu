@@ -1,0 +1,4 @@
+@hu_csolnok|47.5|18.6|hu|Csolnok
+Pollushof Panzió és étterem|mh|||Dorogi út 8|2521||1ic|ys|o
+Ladislaus Schnaps-Haus Falusi Vendégház|ap|||Újvilág utca 14/C|2521||1hu|wk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lz|11z|mo

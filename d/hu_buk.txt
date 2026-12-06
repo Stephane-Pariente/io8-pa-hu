@@ -1,0 +1,30 @@
+@hu_buk|47.2|16.5|hu|Bük
+Anna Vendéház|mh||||||t7|2ih|o
+Apartman Hotel|h||||||1ex|281|o
+Aurora Panzió|mh|||Rózsa utca 1|9740||1eo|28s|o
+Bajor Panzió és Étterem|mo|||Gyurácz utca 6/A|9737||1cy|208|o
+Caramell Premium Resort **** Superior|h|||Európa út 18|9737||1d3|23t|o
+Corvus Hotel Bük|h|3||Termál tér 3|9740||1el|27q|o
+Danubius Health Spa Resort Bük ****|h|||Európa út 1|9740||1fa|26x|o
+Eman apartmanok|mh||||||1es|20a|o
+Erthard Panzió|h||||||1ah|2fr|o
+Ferienhaus Norske Skog|mh|||Kölcsey Ferenc utca 7|9737||1es|20q|o
+Fiora Kft. üdülője|mh||||||1df|1ze|o
+Főnix Hotel Bükfürdő|h|||Fenyves utca 4|9740||1fv|28j|o
+Gabriella Panzió Bükfürdő|mh|||Termál körút 6|9740||1e0|28j|o
+Greenfield|h||||||1gk|265|o
+HH Répce|h|3||Termál tér 2|9740||1em|27f|o
+Hangya Restaurant Pension|h|3|||||1jt|1lf|o
+Hotel Hunguest Répce Gold****|h|4||Európa út 3|9740||1ep|26v|o
+Hotel Piroska|h|4||Kossuth Lajos utca 60|9737||1co|216|o
+Hotel Öreg Malom|h||||||1ma|1pr|o
+Ifjúsági szálló|mh||||||1k4|1kz|o
+Park Hotel|h||||||1en|1xt|o
+Rigótanya|mh|||Kossuth Lajos utca 110|9737||1c4|23e|o
+Óvári Vendégház|mh||||||1du|1zh|o
+Önkormányzati vendégház|mh||||||18m|1d6|o
+Appartement touristique (nom non renseigné)|ap|||Hévíz utca 2|9737||1d2|225|mo
+Hôtel (nom non renseigné)|h|||Termál körút 2|9740||1dm|286|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tavasz utca 1/A|9737||1e0|20s|mo
+SOL Apartman|ap|||Kossuth Lajos utca 50|9737||1cw|20x|mo
+Tömördi vendégház|ap||||||18m|1cu|mo

@@ -1,0 +1,14 @@
+@hu_szokolya|47.7|18.8|hu|Szokolya
+Tóvik Vendégház|mh||11|Tóviki út 1|2624||1ep|13r|o
+Liget Vendégház|mh|2|3|Liget utca 37|2624||195|1nz|o
+Vilma vendégház|mh|2|3|Török-patak sor 43|2624||17m|1p8|o
+Kacár tanya - Hagyományok vendégháza, Szokolya|mh||2|Hunyadi János utca 23|2624||18z|1nv|o
+Bajdázó vendégház|mh||||||1ir|1e9|o
+Fatornyos fogadó|h||||||1je|1ex|o
+Hiúz Ház Erdei Iskola és Látogatóközpont|ah|||Királyrét|2624||1io|1c7|o
+Hütte|mh|||Törökpatak üdülőterület 78|2624||160|1pn|o
+Kastélyhotel Turistaszálló|ah||||||1i6|1d6|o
+Királyréti KastélyHotel|h|3|||2624||1ic|1d8|o
+Lokomotív kulcsosház|ah||||||1c0|1rw|o
+Moha Vendégház|mh|||Török-patak sor 12|2624||18l|1oe|o
+Szokolyai Református közösségi szállás|ah|||Mányoki Ádám utca 14|2624||1aw|1lq|o

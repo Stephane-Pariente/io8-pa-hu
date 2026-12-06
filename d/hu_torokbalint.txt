@@ -1,0 +1,10 @@
+@hu_torokbalint|47.3|18.7|hu|Törökbálint
+Drive Inn|mo|3|104|Tó utca 1|2045||169|1m3|o
+DomaFarm napközis nyári tábor|ah|||Iharos utca|2045||16i|1a6|o
+Fekete Póni Vendégház|mh||||||155|1ln|o
+Kati Panzió|h|||Munkácsy Mihály utca 6|2045||10x|1oz|o
+Oekotel|h|3||Tópark utca 2|2045||16a|1kb|o
+Villamax|mh|||Régivasútsor utca|2045||15j|1de|o
+Éva panzió|mh||||||140|1jh|o
+Maison d'hôtes (nom non renseigné)|mh|||Fecske utca 6|2045||101|1z6|mo
+SuperSsize Recording Apartment|ap|||Régivasútsor utca|2045||17y|1br|mo

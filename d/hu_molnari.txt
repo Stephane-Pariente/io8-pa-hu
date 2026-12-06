@@ -1,0 +1,9 @@
+@hu_molnari|46.1|16.7|hu|Molnári
+Három Sárkány turistaszálló|h||||||1j3|1gq|o
+Kastély Fogadó|h||||||13r|25c|o
+Kis Joy'S|mh||||||277|10u|o
+Mosolyka Vendégház|mh||||||166|1xa|o
+Muramente Vendégház|mh|||Hevesi Jenő utca 32|8863||25v|10u|o
+Poseidon panzió|h||||||13d|27f|o
+Turistaszálló|mh||||||1iy|1i2|o
+Éltető Világ|mh||||||1iy|1gv|o

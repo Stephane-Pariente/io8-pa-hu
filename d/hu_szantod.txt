@@ -1,0 +1,11 @@
+@hu_szantod|46.7|17.7|hu|Szántód
+BalaLand Residence|ah|||Móricz Zsigmond utca 96|8622||1do|1l4|o
+Balalake Resort|h|||Móricz Zsigmond utca 96|8622||1e0|1ls|o
+Favorit Motel|mo|||Szántódi utca 32|8622||187|1kf|o
+Laguna Panzió|h|||Siófoki út 1|8622||18l|1ke|o
+Mákszem Nyaraló|mh|||Platánsor utca 17|8622||17f|1jt|o
+Rév-Hotel|mo|||Tihany utca|||1de|1l8|o
+Appartement touristique (nom non renseigné)|ap||2|Nyár utca 14|8622||196|1ka|mo
+Appartement touristique (nom non renseigné)|ap|||Juhász Gyula utca 9|8622||19d|1iu|mo
+Erdészeti Üdülő|ap|||Zrínyi Miklós utca 8|8622||19f|1j0|mo
+Szent Kristóf Apartmanház|ap|||Rege utca|8622||1ax|1l2|mo

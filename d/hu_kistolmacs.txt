@@ -1,0 +1,6 @@
+@hu_kistolmacs|46.3|16.6|hu|Kistolmács
+Búzavirág vendégház|mh||||||1fu|15o|o
+Horváth kert|mh|||Petőfi Sándor utca 9|8868||1h3|14e|o
+Nefelejcs|ap||5|Petőfi Sándor utca 45|8868||1hu|13w|mo
+Gertrud|ap|||Petőfi Sándor utca 19-21|8868||1h9|146|mo
+Kistolmácsi Erdei Lak|ap||||||1kh|11u|mo

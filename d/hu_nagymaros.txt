@@ -1,0 +1,20 @@
+@hu_nagymaros|47.6|18.8|hu|Nagymaros
+Szent István Fogadó|mo||9|Váci út 36|2626||1hl|191|o
+Dunapart Villa|mh||3|Sólyomszigeti út 15|2626||1kx|1bo|o
+Sólyomfészek Vendégház|mh||3|Sólyomszigeti út 42|2626||1lk|1ca|o
+Sólyomsziget vendégház|mh||3|Sólyomszigeti út 36|2626||1lh|1c5|o
+Szent István Egyetem|ah||2|Váci út|2626||1jd|19r|o
+Tölgyes vendégház|mh||2|Vasút utca 19|2626||1fm|16q|o
+Dunna Vendégház|mh||||||1gv|186|o
+Grand Maros|mh|||Pállya Celesztin utca|2626||1jf|14i|o
+Hotel Fekete Sas|h|||Váci út 27|2626||1gz|18p|o
+Kilátó Vendégház Nagymaros|mh|||Diófa utca 89|2626||1gh|15g|o
+Lénárd Jánosné|mh||||||1ew|16k|o
+Nagymarosi Vadszőlős Vendégház|mh|||Mainzi utca 26|2626||1hd|17y|o
+Szalánczy Vendégház|mh|||Mező utca 1|2626||1iu|18f|o
+Szent Márton Közösségi Ház|mh|||Dózsa György út 2|2626||1gi|17p|o
+Szálloda (nem üzemel)|mh||||||1jn|183|o
+Virágos Vendégház|mh|||Villa sor 1/A|2626||1jc|17r|o
+Édeske szállás|mh||||||1g0|17b|o
+Chalet (nom non renseigné)|ch||||||1jp|15r|mo
+Vityilló|ap|||Dália köz|||1i1|160|mo

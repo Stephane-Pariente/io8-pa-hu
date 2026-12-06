@@ -1,0 +1,3 @@
+@hu_hercegszanto|45.8|18.7|hu|Hercegszántó
+Crux Viator Vendégház|mh|||Budzsak tanya 36|6525||14d|1af|o
+Locomotiv Vendégház|mh|||Vasút sor utca 4|6525||15u|1vv|o

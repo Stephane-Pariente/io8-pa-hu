@@ -1,0 +1,8 @@
+@hu_rackeve|47.0|18.8|hu|Ráckeve
+Duna Relax & Event Hotel|h|4|47|Dömsödi út 1|2300||18t|15z|o
+Aqualand Hotel & Termálfürdő|h||||||1e8|13z|o
+Leányvár Fogadó|mh|||Leányvár Erdő utca 1|2300||136|1i2|o
+Oázis Park Motel|mh||||||170|11x|o
+Transit panzió|h||||||1cs|13l|o
+Angyali házak|ch||2|Angyali sziget 145|2300||1g4|161|mo
+Magdolna Apartman - Szigetbecse|ap||||||10i|14k|mo

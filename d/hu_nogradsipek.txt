@@ -1,0 +1,4 @@
+@hu_nogradsipek|47.9|19.3|hu|Nógrádsipek
+Doboskút Vendégház|mh||||||sa|1m5|o
+Tornácos Vendégház|mh|||Széchenyi utca 5|3179||u1|1je|o
+Vadrózsás vendégház|mh||||||ur|1k5|o

@@ -1,0 +1,4 @@
+@hu_fertoboz|47.5|16.5|hu|Fertőboz
+Bozi Rozi Panzió|mh|||Fő utca 6|9493||11t|1ji|o
+Kilátó panzió|mh|||Mise út 12|9493||11f|1jm|o
+Maison d'hôtes (nom non renseigné)|mh|||Fő utca 11|9493||11p|1j4|mo

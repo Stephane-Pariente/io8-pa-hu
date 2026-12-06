@@ -1,0 +1,4 @@
+@hu_koszegszerdahely|47.2|16.4|hu|Kőszegszerdahely
+Patakpart Panzió|mh||||||13q|13i|o
+Ró-hegy vendégház|mh|||Szombathelyi utca 13|9725||13c|y8|o
+Szent Vid udvarház|mh||||||12n|vp|o

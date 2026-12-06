@@ -1,0 +1,5 @@
+@hu_nemetker|46.5|18.5|hu|Németkér
+Beanett Panzió|h||9|Vörösmarty utca 36|7039||1t6|1w9|o
+Althaus vendégház|mh||5|Szabadság utca 37|7039||1o2|20x|o
+Lavanda vendégház|mh||4|Szabadság utca 17|7039||1og|21u|o
+Zichy Park Hotel|h||||||1e8|1ia|o

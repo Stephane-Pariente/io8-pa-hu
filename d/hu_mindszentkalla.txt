@@ -1,0 +1,5 @@
+@hu_mindszentkalla|46.7|17.4|hu|Mindszentkálla
+Ablak a hegyre vendégház|mh|||Kossuth utca 34|8282||1cx|16b|o
+Egyed Apartman|ap|||Levendula utca 12|8282||1bg|16u|mo
+Jókai 7|ap|||Jókai Mór utca 7|8282||1c6|16k|mo
+Kalia apartmanok|ap|||Jókai Mór utca 29|8282||1bv|17b|mo

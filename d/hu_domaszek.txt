@@ -1,0 +1,12 @@
+@hu_domaszek|46.0|19.8|hu|Domaszék
+Zöldfás Lelkigyakorlatos Ház és Ifjúsági Táborhelyszín|ah||14|978|6781||1yc|1qm|o
+1-es és 2-es számú kisház|ah||||||1yf|1qh|o
+11-es és 12-es számú kisház|ah||||||1yg|1qj|o
+3-as és 4-es számú kisház|ah||||||1yg|1qf|o
+5-ös és 6-os számú kisház|ah||||||1yh|1qf|o
+7-es és 8-as számú kisház|ah||||||1yh|1qh|o
+9-es és 10-es számú kisház|ah||||||1yh|1qi|o
+Régi épület|ah||||||1yb|1qp|o
+Rózsakert Vendégház|mh|||Deák Ferenc utca 36|6781||1va|1hm|o
+Stella Maris vendégház|mh||||||1r1|1ug|o
+Forró Fogadó|ap||||||1j7|1nc|mo

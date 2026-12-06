@@ -1,0 +1,3 @@
+@hu_urom|47.4|18.9|hu|Üröm
+Kőhegy fogadó|mh||4|Kőhegy utca 73/14|2096||1kg|xd|o
+Fűtetős Dombház|mh|||Fő utca 72|2096||1j7|v5|o

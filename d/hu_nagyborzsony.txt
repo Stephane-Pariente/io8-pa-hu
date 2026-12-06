@@ -1,0 +1,20 @@
+@hu_nagyborzsony|47.8|18.7|hu|Nagybörzsöny
+Butella vendégház és borozó|mh|||Pincesor|2634||11m|xf|o
+Erdészház Szálláshely|mh|||Völgy utca 42|2634||115|11u|o
+Gubovics|mh||||||119|111|o
+Hubertus vendégház|mh||||||11y|10z|o
+Hétszilvafás vendégház|mh||||||11z|10g|o
+Ilus vendégház|mh||||||120|10w|o
+Kata porta|mh||||||11w|116|o
+Kékmacska vendégház|mh||||||11e|yz|o
+Kétszemélyes Dézsás Apartman|mh|||Széchenyi utca|2634||122|10c|o
+Malomkert Panzió és étterem|mo|||Hunyadi tér 18|2634||11u|107|o
+Margaréta vendégház|mh|||Hunyadi tér 4|2634||11v|zl|o
+Padláskincsek Birtok|mh|||Kossuth utca 25|2634||11z|10b|o
+Padláskincsek Vendégház|mh|||Kossuth utca 111|2634||12a|yk|o
+Szívem Csücske Vendégház|mh|||Kossuth utca 117|2634||12c|ye|o
+Tornácos Vendégház|mh||||||12k|z5|o
+Virágoskert Vendégház|mh|||Völgy utca 48|2634||10z|11y|o
+Édes otthon vendégház és vendéglő|mh||||||11r|107|o
+Kisirtáspusztai hegyi menedékház - Alsóház|ch||||||w2|1cn|mo
+Kisirtáspusztai hegyi menedékház - Fürdőház|ch||||||w2|1cr|mo

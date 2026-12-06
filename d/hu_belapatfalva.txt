@@ -1,0 +1,11 @@
+@hu_belapatfalva|47.9|20.2|hu|Bélapátfalva
+Viktória Vendégház|mh||4||||17s|15y|o
+Tópartilak 3.|mh||3||||17q|1a5|o
+Bélkő Panzió|mh||||||18t|16s|o
+Bükki Kalcit Motel|ah|||IV. Béla út 1|3346||185|16o|o
+Fenyves vendégház|mh||||||185|1bc|o
+Ferencz Vendégház|mh||||||17s|19x|o
+Telekessy vendégház|mh||||||12l|160|o
+Tök-Ász vendégház|mh|||Bocskai István utca 9|3346||177|16f|o
+Villa Tópart|mh||||||188|1ao|o
+Vass-Kovács Vendégház|ap|||Szabadság utca 7|3346||173|15b|mo

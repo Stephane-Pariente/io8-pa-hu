@@ -1,0 +1,4 @@
+@hu_kacs|47.8|20.4|hu|Kács
+Dóra vendégház|mh|||Fő út 42|3424||187|1mw|o
+Kaptárkő vendégház|mh|||Dózsa György út 8|3424||17h|1nk|o
+Bölcsfa kulcsosház (Mocsárosház)|ch||||||1dx|1bx|mo

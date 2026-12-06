@@ -1,0 +1,4 @@
+@hu_horvatzsidany|47.3|16.5|hu|Horvátzsidány
+Margaréta Panzió|mh|||József Attila utca 2|9733||vf|10b|o
+Szépapám háza vendégház|mh|||Újfalu utca 11|9733||v2|xs|o
+Kőszeghegyalja Vendégház|ap|||Petőfi utca 10|9733||ui|yb|mo

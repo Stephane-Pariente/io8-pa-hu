@@ -1,0 +1,4 @@
+@hu_marcalto|47.3|17.2|hu|Marcaltő
+Gólyafészek Vendégház|mh|||Fő utca 35|8532||10v|18x|o
+Kastélyszálló|h||||||1d3|1br|o
+Szabadidőpark|mh||||||16s|2bq|o

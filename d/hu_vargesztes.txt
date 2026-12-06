@@ -1,0 +1,6 @@
+@hu_vargesztes|47.3|18.2|hu|Várgesztes
+Esterházy Ökoturisztikai Központ|mh||||||13x|1gv|o
+Gesztesi vendégház|mh|||Arany János utca 38|2824||1ct|1ig|o
+Steinau Vendégház|mh||||||13r|1gv|o
+Várgesztesi Vadászház|mh|||Vértes utca 12|2824||1bp|1jx|o
+Villapark Várgesztes|ch||||||1fx|1gl|mo

@@ -1,0 +1,34 @@
+@hu_paradsasvar|47.8|19.8|hu|Parádsasvár
+Tímár Vendégház|mh||6|Gesztenyés utca 55|3242||v5|1b7|o
+Deák Vendégház|mh||||||vl|1d6|o
+Erdei Vendégház|mh||||||v0|1bm|o
+Fenyő Vendégház|mh|||Gesztenyés utca 6|3242||vo|1cv|o
+Gilice Vendégház|mh|||Gilice utca 32|3242||vk|1dr|o
+Gotyárzugoly Vendégház|mh|||Arany János utca 37|3242||v0|1bk|o
+Hanga vendégház|mh||||||xr|1gj|o
+Hegyi Patak Panzió és Étterem|mh|||Külterület|3242||vc|1g6|o
+Jászay Vendégház|mh|||Rákóczi Ferenc utca 25|3242||va|1do|o
+Kastélyhotel Sasvár|h||||||v3|1fq|o
+Kristály Bababarát Apartman|mh||||||vb|1cj|o
+Kőnig Vendégház|mh|||Gesztenyés utca 9|3242||vj|1cq|o
+Mátra Túraközpont - A Villa|mh|||Béke utca 1|3242||un|1c7|o
+Mátra Túraközpont - Bagoly-kő Panzió|mh|||Rákóczi Ferenc utca 54|3242||ur|1c6|o
+Mátra Wellness Vendégház|mh|||Gesztenyés utca 44|3242||vc|1bm|o
+Mátravár Vendégház|mh|||Kossuth Lajos utca 39|3242||uo|1dm|o
+Országos Széchenyi Könyvtár üdülője|mh|||Rákóczi Ferenc utca 5|3242||vc|1ek|o
+Parádsasvári Sasfészek|mh||||||xe|1gy|o
+Rudolf tanya|mh|||Rudolf tanya|3242||xj|151|o
+Sasvári Vendégház|mh|||Gesztenyés utca 4|3242||vo|1cx|o
+Ágnes Vendégház|mh|||Arany János utca 12|3242||ve|1cr|o
+Panoráma Apartman|ap||2|Rákóczi Ferenc utca 35|3242||v4|1d6|mo
+Anna Apartman|ap|||Arany János utca 31|3242||v3|1bx|mo
+Appartement touristique (nom non renseigné)|ap|||Petőfi Sándor utca 41|3242||uc|1d0|mo
+Erdei Apartman|ap||||||v4|1b6|mo
+Fakuckó|ap||||||vj|1dc|mo
+Flóra Apartman|ap|||Petőfi Sándor utca 41|3242||ua|1d1|mo
+Kemencés Apartman|ap|||Rákóczi Ferenc utca 43|3242||uz|1cy|mo
+Kékes Apartman|ap|||Arany János utca 17|3242||v7|1ch|mo
+Lélekzug|ap||||||uo|1bl|mo
+Mátra Relax Villa|ap||||||vd|1dd|mo
+Relax Wellness Apartman|ap|||Béke utca 5|3242||ul|1bo|mo
+Villa Harmonia|ap||||||w5|1cs|mo

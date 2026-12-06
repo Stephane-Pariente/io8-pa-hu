@@ -1,0 +1,14 @@
+@hu_veroce|47.7|18.9|hu|Verőce
+Csobogó Vendégház|mh|||Zentai utca 52|2621||10a|10t|o
+E-major|mh|||Kereszt utca 4|2621||zs|y4|o
+Fehér Hattyú Kult-Kikötő|h|||Árpád út 60|2621||y0|10f|o
+Józsefvárosi gyermeküdülő|mh||||||14m|15s|o
+Magyarkúti fogadó - Faházak|mh|||Irma-forrás út|2621||157|168|o
+Szalamandra vendégház|mh|||Szélesrét dűlő|2621||11r|11o|o
+Szarvas-lak panzió|mh||||||10z|yr|o
+Maison d'hôtes (nom non renseigné)|mh||10|Lósi völgy út 1|2621||zp|18f|mo
+Latorcafői gerendaház|ch||2|Lósi völgy út|||zl|18w|mo
+Uzsoki rönkház|ch||2|Lósi völgy út|||zl|193|mo
+gerendaház, "Táncos"|ch||2|Lósi völgy út|||zs|191|mo
+Kanyar tanya|ch|||Dévér utca 1|2621||xu|vx|mo
+Pajta|ch|||Lósi völgy út|||zt|18v|mo

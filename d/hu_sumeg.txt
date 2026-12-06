@@ -1,0 +1,12 @@
+@hu_sumeg|46.8|17.1|hu|Sümeg
+Erdei vendégház|mh||4||||1hf|1fx|o
+Hotel Kapitány|h|||Tóth Tivadar utca 19|8330||1fb|1eg|o
+Khalifa Vendégház|mh|||Árpád utca 48|8330||1cr|1d7|o
+Korona vendégház|mh||||||1es|1hl|o
+Krigler panzió|mh||||||1gf|1gb|o
+Letícia vendégház|mh|||Lukonich Gábor utca 4|8330||1dy|1de|o
+Muskátli vendégház|mh|||Bem utca 20|8330||1ef|1fv|o
+Sarvalyi vadászház|mh||||||11c|1i2|o
+Szabó Ház|mh||||||1e8|1f9|o
+Szilvia vendégház|ap|||Rizling utca 2|8330||1gk|1fk|mo
+Tér Pince|ap|||Panoráma domb 15|8330||1fp|1hk|mo

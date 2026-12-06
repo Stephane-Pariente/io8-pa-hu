@@ -1,0 +1,3 @@
+@hu_toltestava|47.5|17.6|hu|Töltéstava
+Pótkerék Motel|mo||4|Fehérvári út|9086||15g|t8|o
+Motel|mo||||||z5|1fd|o

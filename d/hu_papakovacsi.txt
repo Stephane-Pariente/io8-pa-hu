@@ -1,0 +1,4 @@
+@hu_papakovacsi|47.1|17.3|hu|Pápakovácsi
+Partos Vendégház|mh||6|Devecseri utca 18-20|8596||19b|1fb|o
+Zarándokszállás|mh||||||19u|1n1|o
+Tökmag apartman|ap||||||1fx|1o9|mo

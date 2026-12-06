@@ -1,0 +1,4 @@
+@hu_balmazujvaros|47.5|21.2|hu|Balmazújváros
+Hortobágy Természetvédelmi Egyesület|mh|||Debreceni utca 139|4060||to|19c|o
+Hotel Kamilla|h|||Kastélykert utca 1-2|4060||vi|14v|o
+Pötyi szálló|mh||||||vy|y8|o

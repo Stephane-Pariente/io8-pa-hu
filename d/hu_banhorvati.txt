@@ -1,0 +1,5 @@
+@hu_banhorvati|48.1|20.4|hu|Bánhorváti
+Bánvölgye Vendégház 1|mh||||3642||zc|wm|o
+Bánvölgye Vendégház 2|mh||||3642||z9|wj|o
+Bánvölgye Vendégház 3|mh||||3642||ze|wi|o
+Didergő Tanya vendégház|mh||||||17q|15l|o

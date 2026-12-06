@@ -1,0 +1,5 @@
+@hu_bekes|46.6|21.0|hu|Békés
+Körös vendégház|mh||3|Bodoki Károly utca 56|5630||185|15f|o
+Bodorka vendégház|mh||1|Napsugár tér 5|5630||184|15j|o
+Diós Tanya|mh||||||1g1|tf|o
+Németh László Kollégium|mh||||||1b5|11b|o

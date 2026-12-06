@@ -1,0 +1,8 @@
+@hu_csongrad|46.5|20.0|hu|Csongrád
+Erzsébet Hotel|h|3|8|Fő utca 3|6640||1mc|158|o
+Dóra Vendégház|mh|||Justh Gyula utca 13|6640||1lv|171|o
+Ifjúsági Ház és Sportszálló|ah|||Hunyadi tér 7-9|6640||1lc|15a|o
+Ifjúsági Szálló|ah||||||1nz|1ec|o
+Kézműves|mh||||||1kf|13t|o
+VE-GA közösségi ház|mh||||||1uf|1mj|o
+Chalet (nom non renseigné)|ch||||||1hs|19c|mo

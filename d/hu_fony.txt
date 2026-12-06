@@ -1,0 +1,7 @@
+@hu_fony|48.2|21.1|hu|Fony
+Cserealja Ifjúsági Szálláshely|mh||4|Petőfi utca 62|3893||1g3|1ew|o
+Fony Malakuczi Csaba|mh||||||1fb|1e4|o
+Júlia Vendégház|mh|||Kertalja utca|3893||1i2|1g6|o
+Mária Vendégház|mh|||Templom utca 4|3893||1h6|1ff|o
+Tölgyfa Vendégház|mh|||Rákóczi utca 5|3893||1hd|1es|o
+Zempléni Szálláshely|mh|||Rákóczi utca 13|3893||1h4|1ep|o

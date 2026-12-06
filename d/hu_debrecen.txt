@@ -1,0 +1,68 @@
+@hu_debrecen|47.3|21.5|hu|Debrecen
+Hilton Garden Inn Debrecen City Center|h|4|101||||1sw|yo|o
+Hotel Debrecen|h|4|45||||1u1|yz|o
+Inter Hotel Superior***|h||27|Böszörményi út 2|4027||1tf|v1|o
+Acopark Panzió|h|||Hadházi út 74|4028||1wl|120|o
+Aquaticum Debrecen Termál és Wellness Hotel|h|||Nagyerdei park 1|4032||1y4|zr|o
+Auguszta Hotel és Diákszálló|h||||||21c|yd|o
+Belvárosi panzió|mh||||||1rg|wj|o
+Blue Dreams Panzio|mh||||||1t1|16a|o
+Boutique Hotel Kristály|h|||István út 74|4031||1pj|ts|o
+Centrum Panzió|mh||||||1tt|yz|o
+Centrum Wellness|ah|||Péterfia utca 47|4026||1u0|z0|o
+Egyetemi kollégium|mh|||Egyetem tér 1|4032||1yp|yi|o
+Erdőspuszta Club Hotel|h|4|||||1ep|1nf|o
+Euro Panzió|mh||||||1uw|za|o
+Fapados fogadó|mh|||Monostorpályi út 36|4030||1n9|126|o
+Fehér Tulipán Apartman|mh||||||1us|zk|o
+Fizetővendéglátó|mh||||||w6|3pg|o
+Főnix Hotel|h|||Barna utca 17|4025||1q0|yu|o
+Gellén Panzió|mh||||||1s5|1et|o
+Grand Hotel Aranybika|h|||Piac utca 11-15|4025||1s1|yh|o
+H17 Vendégház|mh||||||1va|zs|o
+Hello Debrecen|ah||||||1rk|z8|o
+Hotel Centrum|h|||Kálvin tér 4-8|4026||1sm|ys|o
+Hotel Divinus|h|5||Nagyerdei körút 1|4032||1x7|104|o
+Hotel Lycium|h||||||1t0|xx|o
+Hotel Nagyerdő|h|||Pallagi út 5|4032||1xj|10e|o
+Hotel gondola|h|||Mester utca 32|4026||1sy|w6|o
+Kata Vendégház|mh||||||1wu|177|o
+Kincses vendégház|mh||||||1se|uy|o
+Kis Fecske vendégház|mh||||||1lx|2jq|o
+Koppány Fogadó|mh|||Koppány tanya 1|4078||1vs|2pa|o
+Korona Panzió|mh||||||1u3|ys|o
+Kossuth Lajos I. Kollégium|mh|||Egyetem tér 1|4032||1yy|y2|o
+Kossuth Lajos III. Kollégium|mh|||Egyetem tér 1|4032||1yz|y9|o
+Két Tölgy Vendégház|mh||||||1ee|2hj|o
+Lazy Days|mh|||160|4002||1y8|20z|o
+Malom Hotel|h|4|||||1t8|vd|o
+Markusovszky Lajos II. kollégium|h||||||202|yc|o
+Mercure|h|||Bajcsy-Zsilinszky utca 11|4025||1rw|xx|o
+Némethy Panzió|mh|||Péterfia utca 50|4026||1u0|yr|o
+Peron  Panzió és Söröző|mh||||||1po|11u|o
+Platán Szálló|h|3|||||1kp|11b|o
+Postás Üdülő|h||||||1xc|yv|o
+Péterfia Panzió|mh||||||1tt|yz|o
+Sport Hotel|h|||Oláh Gábor utca 5|4032||1xg|120|o
+Stella Vendégház|mh||||||1us|z9|o
+Stop Panzio|h||||||1rc|zx|o
+Study K Hotel|h||||||201|yd|o
+Study M Hotel|h||||||202|yd|o
+Szirom ifjúsági szállás|mh||||||1qr|3ey|o
+Szív Panzió|mo||||||1px|xq|o
+Szűcs Tanya Farm|mh|||86|4002||1f1|15j|o
+Tabaka vendégház|mh|||Gázvezeték utca 35/B|4030||1mi|wt|o
+Tó vendégház|mh||||||1is|1j2|o
+Urban Hotel|h|||Hatvan utca 17|4025||1s8|xk|o
+Villa Hotel|h||||||1xr|zo|o
+Appartement touristique (nom non renseigné)|ap|||Kar utca 44|4026||1t5|vo|mo
+Center One apartman|ap|||Piac utca 7-9|4025||1s2|xy|mo
+Center Piac apartman|ap|||Piac utca 7-9|4025||1s2|xz|mo
+City Life Apartman|ap||||||1s2|zr|mo
+Halköz apartman|ap|||Simonffy utca 7|4025||1rn|y4|mo
+Laci Magánszállás|ap|||Hadházi út 70|4028||1wj|11w|mo
+Li-Vi Apartman|ap||||||1uh|1bj|mo
+Luxapartman Debrecen|ap||||||1ts|178|mo
+M47 Vendégház - Airport|ap|||Erdély utca 65/B|4030||1ii|10x|mo
+Motel (nom non renseigné)|mo||||||276|1py|mo
+Peró Vendégház|ap|||Hadházi út|4028||1wa|11f|mo

@@ -1,0 +1,5 @@
+@hu_csakvar|47.2|18.3|hu|Csákvár
+Dohányos-ház Pusztai Fogadó|h||||||15n|185|o
+Öreg Tölgy Turistaszálló|h||||||1hh|191|o
+Csákvár Apartman|ap||6|Felső-haraszt utca 47|8083||1ho|13x|mo
+Linda Vendégház|ap|||Gánti utca 8|8083||1gc|155|mo

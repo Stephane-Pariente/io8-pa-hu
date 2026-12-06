@@ -1,0 +1,13 @@
+@hu_repashuta|47.9|20.3|hu|Répáshuta
+BIKK-MAKK Erdészeti Erdei Iskola|mh||||||16f|1ra|o
+Fenyvesház|mh||||||1jb|1rf|o
+Jávorkút Étterem és Panzió|mh||||||1ir|1qk|o
+Pazsagi Turistaház|mh||||||10m|1ml|o
+Pénzpataki Vadászház|h|2|||||18r|1x5|o
+Rejteki kutatóház|mh||||||1a0|210|o
+Vadász étterem és fogadó|mh|||Kossuth Lajos utca 8|3559||159|1qx|o
+ÉMÁSZ-üdülő|mh||||||1ir|1er|o
+BNPI Répáshutai Vendégház|ch||||||171|1qu|mo
+Erdei Kemping és Faházak|ch||||||17p|1qk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||165|1r9|mo
+Répáshutai kulcsosház|ch||||||16e|1re|mo

@@ -1,0 +1,4 @@
+@hu_bajot|47.6|18.4|hu|Bajót
+Szalézi Rendház|mh||9||2533||u9|1g7|o
+Don Bosco Ház|mh||7||||uc|1g8|o
+Szalma vendégház|mh||||||yq|1k7|o

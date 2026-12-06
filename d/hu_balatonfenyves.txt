@@ -1,0 +1,7 @@
+@hu_balatonfenyves|46.6|17.3|hu|Balatonfenyves
+Fenyves Yacht Club Hotel|h||18|Mária utca 1|8646||v9|1d2|o
+Ifjúsági szállás|h|||Kölcsey Ferenc utca 3|8646||vp|1dc|o
+Ifjúsági tábor|mo||||||ug|17g|o
+Moricz|ah||||||vp|1es|o
+Szigeti Vendégház|mh|||Nimród utca 97|8646||ti|19y|o
+Fenyves Apartmanok|ap|||Kölcsey Ferenc utca 11|8646||vo|1e8|mo

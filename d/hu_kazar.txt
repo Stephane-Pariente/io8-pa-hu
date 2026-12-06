@@ -1,0 +1,5 @@
+@hu_kazar|47.9|19.7|hu|Kazár
+Szabó István Ifjúsági Szálláshely|ah||4|Kossuth Lajos út 2|3127||15v|177|o
+Kulcsosház|ah||3|Kossuth Lajos út 8|3127||15t|17g|o
+Malomkalács Vendégház|mh||3|Petőfi Sándor út 5|3127||16d|16r|o
+Rigófészek vendégház|mh||||||18v|1g9|o

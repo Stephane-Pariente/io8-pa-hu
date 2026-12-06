@@ -1,0 +1,43 @@
+@hu_gardony|47.0|18.4|hu|Gárdony
+Atrium Agárd|h|||Chernel István utca 53|2484||1h9|1ge|o
+Dinnyési Templomkert Hagyományőrző Központ|mh||||||1d4|19w|o
+Greenwood Guesthouse|mh|||Mészáros Lázár utca 35|2483||1k0|1qb|o
+Hotel Club|h|||Üdülők útja 9|2484||1kd|1mx|o
+Hotel Garden|h||||||1ft|1i8|o
+Hotel Medora|h|3|||||1ix|1lv|o
+Ház a Tónál|mh|||Balatoni út 104|2484||1i6|1kk|o
+Kakukk Panzió|mh|||Mátyás király utca 104/a|2484||1gv|1j6|o
+Kis Romantika Ház|mh||||||1h7|1ks|o
+Komfortlak|mh||||||1k8|1pl|o
+Laguna Hotel|h||||||1h5|1h4|o
+Madaras Apartman|mh|||Óvoda utca 3|2484||1gj|1mx|o
+Piramis Hotel|h|||Üdülők útja 27|2484||1kn|1nl|o
+Pálmajor Pihenőpark és Rendezvényközpont|mh||||2483||1aj|1wh|o
+Romantika Vendégház|mh|||Árpád utca 76/A|2484||1h4|1ko|o
+Rózsa Vendégház|mh||||||1dh|1a5|o
+Simon Panzió|mh||||||1eg|1sm|o
+Strand Apartman|mh|||Strand utca 13|2484||1ib|1kl|o
+Szieszta Panzió|h||||||1i0|1k8|o
+Touring Hotel|h|||Tópart utca 1|2484||1it|1jq|o
+Tulipános Porta és Vendégház|mh|||Rákóczi Ferenc utca 9|2485||1ce|19r|o
+VVSI Sport Hotel|h|||Tópart utca 17|2484||1ib|1ik|o
+Varga Panzió|mo|||Pisztráng utca 23|2483||1mo|1s1|o
+VarázsVilla|mh|||Török Bálint utca 22|2484||1ie|1ln|o
+Velencepart|ah||||||1m8|1r6|o
+Viking Hotel|h|3||Gallér utca 2|2484||1fl|1hl|o
+Villa Gárdéna Gárdony|mh|||II. utca 2|2483||1lv|1t1|o
+Villa Info|h||||||1kf|1pd|o
+Villa relax|mh|||Bóné Kálmán utca 66|2483||1ka|1pk|o
+Vital hotel nautis|h||||||1l8|1or|o
+Vöcsök Vendégház|mh|||Chernel István utca 50|2484||1hf|1gy|o
+Zsuzsaház Apartman|mh||||||1h1|1kq|o
+Szieszta Apartman|ap||4|Géza utca 17|2484||1h5|1pv|mo
+Appartement touristique (nom non renseigné)|ap||||||1fa|1hx|mo
+Appartement touristique (nom non renseigné)|ap||||||1fs|1hw|mo
+Bagolyvár|ap||||||1iy|1m3|mo
+Hôtel (nom non renseigné)|h||||||1mb|1re|mo
+Levendula Apartman Agárd|ap|||Gárdonyi Géza utca 92|2484||1gg|1ou|mo
+Maison d'hôtes (nom non renseigné)|mh|||Óvoda utca 9|2484||1gi|1mr|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nyíl utca 2|2484||1fk|1iz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ősz utca 6|2484||1ik|1l5|mo
+Pihenő Vendégház|ap|||Vízárok utca 13|2483||1jv|1pn|mo

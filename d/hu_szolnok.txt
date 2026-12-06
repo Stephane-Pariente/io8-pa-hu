@@ -1,0 +1,15 @@
+@hu_szolnok|47.0|19.9|hu|Szolnok
+Garden Hotel|h|4|||||1ap|2ae|o
+Gerendás Ökotanya és Vendégház|mh||||||262|1d7|o
+Hozam Hotel|h|4||Mária út 27|5000||1ca|28m|o
+Liget Hotel|h|3||Tiszaligeti sétány 1|5000||1b4|2bc|o
+Nairam Klubhotel és Szabadidőközpont|h||||||143|2zf|o
+Pelikán szálló|ah||||||1d2|297|o
+Semiramis Business Hotel|h||||||1bz|29v|o
+Sóház Panzió és Apartmanház|h|||Sóház utca 4|5000||1br|29l|o
+Tisza Szálló|h||||||1bq|2ai|o
+Tiszaliget Motel|mo|1|||||1a9|28g|o
+Tiszavirág apartman|mh||||||14p|2c5|o
+Trojka Hotel & Panzió|h|3|||||1au|29l|o
+Turisztikai és Szabadidő Központ|mh||||||19n|272|o
+Habos Isler apartman|ap||||||1e6|26t|mo

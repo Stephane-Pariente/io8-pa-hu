@@ -1,0 +1,4 @@
+@hu_fertoszentmiklos|47.4|16.7|hu|Fertőszentmiklós
+Rigó vendégház|mh|||Kolozsvári utca 26|9444||1cz|1e6|o
+Tulipános vendégház|mh|||Kolozsvári utca 58|9444||1d6|1do|o
+Oázis|ap|||Soproni utca 22|9444||1hl|196|mo

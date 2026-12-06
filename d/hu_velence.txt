@@ -1,0 +1,18 @@
+@hu_velence|47.1|18.4|hu|Velence
+Illaberek Turistaház|ah||15||||14e|1j4|o
+Gyöngy Panzió|mo||7|Balatoni út 25|2481||w8|1wv|o
+Sunshine Apartman Velence|mh||1|Vihar utca 21|2481||129|1zd|o
+Gólya villa park|ah||||||11t|1xd|o
+IFI szálló Host|mh||||||103|20u|o
+Juventus hotel|h|||Kis köz 6|2481||11e|1zf|o
+Kavics Spa Klub & Hotel****|h|||Nadapi út|2481||15n|1se|o
+Markó Panzió Hotel|h||||||13a|1vn|o
+Nadapi Csillagvirág Vendégház|mh||||||17o|1n6|o
+Tekergő Étterem és Motel|mo||||||136|1sq|o
+Termál Apartman|mh||||||yn|20q|o
+Timóteus Ház|mh||||||12r|1vu|o
+Velence Resort & Spa|h|4||Béke utca 57|2481||z3|207|o
+Walzer Panzió|h|||Nadapi út 30|2481||15g|1sk|o
+Chalet (nom non renseigné)|ch||||||11x|1xe|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12o|1ty|mo
+Motel (nom non renseigné)|mo||||||147|1u3|mo

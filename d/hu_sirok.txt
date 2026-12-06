@@ -1,0 +1,8 @@
+@hu_sirok|47.8|20.0|hu|Sirok
+Borókás Vendégház|mh|||Dobó István utca 4|3332||11t|1gy|o
+Csibész vendégház|mh|||Ady Endre utca 12|3332||11d|1h5|o
+Darnói vendégház|mh||||||11i|1f3|o
+SIROCAVE Barlang Apartmanok|mh|||Vörös utca|3332||10d|1jh|o
+Sirok Motel|mo||||||z2|1hn|o
+Stephanie panzió|mh||||||yf|1g2|o
+Tóbik-ház|ch||||||110|1jw|mo

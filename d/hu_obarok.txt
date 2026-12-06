@@ -1,0 +1,5 @@
+@hu_obarok|47.3|18.4|hu|Óbarok
+Barok366vendégház|mh||4|Fő utca 2/b|2063||1go|1bx|o
+Lovas Zugoly|mo||||||1sd|1gg|o
+Old Stone Villa Óbarok|mh|||Szőlőhegy utca 1/c|2063||1ip|1ak|o
+Szekér Csárda|h||||||1k9|154|o

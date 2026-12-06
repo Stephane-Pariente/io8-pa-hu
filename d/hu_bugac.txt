@@ -1,0 +1,7 @@
+@hu_bugac|46.5|19.5|hu|Bugac
+Bucka Szálló|h|||Felsőmonostor 545|6114||172|1b9|o
+Bugac Vadászház|mh||||||177|1cg|o
+Buzsik Csőszház|mh||||||1ay|10w|o
+Cinke vendégház|mh||||||1fo|1kn|o
+Táltos Lovaspanzió|mh|||Nagybugac 135|6114||1bf|16r|o
+Maison d'hôtes (nom non renseigné)|mh||||||19l|18y|mo

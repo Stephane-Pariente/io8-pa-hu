@@ -1,0 +1,10 @@
+@hu_pecsvarad|46.0|18.3|hu|Pécsvárad
+Gesztenyés-Kert Panzió|mh||2|Erzsébeti utca 7|7720||16o|ya|o
+Hesz Antal panzió|mh||||||18z|yf|o
+István Király Szálloda|h||||||18g|vc|o
+Királygát vendégház|mh||||||1ax|vx|o
+Menta porta|mh||||||1bd|100|o
+Református Ifjúsági Szálló|mh||||||193|uz|o
+Rozmaring vendégház|mh||||||1bo|108|o
+Zarándokszállás|mh||||||17n|uo|o
+Zarándokszállás|mh||||||18d|vk|o

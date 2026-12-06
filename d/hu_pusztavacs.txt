@@ -1,0 +1,9 @@
+@hu_pusztavacs|47.0|19.3|hu|Pusztavacs
+Pusztavacsi Vendégház|mh||6|Erdész köz 1|2378||18i|1jr|o
+Fecskefészek|mh||4|1|2378||1fj|1v1|o
+Vörösbegy|mh||4|1|2378||1fc|1uz|o
+Gerle|mh||1|1|2378||1fe|1v2|o
+Alberti evangélikus vendégház|mo||||||1wz|2el|o
+Apartman 2|h||||||1bb|19r|o
+Héthatár Wellness Vendégház|mh|||1|2378||1fh|1v0|o
+Szittyó Vendégház|mh||||||1v4|2di|o

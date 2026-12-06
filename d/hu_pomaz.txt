@@ -1,0 +1,5 @@
+@hu_pomaz|47.5|18.9|hu|Pomáz
+Teleki-Wattay Kastélyszálló|h||15|Templom tér 3|2013||163|wx|o
+Kara Hotel|h|||Beniczky utca 63|2013||15i|uo|o
+Tutti panzió|mh|||Budakalászi út 14|2013||12e|12e|o
+Maison d'hôtes (nom non renseigné)|mh||||||14o|11g|mo

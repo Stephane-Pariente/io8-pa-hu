@@ -1,0 +1,27 @@
+@hu_kecskemet|46.7|19.4|hu|Kecskemét
+Four Points by Sheraton|h||136|Izsáki út 6|6000||1iy|23s|o
+Hotel Granada|h|4|86|Harmónia utca 23|6000||1cy|1qs|o
+Gokart Hotel **** & Étterem|h|4|57|Szent László körút 66|6000||1ex|2a4|o
+Hotel Három Gúnár és Rendezvényház|h|4|54|Batthyány utca 1-7|6000||1kt|28z|o
+Piarista kulcsosház|ah||4|1-3|6000||1jy|1p2|o
+Aqua Hotel|h|||Csabay Géza körút 5|6000||1k7|21q|o
+Aranyhomok Business-City-Wellness Hotel|h|4||Kossuth tér 3|6000||1lt|28q|o
+Barokk Antik Panzió|mh|||Fráter György utca 17|6000||1mk|286|o
+Bistro Motel|mo||||||1gb|1kj|o
+Boutique Hotel Center|h|||Arany János utca 3|6000||1m2|297|o
+Central Hotel|h||||||1kt|28p|o
+Fábián Panzió|h|||Kápolna utca 14|6000||1mc|27z|o
+Hotel Marilyn ***|h||||||1l1|272|o
+Hotel Talizman|h||||||1m3|28f|o
+Hotel Uno ***|h||||||1lj|2ad|o
+Háry Hotel|h|3|||||1nw|2as|o
+Indiai Vendégmunkás Szálló|mh|||Jász utca 32|6000||1lt|254|o
+Juniperus Panzió|mh|||Mártírok útja 88|6000||1hs|2kx|o
+Kecskeméti művésztelep|h|||Mártírok útja 1/A|6000||1il|2gf|o
+Lánchíd Szálló|mo|||Lánchíd utca 12/B|6000||1n8|22y|o
+Mediterrán Vendégház|mh|||Kápolna utca 10|6000||1m9|281|o
+Mediterrán Villa|mh|||Irinyi utca 4|6000||1mv|272|o
+Nyúl-ház Panzió|mh||||||197|1cc|o
+Szőlőfürt Fogadó|mh|||Szent István körút 23|6000||1mn|2h4|o
+Udvarház|h||||||1ln|28l|o
+Vén Diófa Panzió|mh||||||1kb|29b|o

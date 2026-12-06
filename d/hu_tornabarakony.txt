@@ -1,0 +1,5 @@
+@hu_tornabarakony|48.3|20.6|hu|Tornabarakony
+Levendulás ház|mh||1|Dózsa György utca 14|3765||1hm|1ot|o
+Hímes lak|ah|||Kossuth utca 7|3765||1gx|1ol|o
+Tündérvölgy|mh||||||150|1e7|o
+Zsályás ház|mh|||Dózsa György utca 12|3765||1hk|1os|o

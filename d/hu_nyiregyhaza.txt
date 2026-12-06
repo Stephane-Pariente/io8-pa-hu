@@ -1,0 +1,44 @@
+@hu_nyiregyhaza|47.7|21.5|hu|Nyíregyháza
+Park Hotel Sóstó|h|3|40|Tölgyes utca 68|4431||2dg|1pt|o
+Jocó Panzió|mh||12|Hunyadi utca 49|4400||20o|1q2|o
+Hotel Petra|h||11|Szarvas utca 95|4400||1vv|1nq|o
+ABI Diákszálló|ah|||Alvég utca 5|4405||1t5|1sw|o
+Bessenyei Hotel|h|||Sóstói út 31/b|4400||23j|1np|o
+Bocskai Panzió|h|||Bocskai utca 50|4400||1yf|1qx|o
+Buczkó Atanáz Közösségi- és Zarándokház|mh|||Csabagyöngye utca 37|4432||2hr|1ht|o
+Centrál Hotel|h|||Nyár utca 2-4|4400||207|1o6|o
+Colorado Apartman|mh|||Berenát utca 34|4431||2dv|1sv|o
+Erzsébet Hotel|h|||Sóstói út 70/A|4431||2d8|1px|o
+Európa Hotel|h|||Hunyadi utca 2|4400||1zi|1pb|o
+Gabriel Apartman|mo|||Kemecsei út 15/A|4431||2di|1ty|o
+Hotel Aventinus|h|||Sóstói út 66|4400||2cj|1q2|o
+Hotel Barbizon|h|||Szódaház utca 14|4431||2df|1s3|o
+Hotel Bibic|h|||Jázmin köz|4481||2b1|1ut|o
+Hotel Continent|h|||Sóstói út 52|4400||24r|1og|o
+Hotel Dzsungel|h|||Blaha Lujza sétány 15|4431||2bq|1r6|o
+Hotel Pagony|h|||Újmajori út 14-18|4400||247|1v6|o
+Hotel Pangea|h|||Blaha Lujza sétány 15|4431||2bs|1r4|o
+Hotel Sóstó|h|||Sóstói út 76|4431||2dk|1qd|o
+Hotel Tara|h|||Fürdő utca 57/c|4431||2dp|1ss|o
+Hotel Ózoon|h|||Csaló köz 2|4400||25v|1oy|o
+KK HKK Nyíregyházi vitéz Mikecz Kálmán Honvéd Kollégiuma|h|||Sóstói út 31/b|4400||23m|1n7|o
+Kemence Csárda és Szálloda|h|||Nyíregyházi út 27|4551||1xv|216|o
+Korona Hotel|h|||Dózsa György utca 1|4400||1z4|1oe|o
+Kutatóintézet szállása|mh||||||y2|1as|o
+Liget Panzió|h|||Blaha Lujza sétány 9|4431||2bz|1qz|o
+Lugas Szálloda|h|||Prága utca 3|4400||1y9|1ho|o
+Nyilas Fogadó|h|||Majális utca 29|4431||2d9|1t4|o
+Pihenj meg Vendégház|ah||||||20b|27o|o
+Rákóczi Panzió|h|||Rákóczi utca 88|4400||20q|1jx|o
+Siesta panzió|mo||||||2cf|1ne|o
+Svájci Lak Panzió és Étterem|h|||Sóstói út 75|4431||2d3|1qm|o
+Victoria Garden Hotel|h|||Sóstói út 60/a|4400||257|1o7|o
+Váci Panzió|h|||Váci Mihály út 16|4400||1vl|1pn|o
+Renáta Vendégház és Apartman|ap||4||4431||2e4|1sw|mo
+Renáta Apartman 2.|ap||3|Napfény utca 32|4431||2e5|1sw|mo
+Appartement touristique (nom non renseigné)|ap||||||sp|1fs|mo
+Dolce Vita Apartman|ch|||Tölgyes utca 1/a|4431||2cy|1pf|mo
+Hôtel (nom non renseigné)|h|||Tiszavasvári út 81|4400||1zg|17q|mo
+Hôtel (nom non renseigné)|h||||||25m|1gd|mo
+Levendula Apartman|ap|||Csongor utca 138|4432||2cl|1m3|mo
+Senator Panzió|ap|||Búza tér 11|4400||1zv|1lz|mo

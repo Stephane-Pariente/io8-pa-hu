@@ -1,0 +1,12 @@
+@hu_gyenesdias|46.6|17.1|hu|Gyenesdiás
+Lavia panzió|mh||9|Béke utca 38|8315||1ay|1fh|o
+Alexandra apartman|mh||||||1en|1ct|o
+Dencs Apartmanház|mh||||||1b1|1hs|o
+Domb apartmanház|mh||||||1e8|1f8|o
+Takács Panzió|mh||||||1as|1h0|o
+Tulipán Üdülő, Motel és Ifjúsági Szálló|h||||||19y|1he|o
+Wellness Hotel Katalin|h|4||Szent István utca 5|8315||19u|1g9|o
+Anita Apartman|ap|||Vörösmarty utca 24|8315||1b9|1dl|mo
+Castelinho Apartments|ap|||Madách utca 22|8315||1b0|1gq|mo
+Judit Apartmanház|ap||||||1b3|1da|mo
+Villa Elysium|ap||||||1at|1ee|mo

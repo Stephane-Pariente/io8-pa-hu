@@ -1,0 +1,5 @@
+@hu_tornaszentandras|48.4|20.6|hu|Tornaszentandrás
+Arany napraforgó vendégház|mh||||||xl|1cl|o
+Bíbor vendégház|mh|||Szabadság út 63|3765||y9|1e4|o
+Gulipán Vendégház|mh|||Szabadság út 15|3765||xg|1d7|o
+Nefelejcs vendégház|mh|||Szabadság út 63|3765||ya|1e1|o

@@ -1,0 +1,7 @@
+@hu_kolked|45.8|18.6|hu|Kölked
+Béda vadászház|mh||6|Külterület|7717||z4|17v|o
+Erdőfi Major vendégház|mh||3||||tx|18e|o
+Bédaökoház|mh||||||z3|16s|o
+Ökoporta|mh||||||tv|18d|o
+Béda ökoház|ch||||||z3|16q|mo
+Lábasház|ch||||||xm|1go|mo

@@ -1,0 +1,14 @@
+@hu_kormend|46.9|16.4|hu|Körmend
+Gőzmalom Ristorante|h||8|Rákóczi utca 53|9900||ue|1gn|o
+Berki Panzió|mh||||||ud|1fo|o
+Cellarium|h||||||ud|1g7|o
+Fezőr|mo||||||vy|1mf|o
+Hotel Rába|h||||||vv|1j3|o
+Missouri Motel és Mississippi Étterem|mh||||||1hh|1qw|o
+Monet Panzió és söröző|mh|||Arany János utca 8|9900||vc|1jo|o
+Motel Missouri|h||||||1hi|1qw|o
+Mátyás vendégház|mh||||||1fp|1r9|o
+Nature & Art Hotel Kastell|h||||||1g0|1qg|o
+Öreghegy vendégház|mh||||||tx|2bq|o
+Hôtel (nom non renseigné)|h||||||u7|1ar|mo
+Motel (nom non renseigné)|mo||||||14q|25t|mo

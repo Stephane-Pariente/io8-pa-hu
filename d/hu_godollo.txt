@@ -1,0 +1,13 @@
+@hu_godollo|47.4|19.2|hu|Gödöllő
+Béke vendégház|mh||||||1s0|um|o
+Erzsébet Királyné Szálloda|h|||Dózsa György út 2|2100||1jb|14y|o
+Fáradt vándor vendégház|mo||||||1rx|1lt|o
+Hegyesi vendégház|mh|||Hegyesi Mari utca 7|2100||1r1|13p|o
+Ház a pataknál|mh||||||1t4|uq|o
+Mater Salvatoris Lelkigyakorlatos Ház és Konferencia-központ|mh|||Kapucinusok tere 3|2100||1j1|1io|o
+Nóra Szálló|mo|||Honvéd utca 32|2100||1h0|14i|o
+Sissi Panzió|mo|||Dózsa György út 36|2100||1k1|140|o
+Szentjakabi Vadászház|mh||||||1la|sx|o
+Babati kulcsosház|ch||||||1n1|1jp|mo
+Chalet (nom non renseigné)|ch||||||1f5|1t5|mo
+Hôtel (nom non renseigné)|h||||||1ne|175|mo

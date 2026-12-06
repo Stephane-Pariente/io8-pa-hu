@@ -1,0 +1,8 @@
+@hu_kiskunhalas|46.2|19.3|hu|Kiskunhalas
+Betti Motel|mo|||Brázay Kálmán utca 4|6400||1qz|1hu|o
+Csipke Hotel|h||||||1sf|1bx|o
+Motel Penny|mo|||Brázay Kálmán utca 8|6400||1r1|1hx|o
+Rózsa motel|mh||||||17q|x7|o
+Sóstó Motel|mo||||||202|194|o
+Vincze Vendégház|mh||||||1u7|1f1|o
+Hôtel (nom non renseigné)|h|||Esze Tamás lakótelep 5|6400||1xq|1b0|mo

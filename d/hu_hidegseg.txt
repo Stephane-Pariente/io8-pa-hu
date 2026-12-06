@@ -1,0 +1,4 @@
+@hu_hidegseg|47.5|16.6|hu|Hidegség
+Büszke Tanya panzió|mh|||Petőfi Sándor utca 5|9491||z2|13g|o
+Szent-András Fogadó|mh||||||yu|131|o
+Appartement touristique (nom non renseigné)|ap||||||yw|133|mo

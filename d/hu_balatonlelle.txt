@@ -1,0 +1,84 @@
+@hu_balatonlelle|46.6|17.5|hu|Balatonlelle
+RádLiget Vendégház|mh||5|Kastély utca 2|8638||1bg|214|o
+Club Regatta|h|||Vadvirág utca 2|8638||1gg|1iy|o
+Fenyőliget üdülőház|mh|||Rákóczi út 4|8638||1ib|1qe|o
+H55|h||||||1fk|1dr|o
+Harmonia|mh|||Honvéd utca 41|8638||1fn|1ee|o
+Haus Elisabeth|ah|||Erdősor utca 98|8638||1d1|1d5|o
+Hotel Francoise|h|||Köztársaság utca 31|8638||1h6|1le|o
+Hotel Lelle|h|||Honvéd utca 24|8638||1fz|1fd|o
+Hotel Sirály|h||||||1fo|1dp|o
+Hotel Tiffany|h|2||Napospart utca 4|8638||1gi|1i0|o
+Közúti Közlekedési Szakszervezet Üdülője|mh|||Honvéd utca 65|8638||1fh|1df|o
+Lido Riviera Apartmanház|h|3||Móló sétány 2|8638||1gd|1hn|o
+Medencés Apartmanház|mh|||Mátyás király utca 10|8638||1g9|1kh|o
+Melis Panzió és Étterem|h|3||Honvéd utca 12|8638||1g3|1fu|o
+Napfény Resort|h|||Honvéd utca 52|8638||1fk|1cw|o
+Napsugár Hotel|h|||Napsugár utca 14|8638||1gh|1gr|o
+Nárcisz panzió|h|||Honvéd utca 14|8638||1g5|1fp|o
+Park Hotel|h|||Honvéd utca 40|8638||1g0|1ep|o
+Pécsi Tudományegyetem Balatonlellei Üdülő|mh|||Honvéd utca 96|8638||1fd|1bm|o
+Somogy Megyei Kaposi Mór Kórház üdülője|mh|||Szent István út 22|8638||1g0|1h6|o
+Szent István Hotel|h|||Szent István út 6|8638||1gh|1hg|o
+Vasas Szakszervezet üdülője|ah|||Honvéd utca 20|8638||1g0|1fm|o
+Viktória Panzió|h|||Szent István út 15|8638||1fs|1g3|o
+Volánbusz üdülő|ah|||Honvéd utca 57|8638||1fj|1dn|o
+vadászház|mh||||||ta|1sc|o
+Pipacs Apartman|ch||6|Pipacs sor 17|8638||1gk|1k2|mo
+Tutti Apartman|ap||4|Rákóczi út 224|8638||1ft|1hv|mo
+Admirális Apartman|ap|||Móló sétány 3|8638||1gr|1ho|mo
+Anchor Apartmanház|ap|||Rozmaring utca 2|8638||1h9|1lu|mo
+Apartman Balaton|ch|||Zengő utca 22|8638||1hl|1l0|mo
+Appartement touristique (nom non renseigné)|ap|||Napsugár utca 26|8638||1gc|1g4|mo
+Appartement touristique (nom non renseigné)|ap|||Jázminvirág utca 1|8638||1fw|1ga|mo
+Appartement touristique (nom non renseigné)|ap|||Hortenzia utca 5|8638||1gp|1ip|mo
+Appartement touristique (nom non renseigné)|ap|||Nádor utca 33|8638||1f4|1e4|mo
+Appartement touristique (nom non renseigné)|ap|||Fortuna utca 3/g|8638||1f1|1fp|mo
+Aranyhal Apartmanház|ch|||Zengő utca 10|8638||1hc|1l5|mo
+Aranyhomok Társasüdülő|ap|||Árvácska utca 2|8638||1hi|1li|mo
+BL Garden Panzió|ap|||Köztársaság utca 36/A|8638||1h9|1lx|mo
+BL YachtClub & Apartments|ap|||Köztársaság utca 36-38|8638||1hu|1lw|mo
+Beáta Nyaralóház|ch|||Rákóczi út 146|8638||1gn|1kp|mo
+Botos Villa|ap|||Jázminvirág utca 3|8638||1g2|1g8|mo
+Bringa Villa|ap|5||Rákóczi út 56|8638||1hk|1no|mo
+Bubu-Lak|ap|||Nádor utca 26|8638||1fa|1ek|mo
+Budapesti Operettszínház Üdülője|ap|||Akácvirág utca 12|8638||1h5|1ja|mo
+Centrum Stúdióapartman Balatonlelle|ap|||Szent István út 2|8638||1g8|1hp|mo
+Chalet (nom non renseigné)|ch|||Vitorlás utca 5|8638||1gx|1j6|mo
+Chalet (nom non renseigné)|ch|||Gyöngyvirág köz 2|8638||1gd|1g0|mo
+Chalet (nom non renseigné)|ch|||Dr. Kiss Károly utca 5|8638||1g2|1gg|mo
+Chalet (nom non renseigné)|ch|||Köztársaság utca 11|8638||1gi|1j2|mo
+Chalet (nom non renseigné)|ch|||Rákóczi út 154|8638||1gk|1kh|mo
+Coffee House Apartman|ap|||Nádor utca 43|8638||1f2|1du|mo
+F54 Frankó Családi Panzió|ap|||Honvéd utca 3|8638||1fw|1fz|mo
+Frézia Apartman|ap|||Köztársaság utca 43|8638||1hj|1mt|mo
+Giardino Apartman|ap|||Pipacs sor 4|8638||1gb|1j5|mo
+Hont Villa|ap|||Szent István út 62|8638||1g1|1g5|mo
+Kati Villa|ch|||Zengő utca 20/b|8638||1hl|1kx|mo
+Keresztes Apartmanház|ap|||Orgona utca 8|8638||1gh|1hc|mo
+Komáromi Apartmanház|ap|||Jázminvirág utca 6|8638||1g1|1gd|mo
+Kádár Apartman|ap|||Rákóczi út 282|8638||1fd|1fo|mo
+Lelle Park Resort - Apartment House|ap|||Napospart utca 1|8638||1gq|1iz|mo
+Lellepart Apartmánház|ap|||Napospart utca 1|8638||1h2|1is|mo
+Lilla Apartman|ap|||Fortuna utca 3/c|8638||1f2|1fr|mo
+Lívia Apartman|ap|||Jázminvirág utca 7|8638||1ge|1g3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Szent István út 13|8638||1fv|1h2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Honvéd utca 39|8638||1fo|1eh|mo
+Mandula Apartmanház|ap|||Dr. Kiss Károly utca 9|8638||1g7|1gf|mo
+Martina Apartmanház|ap|||Rákóczi út 292|8638||1fb|1fe|mo
+Mecsek Villa|ch|||Rákóczi út 310|8638||1f5|1ep|mo
+Neptun Társasüdülő|ap|||Köztársaság utca 47-48|8638||1hu|1nb|mo
+Palatinus Vendégház|ch||||||1f3|1e1|mo
+Panoráma Társasüdülő|ap|||Köztársaság utca 19|8638||1h3|1ju|mo
+Pelso Apartmanház|ch|||Dr. Kiss Károly utca 3/a|8638||1g0|1gj|mo
+SZGYF Tábor|ap|||Akácvirág utca 10|8638||1gy|1jg|mo
+Sellő Villa|ch|||Napsugár utca 24|8638||1gc|1g9|mo
+Silver Lelle Apartman|ap|||Pipacs sor 33|8638||1gt|1kz|mo
+Tettye Társasüdülő|ap|||Zengő utca 1|8638||1hc|1l9|mo
+Tünde Társasüdülő|ap|||Tünde utca 14-16|8638||1hu|1mj|mo
+Vadvirág Apartman|ap|||Vadvirág utca 1|8638||1gk|1j0|mo
+Villa Elisabeth|ap|||Szent István út 64|8638||1g4|1g4|mo
+Villa Jázminvirág|ap|||Jázminvirág utca 9|8638||1gg|1g2|mo
+Villa Szent István|ap|||Szent István út 60|8638||1fy|1g6|mo
+Zengő Társasüdülő|ap|||Zengő utca 3|8638||1hl|1l5|mo
+Árnyas Apartmanház|ap|||Dr. Kiss Károly utca 11|8638||1g8|1ge|mo

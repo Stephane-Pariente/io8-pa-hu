@@ -1,0 +1,4 @@
+@hu_koroshegy|46.7|17.7|hu|Kőröshegy
+Koppányvölgy|ah|||Petőfi Sándor utca|||10g|1jn|o
+Kőröshegyi falusi vendégház|mh||||||10y|1ja|o
+Borkúti Panzió és Apartman|ap|||Borkút utca|8617||10i|1ls|mo

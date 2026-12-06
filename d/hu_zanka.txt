@@ -1,0 +1,4 @@
+@hu_zanka|46.7|17.5|hu|Zánka
+Fészek Hotel|h|||Vérkúti utca 2|8251||1bi|1fo|o
+Fügekert - Bed&Wine|mh|||Fő utca 30|8251||1e3|1ce|o
+Twin Garden|mh|||Felső-Tusakos dűlő|8251||1dt|1gd|o

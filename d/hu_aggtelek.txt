@@ -1,0 +1,17 @@
+@hu_aggtelek|48.3|20.3|hu|Aggtelek
+Csipkés vendégház|mh||3|József Attila út 3|3759||1ak|1kw|o
+Baradla Turistaszálló|ah||||||1bk|1i1|o
+Barlang Vendégház|mh||||||1ae|1ju|o
+Bokros vendégház|mh||||||1aa|1ks|o
+Boróka vendégház|mh|||Ady Endre út 24|3759||1aa|1l7|o
+Emőke vendégház|mh||||||1a2|1l8|o
+Karszt Szálló|mh||||||1b9|1lt|o
+Katica vendégház|mh|||Vass Imre út 21|3759||1a0|1l5|o
+Kiskulcsos vendégház|mh||||||1af|1lp|o
+Kövirózsa Panzió|mh||||||1bi|1m3|o
+Molnár vendégház|mh|||Ady Endre út 3|3759||1a9|1kh|o
+Panoráma Üdülő|mh||||||19z|1m5|o
+Rózsa Apartman|mh|||Gömöri út 1|3759||1b3|1lh|o
+Szelcepuszta kastélyszálló|h||||||1pb|2c1|o
+Éden vendégház|mh||||||1a8|1jv|o
+Bence Apartmanház|ap|||Gömöri út 38|3759||1a3|1m2|mo

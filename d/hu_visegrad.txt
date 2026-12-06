@@ -1,0 +1,29 @@
+@hu_visegrad|47.6|18.8|hu|Visegrád
+Aquamarina szállodahajó|h||40|Duna-parti út 2|2025||1fq|1a2|o
+Anna Vendégház|mh|||Fő utca 2|2025||1ho|1ca|o
+Apátkúti Vadászház|mh|||Apátkúti völgy 6|2025||19w|1e6|o
+Butikhotel Visegrád|mh|||Mátyás király utca 61|2025||1ee|1ek|o
+Ezüstfenyő üdülő|mh|||Fő utca 43-45|2025||1go|1c2|o
+Fekete Holló Panzió|h||||||1fs|1ao|o
+Honti Panzió|mh|||Fő utca 66|2025||1f5|1ax|o
+Hotel Honti|h|3||Duna-parti út 9|2025||1f5|1ao|o
+Hotel Silvanus|h|4||Panoráma út 2|2025||1hn|1fj|o
+Hotel Visegrád|h|3||Rév utca 15|2025||1fj|1al|o
+JEKA Hungária Kft.|ah|||Fő utca 30|2025||1g2|1bc|o
+Janka Villa|mh|||Berkenye utca 14|2026||17y|z0|o
+Jeka, László turistaszálló|ah|||Mátyás király utca 5|2025||1ff|1c2|o
+Mária-lak|h|||Fő utca 66|2025||1f4|1b0|o
+Mátyás Jeka ifjúsági szálló|ah|||Nagy Lajos utca 2|2025||1fj|1bg|o
+Patak Park Hotel|h|||Mátyás király utca 82|2025||1da|1f5|o
+Pereszlényi vendégház|mh|||Mátyás király utca 76|2025||1ds|1er|o
+Pillangós vendégház|mh|||Nagy Lajos utca 8|2025||1fc|1bq|o
+Rózsa vendégház|mh|||Széchenyi utca 24|2025||1ek|1bf|o
+Thermal Hotel Visegrád|h|||Lepence völgy 2|2026||19p|16h|o
+Vendégház a tábornokhoz|mh||||||1g7|1bi|o
+Visegrád turistaház|mh|||Salamontorony utca 8|2025||1hw|1cm|o
+Visegrádi Vitalizáló Vendégház|mh|||Feketehegy utca 11|2025||1f1|1ey|o
+Vár Hotel|h|||Fő utca 9|2025||1i7|1cp|o
+Királykunyhó-vadászház|ch||3||||128|14n|mo
+Chalet (nom non renseigné)|ch||||||124|14v|mo
+Dudás apartman|ap|||Schulek utca 6|2025||1es|1av|mo
+Komfort Zimmer|ap|||Fő utca 102|2025||1ec|1b0|mo

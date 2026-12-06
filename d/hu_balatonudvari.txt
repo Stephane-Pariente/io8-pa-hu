@@ -1,0 +1,9 @@
+@hu_balatonudvari|46.7|17.6|hu|Balatonudvari
+Balatonudvari vendégház|mh||||||1ki|1kc|o
+Ezüst Nyár|h||||||1i2|1h0|o
+Gesztenye nyaralópark|mo|||Gesztenye sor 7|8242||1im|1i3|o
+Theodóra|h||||||1iz|1g1|o
+Éva Vendégház|mh|||Erkel Ferenc utca 19|8242||1iq|1gw|o
+Appartement touristique (nom non renseigné)|ap||||||1hj|1g9|mo
+Aranyhal üdülőpark|ap|||Rákóczi tér 29|8242||1ih|1in|mo
+Föveny Apartman|ap|||Strand út 3|8242||1ic|1gn|mo

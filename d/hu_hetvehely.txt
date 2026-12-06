@@ -1,0 +1,14 @@
+@hu_hetvehely|46.0|17.8|hu|Hetvehely
+Hubertus vendégház|mh||10||||z3|1fp|o
+Ménes vendégház|mh||5||||y1|1h7|o
+Hársfa Vendégház|mh||4||||xj|1hv|o
+Diána vendégház|mh||3||||y9|1gv|o
+Szilvánusz vendégház|mh||2||||xy|1hd|o
+Erdő Háza|ah||||||xi|231|o
+Káca-tanya|mh||||||15g|1mh|o
+Lovastanya Vendégház|mh||||||wv|12a|o
+Panoráma vendégház|mh||||||vg|1h4|o
+Sásvölgyi-vendégház|mh||||||yr|1wh|o
+Vadászház|h||||||1eu|1e4|o
+Chalet (nom non renseigné)|ch|||Rákóczi utca 29/a|7681||10l|1vo|mo
+Kulcsosház (volt plébánia)|ch||||||10m|1vo|mo

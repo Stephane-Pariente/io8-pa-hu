@@ -1,0 +1,15 @@
+@hu_fonyod|46.6|17.4|hu|Fonyód
+Hotel Dam|h|3|58|Virág utca 34|8640||190|1iv|o
+Bonyhádi Gyermektábor|mo||||||zp|yj|o
+Boros Kastély vendégház|h||||||y7|17j|o
+Centrum vendégház|mh||||||155|17h|o
+EDDSZ üdülő|mh||||||12b|12n|o
+Hotel Balaton|h||||||156|17h|o
+Hotel Balaton vendégház|mh||||||15h|179|o
+Juhász fogadó|mh||||||zz|150|o
+Piku vendégház|mh|||Széchenyi utca 32|8640||yo|y1|o
+Éden üdülőház|ah|||Virág utca 12-14|8640||18n|1hw|o
+Balaton24 - Fonyod 9|ch||||||143|179|mo
+Helga Vendégház|ch|||Magyar Bálint utca 77|8640||z7|zc|mo
+Motel (nom non renseigné)|mo||||||xc|1f7|mo
+Stefán Apartman|ap|||Balaton utca 4|8640||14v|16m|mo

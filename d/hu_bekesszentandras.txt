@@ -1,0 +1,40 @@
+@hu_bekesszentandras|46.7|20.3|hu|Békésszentandrás
+Csoda Szarvas Birtok|mh||6||||1ed|1w1|o
+Bordűr Hotel|h||||||1bo|1ho|o
+Delta vendégház|mh|||Arborétumi üdülősor 82|5561||1ge|1vq|o
+Gaál Nyaraló|mh|||Arborétumi üdülősor 78|5561||1gg|1vt|o
+Jana vendégház|mh||||||1gv|1tm|o
+Nemzeti Szálloda|h||||||2bf|2jh|o
+Rigófészek vendégház|mh||||||1gw|1tk|o
+Rózsa vendégház|mh|||Arborétumi üdülősor 54|5561||1h2|1wg|o
+Váradi Ház|mh|||Arborétumi üdülősor 83|5561||1gd|1vp|o
+Antara Nyaraló|ap||3|Dinnyelaposi üdülősor 49|5561||1a1|1j6|mo
+AnnaLak Vendégház|ap||||||18f|1m7|mo
+Armi vendégház|ch|||Arborétumi üdülősor 40-41|5561||1gx|1ti|mo
+Chalet (nom non renseigné)|ch|||Arborétumi üdülősor 3-4|5561||1h8|1sf|mo
+Chalet (nom non renseigné)|ch|||Arborétumi üdülősor 18|5561||1hb|1t0|mo
+Chalet (nom non renseigné)|ch||||||1it|1vp|mo
+Chalet (nom non renseigné)|ch||||||1ii|1w1|mo
+Farkas Vendégház|ap||||||17z|1lc|mo
+Gondalaposi Családi Nyaraló|ch|||Gondalaposi üdülősor 7|5561||1aj|1hc|mo
+Gondalaposi Nyaraló 3|ch|||Gondalaposi üdülősor 3|5561||1af|1h6|mo
+Gondalaposi Nyaraló 4|ch|||Gondalaposi üdülősor 4|5561||1ag|1h7|mo
+Gondalaposi Nyaraló 6|ch|||Gondalaposi üdülősor 6|5561||1ah|1hb|mo
+Gondalaposi Nyaraló 70|ch||||||19u|1im|mo
+Gondalaposi Nyaraló 89|ch|||Gondalaposi üdülősor 89|5561||190|1ij|mo
+Harmony Wellness Nyaraló|ch||||||1gw|1tj|mo
+Horgonyszállás|ch|||Arborétumi üdülősor 12|5561||1hb|1sr|mo
+Horgász-Lak|ap||||||1b0|1j1|mo
+Hortenzia Nyaraló|ap||||||17p|1kn|mo
+Jégmadár Apartman|ap||||||187|1lr|mo
+Körös-parti Kemencés Vendégház|ap||||||1b3|1ip|mo
+Körösparti Iker Pihenőház|ap||||||19y|1ip|mo
+Némo Vendégház|ap||||||187|1iu|mo
+Reza Vendégház|ap||||||17n|1kb|mo
+Szenilla Vendégház|ap||||||188|1iu|mo
+SzenyoRita Vendégház|ap||||||1aj|1iv|mo
+Teo Vendégház|ap||||||19m|1im|mo
+Vidralak|ch|||Arborétumi üdülősor 9|5561||1ha|1sn|mo
+Villa Olívia|ap||||||17o|1kh|mo
+Zenit nyaraló|ch|||Arborétumi üdülősor 15|5561||1hc|1su|mo
+Álmod-lak|ap|||Dinnyelaposi üdülősor 107|5561||18c|1it|mo

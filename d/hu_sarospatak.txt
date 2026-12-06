@@ -1,0 +1,62 @@
+@hu_sarospatak|48.1|21.4|hu|Sárospatak
+Hotel Furmint|h||22|Eötvös út 7|3950||1pi|19s|o
+Amor Vendégház|mh|||Balassi Bálint utca 19|3950||1mj|188|o
+Andrea Vendégház|mh|||Szalontai György utca|3950||1s7|1ff|o
+Anita Apartman|mh|||Határ út 20|3950||1rx|1db|o
+Anita Panzió|mh|||József Attila utca 3|3950||1r5|1av|o
+Apartman "Hercegkút"|mh||||||1t5|10c|o
+Aquaterma Apartman|mh|||Damjanich utca 2|3950||1rd|1cd|o
+Balassi Vendégház|mh|||Balassi Bálint utca 63|3950||1m8|17s|o
+Berek Lak|mh|||Berek utca 2|3950||1mj|1jv|o
+Bodnár Vendégház|mh|||Rozmaring utca 22|3950||1sf|1dy|o
+Bodrogpart Vendégház|mh|||Végardói utca 62|3950||1ts|1i9|o
+Bodrogparti Panzió|mh|||Fazekas sor 46|3950||1qb|1dr|o
+Borbolya Vendégház|mh|||Szegfű utca 5-7|3950||1sg|1dn|o
+Braun Vendégház|mh|||Illyés Gyula utca 13|3950||1ku|180|o
+Ciprus Apartman|mh|||Borsi út 51|3950||1s8|1fw|o
+Csillag Vendégház|mh|||Szabó József utca 13|3950||1su|1fl|o
+Dorisz Vendégház|mh|||Rozmaring utca 9|3950||1sj|1dt|o
+Dóra Vendégház|mh|||Dózsa György utca 13|3950||1nd|1cy|o
+Erika Vendégház|mh|||Szalontai György utca 38|3950||1s8|1fc|o
+Erzsébet Vendégház|mh|||Herczeg Ferenc utca 1|3950||1s9|1f7|o
+Evinor Panzió|mh|||Arad utca 2|3950||1nm|1au|o
+Ezüstfenyő Vendégház|mh|||Szalontai György utca 29|3950||1sa|1fj|o
+Gránátalmás Vendégház|mh|||Szent József utca 5|3950||1ni|1ag|o
+Harmónia Panzió|mh|||Dobó Ferenc út 39|3950||1qp|1de|o
+Herceg Vendégház|mh|||Herczeg Ferenc utca|3950||1s5|1ff|o
+Hotel Bodrog Wellness ****|h||||||1oz|1a5|o
+Huszár Panzió|mh|||Kazinczy Ferenc út 3|3950||1rm|1c3|o
+Ifjúsági- és Sportszálló és Szabadidő Park|h||||||1gt|yw|o
+Iskolakert Apartman|mh|||József Attila utca 19|3950||1qt|1al|o
+Júlia Vendégház|mh|||Határ út 6|3950||1rq|1ds|o
+Kert Panzió|mh||||||1p9|1as|o
+Kincső Vendégház|mh|||Mikszáth Kálmán utca 10|3950||1rp|1dd|o
+Kuckó Vendégház|mh|||Dobó Ferenc út 28|3950||1qd|1ct|o
+Ladó Vendégház|mh||||||1se|1e7|o
+Leskó Vendégház|mh|||Dózsa György utca 30|3950||1nd|1ct|o
+Liget vendégház panzió|mh|||Arany János út 28|3950||1n9|19g|o
+Lukács Vendégház|mh|||Szalkai László utca 6|3950||1rj|1dl|o
+Margaréta Panzió|mh|||Sztárai Mihály utca 16|3950||1lc|181|o
+Nosztalgia Vendégház|mh|||Szabó Gyula utca 2|3950||1pa|18f|o
+Orgona Apartman|mh|||Határ út 36|3950||1s5|1cy|o
+Panoráma Apartman|mh|||Bartók Béla utca 9|3950||1p9|19l|o
+Patak Üdülőház|mh|||Virág utca 2|3950||1sg|1ed|o
+Relax Vendégház|mh||||||1se|1e4|o
+Retel Vitéz Vendégház|mh||||||1ox|1b8|o
+Rozmaring Vendégház|mh|||Rozmaring utca 10|3950||1sj|1dr|o
+Rákóczi Panzió|mh|||Rákóczi út 30|3950||1pi|1ar|o
+Stefán Vendégház|mh|||Rákóczi út 16|3950||1po|1b5|o
+Szent Erzsébet Nővérek vendégháza|mh||||||1or|1am|o
+Szoba kiadó|mh||||||1rn|1dw|o
+Termál Vendégház|mh|||Rozmaring utca 4-6|3950||1sk|1dp|o
+Tulipán Vendégház|mh|||Móra Ferenc utca 4|3950||1re|1dw|o
+Vaskó Vendégház|mh|||Teleki út 13|3950||1lq|18i|o
+Veronika Vendégház|mh||||||1s3|1fc|o
+Viola Vendégház|mh|||Kölcsey Ferenc utca 30|3950||1tj|1gg|o
+Éden Vendégház|mh||||||1r8|1dq|o
+Öregdiák vendégház|mh|||Kazinczy Ferenc út 40|3950||1qo|1bl|o
+Chalet (nom non renseigné)|ch|||Borsi út|3950||1sn|1gt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1fn|xq|mo
+Pogánykút kulcsosház|ch||||||1sa|10r|mo
+Szedermálna Vendégház|ch|||Madách Imre utca 6|3950||1pe|18w|mo
+Szent Erzsébet Szálláshely|ap||||||1mg|16p|mo

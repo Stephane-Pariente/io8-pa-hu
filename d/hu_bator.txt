@@ -1,0 +1,3 @@
+@hu_bator|47.8|20.1|hu|Bátor
+Nevenincs Vendégház|mh|||Hunyadi János út 21|3336||1gy|18v|o
+Tornácos Bátori-Vendégház|mh|||Kanada utca|3336||1gf|185|o

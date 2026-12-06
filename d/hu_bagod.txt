@@ -1,0 +1,3 @@
+@hu_bagod|46.7|16.6|hu|Bagod
+Vénusz Vendéglő|h|||Sport utca 2|8992||1d6|159|o
+Katika pihenőház|ch||||||19u|v0|mo

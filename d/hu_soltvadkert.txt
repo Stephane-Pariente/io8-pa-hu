@@ -1,0 +1,7 @@
+@hu_soltvadkert|46.4|19.2|hu|Soltvadkert
+Anna Vendéglő és Panzió|mh||||||1k1|1fq|o
+Bungalók|mh||||||1mc|1h2|o
+Fekete Villa Panzió|mh|||Orgona utca|6230||1ml|1gp|o
+Frittman Borpanzió|mh|||Eötvös utca 9/1|6230||1dg|1jr|o
+Lilla Hotel, Restaurant|mo||||||1gn|13y|o
+Gratzer Apartman|ap||1|Dr. Grätzer István utca 3|6230||1eh|1hv|mo
